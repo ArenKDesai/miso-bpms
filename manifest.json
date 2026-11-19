@@ -1,0 +1,872 @@
+{
+  "source": "https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/",
+  "last_checked": "2026-11-19",
+  "bpms": [
+    {
+      "bpm_id": "BPM-001",
+      "title": "Market Registration",
+      "url": "https://cdn.misoenergy.org/BPM-001%20Market%20Registration49545.zip",
+      "page_effective_date": "2026-06-06",
+      "description": "BPM 001 for Market Registration details the steps to become a Market Participant and processes to comply with the MISO Tariff.",
+      "questions": [
+        "How does a company/organization become a Market Participant?",
+        "What is the Market Participation Qualification process?",
+        "What are the Credit Requirements to become a Market Participant?",
+        "What is Asset Registration?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-002",
+      "title": "Energy and Operating Reserve Markets",
+      "url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "page_effective_date": "2025-09-30",
+      "description": "BPM 002 covers the Energy Market rules, design and operational elements of both MISO's Day-Ahead Energy and Operating Reserve Market and Real-Time Markets. This BPM also explains how the MISO Market complies with our Tariff, Reliability, NERC and ERO standards.",
+      "questions": [
+        "What are the basic concepts of MISO's Energy and Operating Reserve Markets?",
+        "What are the roles of MISO and the Market Participants in the Energy and Operating Reserve's Market?",
+        "Where does a Market Participant go to find out Market Rules, Hours of Operation and guidelines related to the Market Tariff?",
+        "What are the Energy and Operating Reserve Market Products?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-004",
+      "title": "FTR and ARR",
+      "url": "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip",
+      "page_effective_date": "2026-07-31",
+      "description": "BPM 004 focuses on guidelines, rules and business processes for MISO's Financial Transmission Rights (FTR) and Auction Revenue Rights (ARRs). This BPM explains how to participate in the monthly auctions, as well as rules and processes necessary to participate in the auctions. The BPM also explains the criteria necessary for Market Participant participation in the auctions.",
+      "questions": [
+        "What is an ARR and FTR?",
+        "How are ARR and FTRs acquired or terminated?",
+        "How do I establish Credit to participate in the auctions?",
+        "What are the business rules of each Market Settlement process?",
+        "Where do I go in the Portal to participate in the ARR/FTR process?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-005",
+      "title": "Market Settlements",
+      "url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "page_effective_date": "2026-07-12",
+      "description": "BPM 005 covers Market Participant statements, invoicing and Market Disputes. The BPM is also accompanied by a Market Settlement's Calculation Guide, a Post-Operating Processor Calculation Guide and a MISO Guide to FERC Electric Quarterly (EQR) Reporting.",
+      "questions": [
+        "What are the responsibilities of the Market Participant?",
+        "What are the business rules and processes for Market Settlements?",
+        "When are the Settlement Statements invoiced?",
+        "Where do I find my Settlement Statements? Invoices and EQR Statements?",
+        "How do I dispute a Settlement Statement?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-007",
+      "title": "Physical Scheduling",
+      "url": "https://cdn.misoenergy.org/BPM-007%20Physical%20Scheduling49551.zip",
+      "page_effective_date": "2026-05-01",
+      "description": "BPM –007 for Physical Scheduling explains the Day-Ahead and Real-Time Market Rules, the e-tagging process, Spot-in-Market Product and Ramp Reservation System instructions.",
+      "questions": [
+        "What are the general rules and timelines for Physical Scheduling?",
+        "What is an Interchange Schedule?",
+        "What are the market rules pertaining to Interchange Schedules?",
+        "What is OATI webTrans and how do I access?",
+        "What is the-e-Tagging Process and where do I submit the reservations?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-008",
+      "title": "Outage Operations",
+      "url": "https://cdn.misoenergy.org/BPM-008%20Outage%20Operations49554.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "BPM 008 describes the Market Outage Rules as they pertain to MISO, Transmission Owners (TOs) and Operators, Tariff Customers and other non-MISO members within the MISO Reliability Area who serve as TOs or Generator Operators to coordinate and respond to Planned and Unplanned Outages.",
+      "questions": [
+        "What are the market rules for Outages?",
+        "What are the responsibilities for TOs/Operators and/or Generator Owners or Operators to report planned/unplanned outages?",
+        "How do I schedule Outages?",
+        "What is CROW and how do I access?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-009",
+      "title": "Market Monitoring and Mitigation",
+      "url": "https://cdn.misoenergy.org/BPM-009%20Market%20Monitoring%20and%20Mitigation49600.zip",
+      "page_effective_date": "2026-07-09",
+      "description": "BPM 009 explains the role of the Independent Market Monitor (IMM) in implementing the Market Monitoring and Mitigation Plan and how the Plan affects Market Participants.",
+      "questions": [
+        "What are the responsibilities of the IMM?",
+        "What MP data is routinely reported to the IMM?",
+        "How is the confidentiality of the MP data assured?",
+        "What are the Mitigation Measures and what are the criteria or thresholds?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-010",
+      "title": "Network and Commercial Model",
+      "url": "https://cdn.misoenergy.org/BPM-010%20Network%20and%20Commerical%20Models49557.zip",
+      "page_effective_date": "2026-03-31",
+      "description": "BPM 010 describes the Models used for the Energy Management System (EMS) power system and market operations applications and Real-Time data submitted via ICCP. The Network Model is associated with the ICCS and MISO Market system applications.",
+      "questions": [
+        "What are the Network and Commercial Models and how are they used?",
+        "What are the differences between the Network and Commercial Models?",
+        "What do MPs do to contribute to the maintenance of the models?",
+        "What are CP Nodes and Elemental EP Nodes?",
+        "What is a Pseudo-tie?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-011",
+      "title": "Resource Adequacy",
+      "url": "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip",
+      "page_effective_date": "2026-10-01",
+      "description": "BPM 011 addresses MISO's and other entities' roles and responsibilities regarding Resource Adequacy. The BPM covers the process used to ensure that LSEs serving Load in the MISO Region have sufficient Planning Resources to meet peak demand and also have an appropriate reserve margin.",
+      "questions": [
+        "How is Resource Adequacy determined?",
+        "What are Planning Resources and the Planning Reserve Margin?",
+        "What are the Resource Adequacy Requirements?",
+        "What are Local Resource Zones and the Planning Resource Auction?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-012",
+      "title": "Transmission Settlements",
+      "url": "https://cdn.misoenergy.org/BPM-012%20Transmission%20Settlements49565.zip",
+      "page_effective_date": "2026-10-01",
+      "description": "BPM 012 is specific to MISO’s monthly financial settlement of transmission service under Module B of the Tariff. This BPM is intended to benefit both internal and external readers including MISO employees, MISO Transmission Owners and Customers, MPs, wholesale and retail aggregators.",
+      "questions": [
+        "What is Transmission Settlements?",
+        "What Tariff Schedules are financially settled through this process?",
+        "How are the charges calculated for each Schedule?",
+        "How is revenue distributed for each Schedule?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-013",
+      "title": "Module B - Transmission Service",
+      "url": "https://cdn.misoenergy.org/BPM-013%20Module%20B%20Transmission%20Service666539.zip",
+      "page_effective_date": "2026-07-20",
+      "description": "BPM 013 contains MISO Business Practices in implementing Module B of the MISO Tariff. The BPM addresses how to effectively implement and administratively handle Grandfathered Transmission Service.",
+      "questions": [
+        "What type of Transmission Service is available?",
+        "How is Transmission Service requested and what are the deadlines?",
+        "How does Energy scheduling relate to Transmission Service?",
+        "What is the process for requesting Financial Transmission Rights on the Open Access Real-Time Information Systems (OASIS)?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-014",
+      "title": "Station Power",
+      "url": "https://cdn.misoenergy.org/BPM-014%20Station%20Power49570.zip",
+      "page_effective_date": "2026-09-01",
+      "description": "BPM 014 focuses on Station Power application, metering and data reporting procedures. This BPM explains Schedule 20 as it relates to Schedule 20 billing.",
+      "questions": [
+        "What is Station Power and where is it utilized?",
+        "What is required for registration and eligibility for Station Power?",
+        "How are the Station Power Provisions of Schedule 20 implemented?",
+        "What is involved in Metering in Station Power?",
+        "How is the monthly Net Output of each Facility on Schedule 20 determined?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-015",
+      "title": "Generation Interconnection",
+      "url": "https://cdn.misoenergy.org/BPM-015%20Generator%20Interconnection49574.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "BPM 015 contains MISO Business Practices in implementing Attachment X of the MISO Tariff. This BPM explains the four stages of the Generation Interconnection Process.",
+      "questions": [
+        "What are the four stages of the Generation Interconnection Process?",
+        "How are the Station Power Provisions of Schedule 20 implemented?",
+        "What is involved in Metering in Station Power?",
+        "How is the monthly Net Output of each Facility on Schedule 20 determined?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-017",
+      "title": "Transmission Settlements Billing Dispute Resolution",
+      "url": "https://cdn.misoenergy.org/BPM-017%20Transmission%20Settlements%20Billing%20Dispute%20Resolution49577.zip",
+      "page_effective_date": "2026-08-01",
+      "description": "BPM 017 details the process and steps involved in the dispute resolution process. MISO prepares and maintains the BPM for Transmission Settlements Billing Dispute Resolution as it relates to the procedures to follow when initiating a Transmission Settlements dispute and provides sufficient detail for Transmission Customers and Owners to have a solid understanding of the process.",
+      "questions": [
+        "What is the business process for initiating a billing dispute for Transmission Settlements?",
+        "What are the business rules and timelines for billing disputes under Transmission Settlements?",
+        "What are the roles and responsibilities of MISO for Transmission Settlements?",
+        "How do Transmission Customers / Transmission Owners and MISO interact?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-018",
+      "title": "Voltage and Reactive Power Management",
+      "url": "https://cdn.misoenergy.org/BPM-018%20Voltage%20and%20Reactive%20Power%20Managemnent107269.zip",
+      "page_effective_date": "2026-03-06",
+      "description": "BPM 018 outlines the Voltage and Reactive Power Management Process undertaken by MISO and the companies within the MISO footprint in accordance to and beyond the NERC Standards for Transmission Operations (NERC Standard TOP) and Standards for Voltage and Reactive Control (NERC Standard VAR). It examines roles and responsibilities in analyzing, maintaining, monitoring, and controlling voltage levels, reactive resources, and reactive power flows within the MISO footprint.",
+      "questions": [
+        "What are roles and responsibilities in analyzing, maintaining, monitoring and controlling voltage levels?",
+        "What are MISO's responsibilities as the Reliability Coordinator and Market Operator in order to manage and monitor voltage and reactive power?",
+        "What are the roles of the Transmission Operator and Generator Operator?",
+        "What are the Real-Time Voltage Assessment and Real-Time Voltage Contingency Analysis Processes?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-019",
+      "title": "Monthly Transmission Billing",
+      "url": "https://cdn.misoenergy.org/BPM-019%20Monthly%20Transmission%20Billing%20Cash%20Clearing%20and%20Revenue%20Distributing49584.zip",
+      "page_effective_date": "2026-05-05",
+      "description": "BPM 019 explains the background information, guidelines, business rules, and MISO processes for the operation and administration of MISO markets, transmission reliability services, and compliance with MISO settlements, billing, and accounting requirements",
+      "questions": [
+        "What is the Transmission Owner’s Trust?",
+        "How are Schedule 10 Services assessed?",
+        "What are the invoice payment methods and terms?",
+        "If I don’t agree with my invoice, am I required to pay it?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-020",
+      "title": "Transmission Planning",
+      "url": "https://cdn.misoenergy.org/BPM-020%20Transmission%20Planning113822.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "BPM 020 explains the MISO regional transmission planning process which has a goal of the development of a comprehensive expansion plan that meets both reliability and economic expansion needs. The planning process identifies solutions to reliability issues that arise from the expected dispatch of Network Resources. This BPM also explains the requirements and process for the MISO Transmission Expansion Plan (MTEP).",
+      "questions": [
+        "What are the Transmission Planning Functions and Cycles?",
+        "What are the requirements for a project to be categorized in either Appendix A, B, or C of the MTEP and the process by which projects progress through these Appendices.",
+        "What are the steps involved in the Model Development process?",
+        "What are the roles of the Transmission Owner, Generation Owner, Load-Serving Entities, Transmission Customers, Regional Transmission Owners and other Stakeholder (including Regulatory Commissions) in the MTEP process?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-021",
+      "title": "Transmission Pricing",
+      "url": "https://cdn.misoenergy.org/BPM-021%20Transmission%20Pricing49590.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "BPM 021 provides an overview of the three general categories of prices developed by MISO Transmission Pricing: Base Transmission Service Prices, Ancillary Service Prices, and Local Balancing Authority Area Operator Cost Prices.",
+      "questions": [
+        "What are the Base Transmission and Ancillary Services Prices?",
+        "What is Attachment O?",
+        "Is there an Attachment O timeline?",
+        "Where do I find a list of Rate Schedules?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-022",
+      "title": "Blackstart Service",
+      "url": "https://cdn.misoenergy.org/BPM-022%20Blackstart%20Service49592.zip",
+      "page_effective_date": "2026-01-28",
+      "description": "BPM 022 describes the qualifications and compensation of Blackstart Units that are capable of providing Blackstart Service in accordance with Schedule 33 of the Open Access Transmission, Energy and Operating Reserve Markets Tariff for MISO, Inc. (Tariff). This BPM benefits readers who want answers to the following questions:",
+      "questions": [
+        "What are the qualifications for providing Blackstart Service?",
+        "What are the technical requirements necessary for a unit to be included in the Transmission Operator’s System Restoration Plan?",
+        "What are the criteria for testing a Blackstart Unit periodically in accordance with the NERC System Restoration and Blackstart reliability standards?",
+        "What is the process for calculation, rate calculation and revenue distribution for Blackstart Service?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-023",
+      "title": "Alternative Dispute Resolution",
+      "url": "https://cdn.misoenergy.org/BPM-023%20Alternative%20Dispute%20Resolution49594.zip",
+      "page_effective_date": "2026-04-01",
+      "description": "BPM 023 provides an overview of the Alternative Dispute Resolution process and details related to the process for alternative dispute resolution for matters arising under MISO’s Tariff, Rate Schedules and other BPMs, where applicable. This BPM benefits readers who want answers to the following questions:",
+      "questions": [
+        "What are the different kinds of disputes that can be filed?",
+        "What is the role of the Alternative Dispute Resolution Committee?",
+        "How is a dispute initiated? What is the process or steps?",
+        "What is involved in the mediation process?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-025",
+      "title": "Operational Forecasting",
+      "url": "https://cdn.misoenergy.org/BPM-025%20Operational%20Forecasting49602.zip",
+      "page_effective_date": "2026-10-01",
+      "description": "BPM 025 defines the forecast methodology, the various inputs that are considered for getting the forecast, and various assumptions made regarding forecast processes wherever applicable. This BPM benefits readers who want answers to the following questions:",
+      "questions": [
+        "Where are the forecast data published and from where can they be accessed?",
+        "What are the forecast processes and who uses the forecasts?",
+        "What are the requirements for the wind generation forecast for Dispatchable Intermittent Resources (DIR) implementation?",
+        "What are the requirements for Local Balancing Authorities (LBA), Transmission Owners (TO) and Reliability Coordinator Customers?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-026",
+      "title": "Demand Response",
+      "url": "https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "BPM 026 provides Market Participants with the information needed to understand the purpose and application of Demand Response (DR) within the MISO Region and covers the rules, design, and operational elements governing the implementation of the various types of demand response within MISO’s Day-Ahead and Real-Time Energy and Operating Reserve Markets. The BPM also describes how demand response resources can be accredited with Planning Reserve Credits and can be dispatched to interrupt their loads during system emergencies. This BPM benefits readers who want answers to the following questions:",
+      "questions": [
+        "What are the basic concepts of Demand Response and the benefits to be derived from Demand Response?",
+        "Who is eligible to Provide Demand Response?",
+        "What are the types of Demand Response Services?",
+        "What are Demand Response Resources (DRR) and what are the qualifications for DRRs?",
+        "What is an Aggregator of Retail Customers (ARC) and what are the criteria for eligibility?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-027",
+      "title": "Competitive Transmission Process",
+      "url": "https://cdn.misoenergy.org/BPM-027%20Competitive%20Transmission%20Process113808.zip",
+      "page_effective_date": "2026-03-11",
+      "description": "BPM 027 describes MISO’s processes for qualifying and selecting transmission developers to implement Competitive Transmission Projects and own, operate, and maintain associated Competitive Transmission Facilities. Competitive Transmission Projects and Competitive Transmission Facilities cannot be subject to a right of first refusal in accordance with the MISO Tariff, the Owners Agreement, and Applicable Laws and Regulations. This BPM benefits readers who want answers to the following questions:",
+      "questions": [
+        "How is the selection process defined?",
+        "What projects are eligible?",
+        "What is the Annual Transmission Developer Prequalification Process?",
+        "What is the timeline for review and processing?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-028",
+      "title": "Transmission Determination Process",
+      "url": "https://cdn.misoenergy.org/BPM-028%20Transmission%20Determination%20Process49605.zip?v=20261106160224",
+      "page_effective_date": "2026-09-12",
+      "description": "",
+      "questions": []
+    },
+    {
+      "bpm_id": "BPM-029",
+      "title": "Minimum Project Requirements for Competitive Transmission Projects",
+      "url": "https://cdn.misoenergy.org/BPM-029%20Minimum%20Project%20Requirements%20for%20Competitive%20Transmission%20Projects49608.zip",
+      "page_effective_date": "2026-03-11",
+      "description": "BPM 029 describes MISO’s processes for determining minimum scope requirements for Competitive Transmission Line Facilities and Competitive Substation Facilities that are included within the scope of Competitive Transmission Projects. These minimum scope requirements will be specified in the Request for Proposal and will include minimum transmission line ratings, minimum substation equipment and bus load ratings, minimum circuit breaker interrupting ratings, bus configuration and position assignment constraints, and substation equipment protection requirements. This BPM also outlines requirements that must be followed by RFP Respondents in calculating transmission line ratings to be specified within the Proposals they submit in response to an issued Request for Proposal.",
+      "questions": [
+        "How does MISO determine minimum load ratings for Competitive Transmission Line Facilities?",
+        "How does MISO determine minimum load ratings for equipment and buses within Competitive Substation Facilities?",
+        "How does MISO determine minimum interrupting ratings for circuit breakers within Competitive Substation Facilities?",
+        "How does MISO determine bus configuration and position assignment constraints for Competitive Substation Facilities?",
+        "What are the minimum substation equipment protection requirements for Competitive Substation Facilities?",
+        "How should RFP Respondents calculate transmission line load ratings to ensure they meet the minimum transmission line load rating requirements specified in the RFP?"
+      ]
+    },
+    {
+      "bpm_id": "BPM-030",
+      "title": "Dynamic Transfers Pseudo-ties and Dynamic Interchange Schedules",
+      "url": "https://cdn.misoenergy.org/BPM-030%20DynamicTransfers%20Pseudo-ties%20and%20Dynamic%20Interchange%20Schedules49610.zip",
+      "page_effective_date": "2026-07-01",
+      "description": "",
+      "questions": []
+    },
+    {
+      "bpm_id": "BPM-031",
+      "title": "ICCP Data Requirements",
+      "url": "https://cdn.misoenergy.org/BPM-031%20ICCP%20Data%20Requirements165746.zip",
+      "page_effective_date": "2026-03-31",
+      "description": "",
+      "questions": []
+    },
+    {
+      "bpm_id": "BPM-032",
+      "title": "Merchant HVDC Connection Procedures",
+      "url": "https://cdn.misoenergy.org/BPM-032%20Merchant%20HVDC%20Connection%20Procedures782106.zip",
+      "page_effective_date": "2026-08-01",
+      "description": "",
+      "questions": []
+    },
+    {
+      "bpm_id": "BPM-034",
+      "title": "Economic Reconfiguration",
+      "url": "https://cdn.misoenergy.org/BPM-034%20Economic%20Reconfiguration792863.pdf",
+      "page_effective_date": "2026-11-01",
+      "description": "",
+      "questions": []
+    }
+  ],
+  "documents": {
+    "BPM-001_Market_Registration": {
+      "stem": "BPM-001_Market_Registration",
+      "title": "BPM-001 Market Registration",
+      "bpm": "BPM-001",
+      "bpm_title": "Market Registration",
+      "document": "BPM-001",
+      "revision": "r22",
+      "effective_date": "2026-06-06",
+      "pages": 83,
+      "source_file": "BPM-001-r22_Market_Registration_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-001%20Market%20Registration49545.zip",
+      "sha256": "094a4da2e3d19fb9afc1653829e860adb65dc5f2ebd9386b43d2d581a6df19e9",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-002_Attachment_A": {
+      "stem": "BPM-002_Attachment_A",
+      "title": "BPM-002 Attachment A",
+      "bpm": "BPM-002",
+      "bpm_title": "Energy and Operating Reserve Markets",
+      "document": "BPM-002",
+      "revision": "r26",
+      "effective_date": "2025-09-30",
+      "pages": 53,
+      "source_file": "BPM-002-r26_Attachment_A_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "sha256": "cf6973e59271b792e1612be96342f281bddb7db22ae2221b5ee4917f4c276fb8",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-002_Attachment_B": {
+      "stem": "BPM-002_Attachment_B",
+      "title": "BPM-002 Attachment B",
+      "bpm": "BPM-002",
+      "bpm_title": "Energy and Operating Reserve Markets",
+      "document": "BPM-002",
+      "revision": "r26",
+      "effective_date": "2025-09-30",
+      "pages": 297,
+      "source_file": "BPM-002-r26_Attachment_B_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "sha256": "9e3259798b43779c75aeaf13adacb2aed76530a1343b2f628e8a43c922dd1e05",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-002_Attachment_C": {
+      "stem": "BPM-002_Attachment_C",
+      "title": "BPM-002 Attachment C",
+      "bpm": "BPM-002",
+      "bpm_title": "Energy and Operating Reserve Markets",
+      "document": "BPM-002",
+      "revision": "r26",
+      "effective_date": "2025-09-30",
+      "pages": 185,
+      "source_file": "BPM-002-r26_Attachment_C_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "sha256": "c16008499a1ceffaf8868cc533e02c3134dd72727cea815bd3a7f91a89e1498f",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-002_Attachment_D": {
+      "stem": "BPM-002_Attachment_D",
+      "title": "BPM-002 Attachment D",
+      "bpm": "BPM-002",
+      "bpm_title": "Energy and Operating Reserve Markets",
+      "document": "BPM-002",
+      "revision": "r26",
+      "effective_date": "2025-09-30",
+      "pages": 226,
+      "source_file": "BPM-002-r26_Attachment_D_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "sha256": "cfa83e80b7fe253c32686a56e49ff80da06cf7d5d3b7f404f2fca57e86d03eb8",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-002_Energy_and_Operating_Reserve_Markets": {
+      "stem": "BPM-002_Energy_and_Operating_Reserve_Markets",
+      "title": "BPM-002 Energy and Operating Reserve Markets",
+      "bpm": "BPM-002",
+      "bpm_title": "Energy and Operating Reserve Markets",
+      "document": "BPM-002",
+      "revision": "r26",
+      "effective_date": "2025-09-30",
+      "pages": 316,
+      "source_file": "BPM-002-r26_Energy_and_Operating_Reserve_Markets_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip",
+      "sha256": "7aedf3a3fe74d217ad8c4e325efe2dbf6953382b55714894d5295b78638c2819",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-004_FTR_and_ARR": {
+      "stem": "BPM-004_FTR_and_ARR",
+      "title": "BPM-004 FTR and ARR",
+      "bpm": "BPM-004",
+      "bpm_title": "FTR and ARR",
+      "document": "BPM-004",
+      "revision": "r29",
+      "effective_date": "2026-07-31",
+      "pages": 220,
+      "source_file": "BPM-004-r29 FTR and ARR BPM CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip",
+      "sha256": "abcd114f2fdb1bb8e223a74df8a471435c9a687914848316478e1fb5e2ce7935",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide": {
+      "stem": "BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide",
+      "title": "BPM-005 MS-OP-029 Market Settlements 5 Minute Calculation Guide",
+      "bpm": "BPM-005",
+      "bpm_title": "Market Settlements",
+      "document": "MS-OP-029",
+      "revision": "r60",
+      "effective_date": "2026-09-23",
+      "pages": 401,
+      "source_file": "MS-OP-029-r60 Market Settlements 5 Minute Calculation Guide CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "sha256": "f6b20fc82f60a63bc702f05283f8514f2566db08738e0b67ac5958688a3d0870",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1": {
+      "stem": "BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1",
+      "title": "BPM-005 MS-OP-030 MISO Guide to FERC Electric Quarterly Reporting 8080 1",
+      "bpm": "BPM-005",
+      "bpm_title": "Market Settlements",
+      "document": "MS-OP-030",
+      "revision": "r15",
+      "effective_date": "2024-09-01",
+      "pages": 86,
+      "source_file": "MS-OP-030-r15_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_(8080_-1) CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "sha256": "0a4583f647d3004f47176ae8bddd3827c11a2fd251326e80be874693a860721e",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide": {
+      "stem": "BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide",
+      "title": "BPM-005 MS-OP-031 Post Operating Processor 5 Minute Calculation Guide",
+      "bpm": "BPM-005",
+      "bpm_title": "Market Settlements",
+      "document": "MS-OP-031",
+      "revision": "r48",
+      "effective_date": "2026-06-01",
+      "pages": 168,
+      "source_file": "MS-OP-031-r48_Post_Operating_Processor_5_Minute_Calculation_Guide_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "sha256": "2329d30630258239bd154a25e6dd5183dfccfc678cc8226581eb41f509e02cb1",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-005_Market_Settlements": {
+      "stem": "BPM-005_Market_Settlements",
+      "title": "BPM-005 Market Settlements",
+      "bpm": "BPM-005",
+      "bpm_title": "Market Settlements",
+      "document": "BPM-005",
+      "revision": "r29",
+      "effective_date": "2026-07-12",
+      "pages": 165,
+      "source_file": "BPM-005-r29_Market_Settlements_BPM_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "sha256": "e89fa53386e8cce9bec4e1e8a02c4489a5cb9a40e90341ef17663f9b97728338",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-007_Physical_Scheduling": {
+      "stem": "BPM-007_Physical_Scheduling",
+      "title": "BPM-007 Physical Scheduling",
+      "bpm": "BPM-007",
+      "bpm_title": "Physical Scheduling",
+      "document": "BPM-007",
+      "revision": "r27",
+      "effective_date": "2026-05-01",
+      "pages": 110,
+      "source_file": "BPM-007-r27 Physical Scheduling CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-007%20Physical%20Scheduling49551.zip",
+      "sha256": "30ecd6bd45775339348f8641e7920b8d7e7e9b0ca76dcd773ebd62c92245d299",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-008_Outage_Operations": {
+      "stem": "BPM-008_Outage_Operations",
+      "title": "BPM-008 Outage Operations",
+      "bpm": "BPM-008",
+      "bpm_title": "Outage Operations",
+      "document": "BPM-008",
+      "revision": "r25",
+      "effective_date": "2026-07-01",
+      "pages": 83,
+      "source_file": "BPM-008-r25_Outage_Operations_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-008%20Outage%20Operations49554.zip",
+      "sha256": "67e7beb06fb1906e0516f51e8168b084b3633e4e61d0e968349216dd2019bcc6",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-009_Market_Monitoring_and_Mitigation": {
+      "stem": "BPM-009_Market_Monitoring_and_Mitigation",
+      "title": "BPM-009 Market Monitoring and Mitigation",
+      "bpm": "BPM-009",
+      "bpm_title": "Market Monitoring and Mitigation",
+      "document": "BPM-009",
+      "revision": "r25",
+      "effective_date": "2026-07-09",
+      "pages": 102,
+      "source_file": "BPM-009-r25 Market Monitoring and Mitigation CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-009%20Market%20Monitoring%20and%20Mitigation49600.zip",
+      "sha256": "57076cffae11da686a45130892728e79b1b141ca6c7c2d221e51f36d3ae4ea37",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-010_Network_and_Commercial_Models": {
+      "stem": "BPM-010_Network_and_Commercial_Models",
+      "title": "BPM-010 Network and Commercial Models",
+      "bpm": "BPM-010",
+      "bpm_title": "Network and Commercial Model",
+      "document": "BPM-010",
+      "revision": "r22",
+      "effective_date": "2026-03-31",
+      "pages": 110,
+      "source_file": "BPM-010-r22_Network_and_Commercial_Models_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-010%20Network%20and%20Commerical%20Models49557.zip",
+      "sha256": "794717140230122ae03c5deb9075ad690e14d262de4186b758751f420ad89bf2",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-011_Resource_Adequacy": {
+      "stem": "BPM-011_Resource_Adequacy",
+      "title": "BPM-011 Resource Adequacy",
+      "bpm": "BPM-011",
+      "bpm_title": "Resource Adequacy",
+      "document": "BPM-011",
+      "revision": "r35",
+      "effective_date": "2026-10-01",
+      "pages": 277,
+      "source_file": "BPM-011-r35 Resource Adequacy CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip",
+      "sha256": "c915e6775b5b7b3d3dee1a28f11adee23c86949782c5755afc3235f252e50dfa",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-012_Transmission_Settlements": {
+      "stem": "BPM-012_Transmission_Settlements",
+      "title": "BPM-012 Transmission Settlements",
+      "bpm": "BPM-012",
+      "bpm_title": "Transmission Settlements",
+      "document": "BPM-012",
+      "revision": "r25",
+      "effective_date": "2026-10-01",
+      "pages": 134,
+      "source_file": "BPM-012-r25 Transmission Settlements CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-012%20Transmission%20Settlements49565.zip",
+      "sha256": "b8b59fd1b688cc35ba5ef55a58415fb492b58f10baa26f964d17b2aef0965088",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-013_Module_B_Transmission_Service": {
+      "stem": "BPM-013_Module_B_Transmission_Service",
+      "title": "BPM-013 Module B Transmission Service",
+      "bpm": "BPM-013",
+      "bpm_title": "Module B - Transmission Service",
+      "document": "BPM-013",
+      "revision": "r24",
+      "effective_date": "2026-07-20",
+      "pages": 54,
+      "source_file": "BPM-013-r24 Module B Transmission Service CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-013%20Module%20B%20Transmission%20Service666539.zip",
+      "sha256": "e1ea1dd8fd084a056f0af74a0055e9fc8f65a385ce75abb2a9681a97d4135f08",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-014_Station_Power": {
+      "stem": "BPM-014_Station_Power",
+      "title": "BPM-014 Station Power",
+      "bpm": "BPM-014",
+      "bpm_title": "Station Power",
+      "document": "BPM-014",
+      "revision": "r16",
+      "effective_date": "2026-09-01",
+      "pages": 17,
+      "source_file": "BPM-014-r16 Station Power CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-014%20Station%20Power49570.zip",
+      "sha256": "8b94ae1ee2ad0b7ac5af33992045a76b4aae69d4babef364dc4464e9b983e483",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-015_Generator_Interconnection": {
+      "stem": "BPM-015_Generator_Interconnection",
+      "title": "BPM-015 Generator Interconnection",
+      "bpm": "BPM-015",
+      "bpm_title": "Generation Interconnection",
+      "document": "BPM-015",
+      "revision": "r33",
+      "effective_date": "2026-07-01",
+      "pages": 203,
+      "source_file": "BPM-015-r33 Generator Interconnection CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-015%20Generator%20Interconnection49574.zip",
+      "sha256": "5c01024be2910d3f7a887eb10a647dff4c5d0ae3b3aabf5ba7f0f96a8edee86f",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-017_Transmission_Settlements_Billing_Dispute_Resolution": {
+      "stem": "BPM-017_Transmission_Settlements_Billing_Dispute_Resolution",
+      "title": "BPM-017 Transmission Settlements Billing Dispute Resolution",
+      "bpm": "BPM-017",
+      "bpm_title": "Transmission Settlements Billing Dispute Resolution",
+      "document": "BPM-017",
+      "revision": "r18",
+      "effective_date": "2026-08-01",
+      "pages": 22,
+      "source_file": "BPM-017-r18 Transmission Settlements Billing Dispute Resolution CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-017%20Transmission%20Settlements%20Billing%20Dispute%20Resolution49577.zip",
+      "sha256": "4216aa301d74805a3968ee6c45ccce9382201385504808f79d7e5ee994ded05c",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-018_Voltage_and_Reactive_Power_Management": {
+      "stem": "BPM-018_Voltage_and_Reactive_Power_Management",
+      "title": "BPM-018 Voltage and Reactive Power Management",
+      "bpm": "BPM-018",
+      "bpm_title": "Voltage and Reactive Power Management",
+      "document": "BPM-018",
+      "revision": "r19",
+      "effective_date": "2026-03-06",
+      "pages": 21,
+      "source_file": "BPM-018-r19_Voltage_and_Reactive_Power_Management_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-018%20Voltage%20and%20Reactive%20Power%20Managemnent107269.zip",
+      "sha256": "12b36d45e78c35a4f4ff75893a051b355435390f1869752248569e05c2435608",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-019_Monthly_Transmission_Billing_Cash_Clearing_and_Revenue_Distributing": {
+      "stem": "BPM-019_Monthly_Transmission_Billing_Cash_Clearing_and_Revenue_Distributing",
+      "title": "BPM-019 Monthly Transmission Billing Cash Clearing and Revenue Distributing",
+      "bpm": "BPM-019",
+      "bpm_title": "Monthly Transmission Billing",
+      "document": "BPM-019",
+      "revision": "r15",
+      "effective_date": "2026-05-05",
+      "pages": 39,
+      "source_file": "BPM-019-r15_Monthly_Transmission_Billing,_Cash_Clearing_and_Revenue_Distributing_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-019%20Monthly%20Transmission%20Billing%20Cash%20Clearing%20and%20Revenue%20Distributing49584.zip",
+      "sha256": "89eb13559181920f839bbdf464d580ce26ba282325876ccbe44f77b9aabcdec0",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-020_Transmission_Planning": {
+      "stem": "BPM-020_Transmission_Planning",
+      "title": "BPM-020 Transmission Planning",
+      "bpm": "BPM-020",
+      "bpm_title": "Transmission Planning",
+      "document": "BPM-020",
+      "revision": "r34",
+      "effective_date": "2026-07-01",
+      "pages": 255,
+      "source_file": "BPM-020-r34 Transmission Planning CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-020%20Transmission%20Planning113822.zip",
+      "sha256": "3c74ef832fdc952158f6e8788a960868bd149904aeb8807a417e1c571bb91fd6",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-021_Transmission_Pricing": {
+      "stem": "BPM-021_Transmission_Pricing",
+      "title": "BPM-021 Transmission Pricing",
+      "bpm": "BPM-021",
+      "bpm_title": "Transmission Pricing",
+      "document": "BPM-021",
+      "revision": "r19",
+      "effective_date": "2026-07-01",
+      "pages": 21,
+      "source_file": "BPM-021-r19_Transmission_Pricing_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-021%20Transmission%20Pricing49590.zip",
+      "sha256": "f9dcfc116cced9adb69c559b514b1441ec81b834a66d71bb97bcf99497ebd3f8",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-022_Blackstart_Service": {
+      "stem": "BPM-022_Blackstart_Service",
+      "title": "BPM-022 Blackstart Service",
+      "bpm": "BPM-022",
+      "bpm_title": "Blackstart Service",
+      "document": "BPM-022",
+      "revision": "r17",
+      "effective_date": "2026-01-28",
+      "pages": 15,
+      "source_file": "BPM-022-r17_Blackstart_Service_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-022%20Blackstart%20Service49592.zip",
+      "sha256": "354a5ba892870e8dc98a1d68f137186ab7dff9759ec591512c9d922700698138",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-023_Alternative_Dispute_Resolution": {
+      "stem": "BPM-023_Alternative_Dispute_Resolution",
+      "title": "BPM-023 Alternative Dispute Resolution",
+      "bpm": "BPM-023",
+      "bpm_title": "Alternative Dispute Resolution",
+      "document": "BPM-023",
+      "revision": "r20",
+      "effective_date": "2026-04-01",
+      "pages": 40,
+      "source_file": "BPM-023-r20_Alternative_Dispute_Resolution_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-023%20Alternative%20Dispute%20Resolution49594.zip",
+      "sha256": "e9d5601b3d812b4594864ba6cf3922b5943fea5ae71e16f8eb25e6ae6fcd1041",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-025_Operational_Forecasting": {
+      "stem": "BPM-025_Operational_Forecasting",
+      "title": "BPM-025 Operational Forecasting",
+      "bpm": "BPM-025",
+      "bpm_title": "Operational Forecasting",
+      "document": "BPM-025",
+      "revision": "r14",
+      "effective_date": "2026-10-01",
+      "pages": 26,
+      "source_file": "BPM-025-r14 Operational Forecasting CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-025%20Operational%20Forecasting49602.zip",
+      "sha256": "1f97ccdf87b73e6fabfdbe7314d2994fa49a0aa338b131a393193fc6f4b1060e",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-026_Demand_Response": {
+      "stem": "BPM-026_Demand_Response",
+      "title": "BPM-026 Demand Response",
+      "bpm": "BPM-026",
+      "bpm_title": "Demand Response",
+      "document": "BPM-026",
+      "revision": "r14",
+      "effective_date": "2026-07-01",
+      "pages": 89,
+      "source_file": "BPM-026-r14 Demand Response CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip",
+      "sha256": "b59bbbfc618765e73d56b3aedfcfac20f1a4c0079b740cdf09198ef639d2eac5",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-027_Competitive_Transmission_Process": {
+      "stem": "BPM-027_Competitive_Transmission_Process",
+      "title": "BPM-027 Competitive Transmission Process",
+      "bpm": "BPM-027",
+      "bpm_title": "Competitive Transmission Process",
+      "document": "BPM-027",
+      "revision": "r16",
+      "effective_date": "2026-03-11",
+      "pages": 64,
+      "source_file": "BPM-027-r16_Competitive_Transmission_Process_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-027%20Competitive%20Transmission%20Process113808.zip",
+      "sha256": "593060644d11ad52d7badeaa651295a5fc1b17ded600d047fe72e03efcaa72e8",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-028_Transmission_Determination_Process": {
+      "stem": "BPM-028_Transmission_Determination_Process",
+      "title": "BPM-028 Transmission Determination Process",
+      "bpm": "BPM-028",
+      "bpm_title": "Transmission Determination Process",
+      "document": "BPM-028",
+      "revision": "r11",
+      "effective_date": "2026-09-12",
+      "pages": 15,
+      "source_file": "BPM-028-r11 Transmission Determination Process CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-028%20Transmission%20Determination%20Process49605.zip?v=20261106160224",
+      "sha256": "f21ba2f973efe968290700c0509044e1921593b7eeefad5e81a51a72d40fee0b",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-029_Min_Proj_Requirements_Competitive_Transm_Proj": {
+      "stem": "BPM-029_Min_Proj_Requirements_Competitive_Transm_Proj",
+      "title": "BPM-029 Min Proj Requirements Competitive Transm Proj",
+      "bpm": "BPM-029",
+      "bpm_title": "Minimum Project Requirements for Competitive Transmission Projects",
+      "document": "BPM-029",
+      "revision": "r12",
+      "effective_date": "2026-03-11",
+      "pages": 67,
+      "source_file": "BPM-029-r12 Min Proj Requirements Competitive Transm Proj CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-029%20Minimum%20Project%20Requirements%20for%20Competitive%20Transmission%20Projects49608.zip",
+      "sha256": "028fadd712e46a6c43974a23537387e60e4ddd9f8b97c4f3f3bb00465c5b6dc0",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-030_Dynamic_Transfers_Pseudo_ties_and_Dynamic_Interchange_Schedules": {
+      "stem": "BPM-030_Dynamic_Transfers_Pseudo_ties_and_Dynamic_Interchange_Schedules",
+      "title": "BPM-030 Dynamic Transfers Pseudo ties and Dynamic Interchange Schedules",
+      "bpm": "BPM-030",
+      "bpm_title": "Dynamic Transfers Pseudo-ties and Dynamic Interchange Schedules",
+      "document": "BPM-030",
+      "revision": "r9",
+      "effective_date": "2026-07-01",
+      "pages": 44,
+      "source_file": "BPM-030-r9_Dynamic_Transfers__Pseudo-ties_and_Dynamic_Interchange_Schedules_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-030%20DynamicTransfers%20Pseudo-ties%20and%20Dynamic%20Interchange%20Schedules49610.zip",
+      "sha256": "97ed19f1364bfe473500b11e6df83f01369cc276818e5fa006c9084ad012a317",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-031_ICCP_Data_Requirements": {
+      "stem": "BPM-031_ICCP_Data_Requirements",
+      "title": "BPM-031 ICCP Data Requirements",
+      "bpm": "BPM-031",
+      "bpm_title": "ICCP Data Requirements",
+      "document": "BPM-031",
+      "revision": "r22",
+      "effective_date": "2026-03-31",
+      "pages": 24,
+      "source_file": "BPM-031-r22_ICCP_Data_Requirements_CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-031%20ICCP%20Data%20Requirements165746.zip",
+      "sha256": "2d67489f3831dbae2b3a7e4e2cef3bf2783496ce636ee27d6b7928ed00d10b14",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-032_Merchant_HVDC_Connection_Procedures": {
+      "stem": "BPM-032_Merchant_HVDC_Connection_Procedures",
+      "title": "BPM-032 Merchant HVDC Connection Procedures",
+      "bpm": "BPM-032",
+      "bpm_title": "Merchant HVDC Connection Procedures",
+      "document": "BPM-032",
+      "revision": null,
+      "effective_date": "2026-08-01",
+      "pages": 32,
+      "source_file": "BPM-032 Merchant HVDC Connection Procedures Original.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-032%20Merchant%20HVDC%20Connection%20Procedures782106.zip",
+      "sha256": "a711699635703cd0bd79ebe5a17f2e6629046268a64d420533af6d0da76c0260",
+      "retrieved": "2026-11-19"
+    },
+    "BPM-034_Economic_Reconfiguration": {
+      "stem": "BPM-034_Economic_Reconfiguration",
+      "title": "BPM-034 Economic Reconfiguration",
+      "bpm": "BPM-034",
+      "bpm_title": "Economic Reconfiguration",
+      "document": "BPM-034",
+      "revision": null,
+      "effective_date": "2026-11-01",
+      "pages": 13,
+      "source_file": "BPM-034 Economic Reconfiguration.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-034%20Economic%20Reconfiguration792863.pdf",
+      "sha256": "a27116f1c3dc764ad066a1400229a6fe19398047df3ec9b8855b7a5143bf0852",
+      "retrieved": "2026-11-19"
+    }
+  }
+}

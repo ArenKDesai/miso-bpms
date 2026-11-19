@@ -1,0 +1,64 @@
+name: Update MISO BPMs
+
+on:
+  schedule:
+    # 06:23 UTC on the 1st of every month
+    - cron: "23 6 1 * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-convert every PDF to Markdown, even if unchanged"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-bpms
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download and convert newest BPMs
+        id: sync
+        run: |
+          set +e
+          python scripts/update_bpms.py ${{ inputs.force && '--force' || '' }}
+          code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          # 3 = partial failure: commit what succeeded, then fail the job below.
+          if [ "$code" -ne 0 ] && [ "$code" -ne 3 ]; then exit "$code"; fi
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            # A commit every month (even just manifest.json's last_checked date) also keeps
+            # GitHub from disabling this scheduled workflow after 60 days of inactivity.
+            git commit -F .commit_msg
+            git push
+          fi
+
+      - name: Flag partial failures
+        if: steps.sync.outputs.exit_code == '3'
+        run: |
+          echo "::error::Some BPMs failed to download or convert; previous copies were kept. See the log above."
+          exit 1
