@@ -3,20 +3,22 @@ title: "BPM-005 MS-OP-029 Market Settlements 5 Minute Calculation Guide"
 bpm: "BPM-005"
 bpm_title: "Market Settlements"
 document: "MS-OP-029"
-revision: "r60"
-effective_date: "2026-09-23"
+revision: "r61"
+effective_date: "2026-11-11"
 pages: 401
-source_file: "MS-OP-029-r60 Market Settlements 5 Minute Calculation Guide CLEAN.pdf"
-source_url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-sha256: "f6b20fc82f60a63bc702f05283f8514f2566db08738e0b67ac5958688a3d0870"
-retrieved: "2026-11-19"
+source_file: "MS-OP-029-r61 Market Settlements 5 Minute Calculation Guide CLEAN.pdf"
+source_url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200"
+sha256: "5e897f696f336f1510248992f223032a92909641325030ae17e0527a1b716e2e"
+retrieved: "2026-12-02"
 ---
 
-> Automated Markdown conversion of MISO's official PDF (MS-OP-029-r60 Market Settlements 5 Minute Calculation Guide CLEAN.pdf). Figures and some complex tables may not convert perfectly; the original PDF is in `pdf/BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.pdf` in this repository. MISO's Tariff governs over any BPM.
+> Automated Markdown conversion of MISO's official PDF (MS-OP-029-r61 Market Settlements 5 Minute Calculation Guide CLEAN.pdf). Figures and some complex tables may not convert perfectly; the original PDF is in `pdf/BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.pdf` in this repository. MISO's Tariff governs over any BPM.
 
 # **_Market Settlements 5 Minute Calculation Guide_**
 
-##### Effective Date: SEP-23-2026
+## Market Settlements 5 Minute Calculation Guide MS-OP-029-r61
+
+Effective Date: NOV-11-2026
 
 |**TABLE**|**OF CONTENTS**|
 |---|---|
@@ -210,8 +212,6 @@ retrieved: "2026-11-19"
 |D.12|Real-Time Non-Asset Energy Amount (RT_NASSET_EN) ..................................... 243|
 ||D.12.1 Calculations Inputs for RT_NASSET_EN ................................................... 245|
 
-## Market Settlements 5 Minute Calculation Guide MS-OP-029-r60
-
 |D.12.2 Intermediate Calculations for RT_NASSET_EN ......................................... 249|
 |---|
 |D.12.3 Charge Type Calculation for RT_NASSET_EN .......................................... 251|
@@ -336,7 +336,7 @@ retrieved: "2026-11-19"
 |**E.** **Refer**|**ences...................................................................................................................... 393**|
 |**F.**<br>**Discl**|**aimer ....................................................................................................................... 393**|
 
-## Market Settlements 5 Minute Calculation Guide MS-OP-029-r60 Effective Date: SEP-23-2026
+## Market Settlements 5 Minute Calculation Guide MS-OP-029-r61 Effective Date: NOV-11-2026
 
 |**G.** **Revision History ............................................................................................................. 393**|
 |---|
@@ -1057,9 +1057,7 @@ DA_PHYSSeller
 
 MISO defined Interface Commercial Pricing Node, for import into MISO. The transaction volume is always presented as a positive value.
 
-*DA_SCHD <u>Hourly Day-Ahead Asset Schedule Volume (MWh); the Day-Ahead Asset</u> Schedule Volume is the market cleared offered generation, bid Load or offered DRR schedule by asset. A positive schedule represents a Load obligation and a negative schedule represents a supply obligation. There can be only a single schedule per asset. *DA_VSCHD <u>Hourly Day-Ahead Net Virtual Schedule Volume at a Commercial Pricing Node (MWh); for an AO. The Day-Ahead Net Virtual Schedule Volume is</u> the net Day-Ahead Energy and Operating Reserve Market cleared Bid and Offered Virtual Schedule volume by AO by Commercial Pricing Node by hour. A positive volume represents a net Load obligation and a negative volume represents a net supply obligation. ESR_RETAIL_FL <u>ESR Retail Flag (flag); for a ESR Commercial Pricing Node. The flag is</u> set to 1 when the ESR is subject to retail rates per Attachment HHH of the MISO Tariff.
-
-TOTAL_DA_PHYS_CNBuyer <u>Total Hourly Day-Ahead PBT Volume per AO per Commercial Pricing Node where the AO is the transaction buyer (MWh).</u> = ΣTransactions-CN ( DA_PHYSBuyer  )
+*DA_SCHD <u>Hourly Day-Ahead Asset Schedule Volume (MWh); the Day-Ahead Asset</u> Schedule Volume is the market cleared offered generation, bid Load or offered DRR schedule by asset. A positive schedule represents a Load obligation and a negative schedule represents a supply obligation. There can be only a single schedule per asset. *DA_VSCHD <u>Hourly Day-Ahead Net Virtual Schedule Volume at a Commercial Pricing Node (MWh); for an AO. The Day-Ahead Net Virtual Schedule Volume is</u> the net Day-Ahead Energy and Operating Reserve Market cleared Bid and Offered Virtual Schedule volume by AO by Commercial Pricing Node by hour. A positive volume represents a net Load obligation and a negative volume represents a net supply obligation. ESR_RETAIL_FL <u>ESR Retail Flag (flag); for a ESR Commercial Pricing Node. The flag is</u> set to 1 when the ESR is subject to retail rates per Attachment HHH of the MISO Tariff. TOTAL_DA_PHYS_CNBuyer <u>Total Hourly Day-Ahead PBT Volume per AO per Commercial Pricing Node where the AO is the transaction buyer (MWh).</u> = ΣTransactions-CN ( DA_PHYSBuyer  )
 
 TOTAL_GFA_FIN_CNGFAOB_Buyer
 
@@ -1431,7 +1429,9 @@ any PBTs where the AO may be the seller. If the PBT volume is less than the tota
 
 *DA_FINBuyer <u>Hourly Day-Ahead IBS FBT Volume at a where the AO is the Transaction Buyer (MWh); the Buyer is defined as the AO that receives</u> the FBT volume at the sink Commercial Pricing Node. The transaction volume is always presented as a positive value.
 
-*DA_FINSeller <u>Hourly Day-Ahead IBS FBT Volume at a where the AO is the Transaction Seller (MWh); the Seller is defined as the AO that supplies</u> the FBT volume at the source Commercial Pricing Node. The transaction volume is always presented as a positive value.
+*DA_FINSeller
+
+<u>Hourly Day-Ahead IBS FBT Volume at a where the AO is the Transaction Seller (MWh); the Seller is defined as the AO that supplies</u> the FBT volume at the source Commercial Pricing Node. The transaction volume is always presented as a positive value.
 
 *DA_GFACOBuyer
 
@@ -1443,7 +1443,11 @@ any PBTs where the AO may be the seller. If the PBT volume is less than the tota
 
 <u>Hourly Day-Ahead Loss Component of the LMP at the source Commercial Pricing Node ($/MWh).</u>
 
-*DA_LMP_LSSI <u>Hourly Day-Ahead Loss Component of the LMP at sink Commercial Pricing Node ($/MW).</u> *DA_LMP_LSDP <u>Hourly Day-Ahead Loss Component of the LMP at Delivery Point Commercial Pricing Node ($/MW).</u>
+*DA_LMP_LSSI <u>Hourly Day-Ahead Loss Component of the LMP at sink Commercial Pricing Node ($/MW).</u>
+
+*DA_LMP_LSDP <u>Hourly Day-Ahead Loss Component of the LMP at Delivery Point Commercial Pricing Node ($/MW).</u>
+
+ADM-01
 
 ### **B.3.2 Intermediate Calculations for DA_FIN_LS**
 
@@ -1556,7 +1560,9 @@ ELSE    (   MAX {   MAX (   0 ,
 
 DA_SCHD   – DA_DRRII_SCHD_VOL  )  , [   Σ ( DA_FINBuyer )   +   Σ ( DA_GFAOBBuyer )   +   Σ ( DA_GFACOBuyer )   ]   }   )   ]
 
-DA_NET_BUY_ADMIN_INT <u>An AO's Hourly Administration Volume resulting from buying FBTs and Carve-Out GFA Transactions Interface Commercial Pricing Nodes</u> (MWh); this equation is performed for each Commercial Pricing Node that is defined as an Interface Commercial Pricing Node for an AO. = MAX {   [   Σ ( DA_FINBuyer )   +   Σ ( DA_GFAOBBuyer )   ] ,   Σ ( DA_PHYSBuyer )   }   + Σ ( DA_GFACOBuyer )
+DA_NET_BUY_ADMIN_INT <u>An AO's Hourly Administration Volume resulting from buying FBTs and Carve-Out GFA Transactions Interface Commercial Pricing Nodes</u> (MWh); this equation is performed for each Commercial Pricing Node that is defined as an Interface Commercial Pricing Node for an AO. = MAX {   [   Σ ( DA_FINBuyer )   +   Σ ( DA_GFAOBBuyer )   ] ,   Σ ( DA_PHYSBuyer )   }   +
+
+Σ ( DA_GFACOBuyer )
 
 DA_NET_SELL_ADMIN <u>An AO's Hourly Administration Volume resulting from selling FBTs, PBTs, and Carve-Out GFA Transactions at Non-Interface Commercial Pricing Nodes (MWh); this equation is performed for each Commercial</u> Pricing Node that is not defined as an Interface Commercial Pricing Node for each Hour for an AO.
 
@@ -1647,7 +1653,9 @@ DA_NET_SELL_S24_ADMIN <u>An AO's Hourly S24 Administration Volume at Non-Interfa
 
 ELSE   (   MAX (   ABS {   MIN (   0 ,
 
-DA_SCHD – DA_DRRII_SCHD_VOL + Σ ( DA_GFACOSeller )  )  } , [  Σ ( DA_FINSeller )  +   Σ ( DA_GFAOBSeller )  ]   )  )   ]
+DA_SCHD – DA_DRRII_SCHD_VOL + Σ ( DA_GFACOSeller )  )  } ,
+
+[  Σ ( DA_FINSeller )  +   Σ ( DA_GFAOBSeller )  ]   )  )   ]
 
 DA_NET_SELL_S24_ADMIN_INT <u>An AO's Hourly Administration Volume at Interface Commercial Pricing Nodes (MWh); this equation is performed for each Commercial</u> Pricing Node that is defined as an Interface Commercial Pricing Node, for each Hour for an AO.  GFACO volumes, which are treated like PBTs, are excluded from the calculation and therefore not subject to Schedule 24 Administrative charges.
 
@@ -1667,7 +1675,7 @@ DA_VSCHD_VOL
 
 <u>Day-Ahead Schedule 24 Allocation Amount ($); per AO. The result</u> represents the AO's total Operating Day Day-Ahead Schedule 24 Allocation charge for their Day-Ahead Energy and Operating Reserve Market Participation. The formula result is displayed in dollars and is rounded to the nearest cent.
 
-= ΣH ( DA_SCHD_24_ALC_HR )
+- = ΣH ( DA_SCHD_24_ALC_HR )
 
 ## **B.6 Day-Ahead Non-Asset Energy Amount (DA_NASSET_EN)**
 
@@ -1791,7 +1799,9 @@ For transactions involving energy wheeled across a High-Voltage Direct-Current (
 
 ### **B.6.1 Calculation Inputs for DA_NASSET_EN**
 
-*DA_FINBuyer <u>Hourly Day-Ahead IBS FBT Volume at a Commercial Pricing Node where the AO is the Transaction Buyer and does not own an Asset at the Commercial Pricing Node (MWh); the Buyer is defined as the AO that</u> receives the FBT volume at the sink Commercial Pricing Node. The transaction volume is always presented as a positive value. Note these FBTs will display on the settlement statement above the AO’s Assets. If the AO is both the buyer and seller, the FBT will be listed once for each end of the transaction.
+*DA_FINBuyer
+
+<u>Hourly Day-Ahead IBS FBT Volume at a Commercial Pricing Node where the AO is the Transaction Buyer and does not own an Asset at the Commercial Pricing Node (MWh); the Buyer is defined as the AO that</u> receives the FBT volume at the sink Commercial Pricing Node. The transaction volume is always presented as a positive value. Note these FBTs will display on the settlement statement above the AO’s Assets. If the AO is both the buyer and seller, the FBT will be listed once for each end of the transaction.
 
 *DA_FINSeller
 
@@ -1808,9 +1818,7 @@ For transactions involving energy wheeled across a High-Voltage Direct-Current (
 
 DA_GFACO_NASSET_VOLSeller The Total Hourly Carved-Out GFA Transaction Volume for an AO at a <u>single Commercial Pricing Node where the AO is sourcing (supplying) the transactions and does not own an Asset at the Commercial Pricing Node (MWh); This calculation is only performed for non-Interface defined</u> Commercial Pricing Nodes where the AO does not own generation, Load Zone, or DRR assets. If the source Commercial Pricing Node is defined as an Interface Commercial Pricing Node, it is assumed the energy is being delivered to MISO to the defined sink Commercial Pricing Node; hence, the energy volume at the Interface Commercial Pricing Node is not settled. = IF [   Commercial Pricing Node Type = Interface ,   THEN   0 , ELSE   Σ Transactions-CN ( DA_GFACOSeller )   ]
 
-DA_GFACO_NASSET_VOLBuyer The Total Hourly Carved-Out GFA Transaction Volume for an AO at a <u>single Commercial Pricing Node where the AO is sinking (receiving) the transactions and does not own an Asset at the Commercial Pricing Node</u> (MWh); This calculation is only performed for non-Interface defined Commercial Pricing Nodes where the AO does not own generation, Load Zone, or DRR assets. If the sink Commercial Pricing Node is defined as an Interface Commercial Pricing Node, it is assumed the energy is being removed from MISO at the defined source Commercial Pricing Node; hence, the volume at the Interface Commercial Pricing Node is not settled.
-
-= IF { Commercial Pricing Node Type = Interface ,   THEN   0 , ELSE   [   Σ Transactions-CN ( DA_GFACOBuyer )   *   ( -1 )   ]   }
+DA_GFACO_NASSET_VOLBuyer The Total Hourly Carved-Out GFA Transaction Volume for an AO at a <u>single Commercial Pricing Node where the AO is sinking (receiving) the transactions and does not own an Asset at the Commercial Pricing Node</u> (MWh); This calculation is only performed for non-Interface defined Commercial Pricing Nodes where the AO does not own generation, Load Zone, or DRR assets. If the sink Commercial Pricing Node is defined as an Interface Commercial Pricing Node, it is assumed the energy is being removed from MISO at the defined source Commercial Pricing Node; hence, the volume at the Interface Commercial Pricing Node is not settled. = IF { Commercial Pricing Node Type = Interface ,   THEN   0 , ELSE   [   Σ Transactions-CN ( DA_GFACOBuyer )   *   ( -1 )   ]   }
 
 DA_PHYS_VOLBuyer <u>Total Hourly Day-Ahead PBT load obligation volume for an AO at a single Interface Commercial Pricing Node or EAR Commercial Pricing</u> Node where the AO is buying PBTs from MISO (MWh).
 
@@ -1993,7 +2001,9 @@ THEN   DA_GFAOBBuyer , ELSE   0   )
 <!-- Start of picture text -->
 *   (   DA_LMP_LSSI   -   DA_LMP_LSDP   )   ]<br><!-- End of picture text -->
 
-DA_FIN_GFAOB_SELL_LS <u>Hourly Total Day-Ahead Seller GFAOB FBT Loss Charge ($); the</u> amount is the hourly total calculated loss charge for all GFAOB type Day-Ahead FBTs where the AO is the seller of the transaction. The seller is defined as an AO that supplies the transaction volume at the source Commercial Pricing Node.
+DA_FIN_GFAOB_SELL_LS <u>Hourly Total Day-Ahead Seller GFAOB FBT Loss Charge ($); the</u>
+
+amount is the hourly total calculated loss charge for all GFAOB type Day-Ahead FBTs where the AO is the seller of the transaction. The seller is defined as an AO that supplies the transaction volume at the source Commercial Pricing Node.
 
 <!-- Start of picture text -->
 = Σ Transactions [   (  IF ( Pre 888 Loss Flag = “B” ,<br><!-- End of picture text -->
@@ -2095,7 +2105,7 @@ used if available; otherwise an alternate meter volume will be calculated using 
 
 <u>Hourly Day-Ahead RSG Distribution Amount ($); by AO by Hour. The</u> result represents the AO's total hourly revenue allocation of the charge for RSG MWP Amount. The formula result is per Hour and rounded to the nearest cent. The hourly values are displayed beneath the Charge Type total in the Line Item section of the statement.
 
-=   ( DA_NVLR_RSG_DIST_HR + DA_VLR_RSG_DIST_HR + DA_ELMP_MWP_DIST_HR)
+   - =   ( DA_NVLR_RSG_DIST_HR + DA_VLR_RSG_DIST_HR + DA_ELMP_MWP_DIST_HR)
 
 - *DA_RSG_DIST
 
@@ -2189,23 +2199,17 @@ DA_RSG_EN_VAL_TOTAL <u>Daily Day-Ahead Revenue Sufficiency Market Energy Amount 
 
 DA_IMM_RSG_EN_VAL
 
-<u>Hourly Day-Ahead IMM Revenue Sufficiency Market Energy Amount ($);</u> this amount represents the hourly mitigated energy value of an asset combined with the revenue obtained for Operating Reserve, Ramp Capability, and Short-Term Reserve clearing volumes in the Day-Ahead Energy and Operating Reserve Market. The calculation is performed for every Hour where the IMM mitigated a generation resource. The value is calculated by multiplying the mitigated Economic Minimum volume provided by the IMM by the LMP at the Commercial Pricing Node without regard for FBTs and then adding the Operating Reserve, Ramp Capability, and Short-Term Reserve revenue. = IF {
-
-(  IMM_(DA)_RSG_MITIGATION = ”Y”) , THEN   [ (  MIN (   DA_IMM_RSG_MWH * -1, 0   )  * DA_LMP_EN  )  + (   (   (  DA_SET_REG_VOL * DA_REG_MCP  )  + (  DA_SET_SPIN_VOL * DA_SPIN_MCP  )  + (  DA_SET_SUPP_VOL * DA_SUPP_MCP  ) + (  DA_URC_VOL * DA_URC_MCP  ) + (  DA_DRC_VOL * DA_DRC_MCP  ) + (  DA_STR_VOL  * DA_STR_MCP  ) )   *   (-1)   )   ] , ELSE   0   }
+<u>Hourly Day-Ahead IMM Revenue Sufficiency Market Energy Amount ($);</u> this amount represents the hourly mitigated energy value of an asset combined with the revenue obtained for Operating Reserve, Ramp Capability, and Short-Term Reserve clearing volumes in the Day-Ahead Energy and Operating Reserve Market. The calculation is performed for every Hour where the IMM mitigated a generation resource. The value is calculated by multiplying the mitigated Economic Minimum volume provided by the IMM by the LMP at the Commercial Pricing Node without regard for FBTs and then adding the Operating Reserve, Ramp Capability, and Short-Term Reserve revenue. = IF { (  IMM_(DA)_RSG_MITIGATION = ”Y”) , THEN   [ (  MIN (   DA_IMM_RSG_MWH * -1, 0   )  * DA_LMP_EN  )  + (   (   (  DA_SET_REG_VOL * DA_REG_MCP  )  + (  DA_SET_SPIN_VOL * DA_SPIN_MCP  )  + (  DA_SET_SUPP_VOL * DA_SUPP_MCP  ) + (  DA_URC_VOL * DA_URC_MCP  ) + (  DA_DRC_VOL * DA_DRC_MCP  ) + (  DA_STR_VOL  * DA_STR_MCP  ) )   *   (-1)   )   ] , ELSE   0   }
 
 DA_IMM_RSG_EN_VAL_TOTAL <u>Daily Day-Ahead IMM Revenue Sufficiency Market Energy Amount for a Resource asset ($); the daily summation of hourly Day-</u> Ahead IMM Revenue Sufficiency Market Energy Amount. = Σ H ( DA_IMM_RSG_EN_VAL )
 
-DA_PC_AMT
-
-<u>Hourly Day-Ahead RSG Production Cost Amount for a Resource asset</u> ($); the hourly Day-Ahead RSG Production Cost credit amount. = IF {   DA_RSG_ELIGIBILITY   =   "Y", THEN   [   (   DA_RSG_PC   )   *   ( -1 )   ], ELSE   0   }
+DA_PC_AMT <u>Hourly Day-Ahead RSG Production Cost Amount for a Resource asset</u> ($); the hourly Day-Ahead RSG Production Cost credit amount. = IF {   DA_RSG_ELIGIBILITY   =   "Y", THEN   [   (   DA_RSG_PC   )   *   ( -1 )   ], ELSE   0   }
 
 DA_PC_AMT_MIT
 
 <u>Hourly Day-Ahead Mitigated RSG Production Cost Amount for a Generation Resource asset ($); the hourly Day-Ahead Mitigated RSG</u> Production Cost credit amount for a Generation Resource.
 
-= IF {   IMM(DA)__RSG_MITIGATION = “Y” THEN  [  ( DA_RSG_MIT_PC ) * ( -1 ) ], ELSE   0   } DA_PC_AMT_TOTAL <u>Daily Day-Ahead RSG Production Cost Amount ($); the daily summation</u> of the Hourly Day-Ahead RSG Production Cost Amount. = Σ H ( DA_PC_AMT ) DA_PC_AMT_MIT_TOTAL <u>Daily Day-Ahead Mitigated RSG Production Cost Amount ($); the daily</u> summation of the Hourly Day-Ahead Mitigated RSG Production Cost Amount for a Generation Resource. = Σ H ( DA_PC_AMT_MIT ) DA_MWP_AMT <u>Daily Day-Ahead RSG MWP Amount ($); represents the daily amount of</u> Production Costs not covered by the Asset's energy value. = MIN [  0,  (  DA_PC_AMT_TOTAL  -  DA_RSG_EN_VAL_TOTAL  )  ] DA_MWP_MIT_AMT <u>Daily Day-Ahead RSG Mitigated MWP Amount ($); represents the daily</u> amount of the IMM calculated Production Costs not covered by the Generation Resource asset's energy value. = MIN [   0,   (   DA_PC_AMT_MIT_TOTAL   - DA_IMM_RSG_EN_VAL_TOTAL   )    ] DA_RSG_ELIG_HRS <u>Day-Ahead RSG Eligibility Hour Count by asset (Integer); this integer</u> represents the total number of hours during an Operating Day where the related asset is eligible to receive the Day-Ahead RSG MWP. = Σ Hr-Asset [ IF DA_RSG_ELIGIBILITY  =   "Y" ) , THEN   1 , ELSE   0   ]
-
-*^DA_ASOF_MWP <u>Hourly Day-Ahead As Offered MWP ($); the hourly credit the participant</u> will receive if they are not mitigated by the IMM. Note this credit amount is displayed as a positive amount and represents the amount in dollars per Hour MISO will pay the participant if not mitigated. Each Hour is rounded to the nearest cent with any rounding error being carried forward to the next hour of the day. Rounding error does not carry from one Operating Day to another. = IF [   DA_RSG_ELIGIBILITY   =   "Y" , THEN   (   DA_MWP_AMT   /   DA_RSG_ELIG_HRS   )   *   ( -1 ),
+= IF {   IMM(DA)__RSG_MITIGATION = “Y” THEN  [  ( DA_RSG_MIT_PC ) * ( -1 ) ], ELSE   0   } DA_PC_AMT_TOTAL <u>Daily Day-Ahead RSG Production Cost Amount ($); the daily summation</u> of the Hourly Day-Ahead RSG Production Cost Amount. = Σ H ( DA_PC_AMT ) DA_PC_AMT_MIT_TOTAL <u>Daily Day-Ahead Mitigated RSG Production Cost Amount ($); the daily</u> summation of the Hourly Day-Ahead Mitigated RSG Production Cost Amount for a Generation Resource. = Σ H ( DA_PC_AMT_MIT ) DA_MWP_AMT <u>Daily Day-Ahead RSG MWP Amount ($); represents the daily amount of</u> Production Costs not covered by the Asset's energy value. = MIN [  0,  (  DA_PC_AMT_TOTAL  -  DA_RSG_EN_VAL_TOTAL  )  ] DA_MWP_MIT_AMT <u>Daily Day-Ahead RSG Mitigated MWP Amount ($); represents the daily</u> amount of the IMM calculated Production Costs not covered by the Generation Resource asset's energy value. = MIN [   0,   (   DA_PC_AMT_MIT_TOTAL   - DA_IMM_RSG_EN_VAL_TOTAL   )    ] DA_RSG_ELIG_HRS <u>Day-Ahead RSG Eligibility Hour Count by asset (Integer); this integer</u> represents the total number of hours during an Operating Day where the related asset is eligible to receive the Day-Ahead RSG MWP. = Σ Hr-Asset [ IF DA_RSG_ELIGIBILITY  =   "Y" ) , THEN   1 , ELSE   0   ] *^DA_ASOF_MWP <u>Hourly Day-Ahead As Offered MWP ($); the hourly credit the participant</u> will receive if they are not mitigated by the IMM. Note this credit amount is displayed as a positive amount and represents the amount in dollars per Hour MISO will pay the participant if not mitigated. Each Hour is rounded to the nearest cent with any rounding error being carried forward to the next hour of the day. Rounding error does not carry from one Operating Day to another. = IF [   DA_RSG_ELIGIBILITY   =   "Y" , THEN   (   DA_MWP_AMT   /   DA_RSG_ELIG_HRS   )   *   ( -1 ),
 
 ##### ELSE   0   ]
 
@@ -2323,9 +2327,7 @@ TUC_ELMP_MWP
 
 <u>Hourly Total Day-Ahead “UP-to-TUC” Interchange Schedule ELMP MWP Amount ($); represents total hourly “UP-to-TUC” Interchange Schedule</u> ELMP MWP for a given Asset Owner at a Commercial Pricing Node. = ΣTransactions (TUC_WO_ELMP_MWP) +
 
-ΣTransactions (TUC_WI_ELMP_MWP) +
-
-ΣTransactions (TUC_WT_ELMP_MWP)
+ΣTransactions (TUC_WI_ELMP_MWP) + ΣTransactions (TUC_WT_ELMP_MWP)
 
 ### **B.12.3.6 Intermediate Calculation for DA_ELMP_MWP**
 
@@ -2333,7 +2335,9 @@ DA_ELMP_MWP_HR
 
 <u>Hourly Total Day-Ahead ELMP MWPs Amount ($); for a given Asset</u> Owner at a Commercial Pricing Node. It is the sum of MR_ELMP_MWP, VIRT_ ELMP_ELMP, DB_ ELMP_MWP, DISP_ ELMP_MWP, and TUC_ELMP_MWP.
 
-= (-1) * MR_ ELMP_MWP + (-1) * VIRT_ELMP_MWP + (-1) * DA_DB_ ELMP_MWP + DISP_ ELMP_MWP + TUC_ ELMP_MWP
+= (-1) * MR_ ELMP_MWP + (-1) * VIRT_ELMP_MWP +
+
+(-1) * DA_DB_ ELMP_MWP + DISP_ ELMP_MWP + TUC_ ELMP_MWP
 
 ### **B.12.4 Charge Type Calculation for DA_RSG_MWP**
 
@@ -2407,9 +2411,7 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 
 <u>Hourly Day-Ahead Regulation Operation Volume (MWh); the amount of</u> Regulating Reserve in the Day-Ahead Energy and Operating Reserve Market for a qualified Resource.
 
-*DA_REG_MCP
-
-<u>Hourly Day-Ahead Regulation Market Clearing Price ($/MWh); the hourly</u> Regulating Reserve Market Clearing Price at a Commercial Pricing Node.
+*DA_REG_MCP <u>Hourly Day-Ahead Regulation Market Clearing Price ($/MWh); the hourly</u> Regulating Reserve Market Clearing Price at a Commercial Pricing Node.
 
 ### **B.14.2 Intermediate Calculations for DA_ASM_REG**
 
@@ -2503,7 +2505,9 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 
 ### **B.17.1 Calculation Inputs for DA_RC_AMT**
 
-*DA_URC_VOL <u>Hourly Day-Ahead Cleared Up Ramp Capability Volume (MWh); the</u> amount of Up Ramp Capability cleared in the Day-Ahead Energy and Operating Reserve Market by a participating Resource. *DA_URC_MCP <u>Hourly Day-Ahead Up Ramp Capability Market Clearing Price ($/MWh);</u> the hourly Up Ramp Capability Market Clearing Price at a Commercial Pricing Node.
+*DA_URC_VOL <u>Hourly Day-Ahead Cleared Up Ramp Capability Volume (MWh); the</u> amount of Up Ramp Capability cleared in the Day-Ahead Energy and Operating Reserve Market by a participating Resource.
+
+*DA_URC_MCP <u>Hourly Day-Ahead Up Ramp Capability Market Clearing Price ($/MWh);</u> the hourly Up Ramp Capability Market Clearing Price at a Commercial Pricing Node.
 
 *DA_DRC_VOL <u>Hourly Day-Ahead Cleared Down Ramp Capability Volume (MWh); the</u> amount of Down Ramp Capability cleared in the Day-Ahead Energy and Operating Reserve Market by a participating Resource.
 
@@ -3151,7 +3155,7 @@ AO_FEAS_ACT PK_TYP
 
 AO_INFEAS PK_TYP
 
-##### <u>Amount for an AO’s Infeasible ARRs ($).</u>
+<u>Amount for an AO’s Infeasible ARRs ($).</u>
 
 = Σ AO ((1 / ARR_DUR PK_TYP) * (ARR_INFEAS_MW PK_TYP  * ARR_PRC PK_TYP))
 
@@ -3251,11 +3255,9 @@ AO_AZ_ALC_SHIFTPK_TYP
 
 <u>ARR Zone Shifting Allocation for an AO (MW); Allocation</u> (SHIFT_ALLOC) of Shifting MWs for an AO in an ARR Zone.
 
-AO_AZ_ALC_NON_SHIFTPK_TYP
+AO_AZ_ALC_NON_SHIFTPK_TYP <u>ARR Zone Non-Shifting Allocation for an AO (MW); Allocation</u> (NON_SHIFT_ALLOC) of Non-Shifting MWs for an AO in an ARR Zone.
 
-<u>ARR Zone Non-Shifting Allocation for an AO (MW); Allocation</u> (NON_SHIFT_ALLOC) of Non-Shifting MWs for an AO in an ARR Zone.
-
-*AO_ARR_STG2_DET_ADJ <u>ARR Stage2 Distribution Determinants Adjustments; Nomination and</u> Allocation adjustments due to Retail Load Shift in an ARR Zone.
+- *AO_ARR_STG2_DET_ADJ <u>ARR Stage2 Distribution Determinants Adjustments; Nomination and</u> Allocation adjustments due to Retail Load Shift in an ARR Zone.
 
 AO_AZ_CAP_RLS_DLTPK_TYP <u>ARR Zone Nomination Cap Delta (MW); the delta volume (SHIFT_NOM</u> from the AO_ARR_STG2_DET_ADJ) to be applied to the AO’s Shifting Nomination Cap (AO_AZ_CAP_SHIFT) in the ARR Zone due to Retail Load Shift.
 
@@ -3269,9 +3271,7 @@ MISO_STG2_DLS PK_TYP <u>Stage 2 dollar amount for all MISO ($);</u> = MAX ((MISO
 
 = (AO_STG2_MW PK_TYP / MISO_STG2_MW_ PK_TYP)
 
-AO_STG2_DIST ON_PEAK <u>On Peak Stage 2 Distribution amount for an AO ($).</u> IF { [ MISO_STG2_DLS ON_PEAK > 0 ], THEN  [ -1 * (AO_STG2_RS ON PEAK  *_MISO_STG2_DLS ON_PEAK ) ] , ELSE 0 }
-
-AO_STG2_DIST OFF_PEAK <u>Off Peak Stage 2 Distribution amount for an AO ($).</u> IF { [ MISO_STG2_DLS OFF_PEAK > 0 ], THEN  [ -1 * (AO_STG2_RS OFF PEAK  * MISO_STG2_DLS OFF_PEAK) ] , ELSE 0 }
+AO_STG2_DIST ON_PEAK <u>On Peak Stage 2 Distribution amount for an AO ($).</u> IF { [ MISO_STG2_DLS ON_PEAK > 0 ], THEN  [ -1 * (AO_STG2_RS ON PEAK  *_MISO_STG2_DLS ON_PEAK ) ] , ELSE 0 } AO_STG2_DIST OFF_PEAK <u>Off Peak Stage 2 Distribution amount for an AO ($).</u> IF { [ MISO_STG2_DLS OFF_PEAK > 0 ], THEN  [ -1 * (AO_STG2_RS OFF PEAK  * MISO_STG2_DLS OFF_PEAK) ] , ELSE 0 }
 
 ### **C.12.3 Charge Type Calculation for FTR_ARR_STG2_DIST**
 
@@ -3452,7 +3452,9 @@ DA_GFAOB_RBT_LS_HR
 
 DA_GFACO_RBT_LS_HR
 
-<u>Hourly Day-Ahead Losses Rebate on Carved-Out GFA Transaction Amounts ($); this calculation is performed for Commercial Pricing Nodes</u> where the AO has Day-Ahead Carved-Out GFA Transactions. The result represents the AO's total hourly losses rebate of charges and credits that were assessed in the Day-Ahead Asset Energy Amount and Day-Ahead Non-Asset Energy Amount charge types related to Day-Ahead CarvedOut GFA Transactions. The hourly values are displayed beneath the Charge Type total in the Line Item section of the statement. Please refer to the previously defined calculation definition of this component.
+<u>Hourly Day-Ahead Losses Rebate on Carved-Out GFA Transaction</u>
+
+<u>Amounts ($); this calculation is performed for Commercial Pricing Nodes</u> where the AO has Day-Ahead Carved-Out GFA Transactions. The result represents the AO's total hourly losses rebate of charges and credits that were assessed in the Day-Ahead Asset Energy Amount and Day-Ahead Non-Asset Energy Amount charge types related to Day-Ahead CarvedOut GFA Transactions. The hourly values are displayed beneath the Charge Type total in the Line Item section of the statement. Please refer to the previously defined calculation definition of this component.
 
 MISO_DA_GFACO_RBT_LS_HR
 
@@ -3560,7 +3562,7 @@ The Real-Time FBT Congestion Amount, including billing determinants, is displaye
 
 *RT_FINPseudo_Buyer <u>Hourly Real-Time (pseudo) FBT Volume where the AO is the Transaction Buyer (MWh); the Buyer is defined as the AO that receives</u> the FBT volume at the sink Commercial Pricing Node. The transaction volume is always presented as a positive value.
 
-- *RT_FINPseudo_Seller
+*RT_FINPseudo_Seller
 
 <u>Hourly Real-Time (pseudo) FBT Volume where the AO is the Transaction Seller (MWh); the Seller is defined as the AO that supplies</u> the FBT volume at the source Commercial Pricing Node. The transaction volume is always presented as a positive value.
 
@@ -3568,9 +3570,7 @@ The Real-Time FBT Congestion Amount, including billing determinants, is displaye
 
 <u>Hourly Day-Ahead Carved-Out GFA Transaction Volume at the Commercial Pricing Node (MWh); a transaction related to a contract that</u> has been specifically classified as a Grandfathered Carved-Out Transaction. The buyer is defined as the AO that receives the transaction volume at the sink Commercial Pricing Node. The transaction volume is always presented as a positive value. If the AO is both the buyer and seller, the FBT will be listed for each end of the transaction.
 
-*DA_GFACOSeller
-
-<u>Hourly Day-Ahead Carved-Out GFA Transaction Volume at the Commercial Pricing Node (MWh); a transaction related to a contract that</u> has been specifically classified as a Grandfathered Carved-Out Transaction. The seller is defined as the AO that provides the transaction volume at the source Commercial Pricing Node. The transaction volume is always presented as a positive value. If the AO is both the buyer and seller, the FBT will be listed for each end of the transaction.
+*DA_GFACOSeller <u>Hourly Day-Ahead Carved-Out GFA Transaction Volume at the Commercial Pricing Node (MWh); a transaction related to a contract that</u> has been specifically classified as a Grandfathered Carved-Out Transaction. The seller is defined as the AO that provides the transaction volume at the source Commercial Pricing Node. The transaction volume is always presented as a positive value. If the AO is both the buyer and seller, the FBT will be listed for each end of the transaction.
 
 *RT_GFACOBuyer
 
@@ -3932,7 +3932,13 @@ Hourly Day-Ahead DRR II Schedule Volume (MWh); the calculated volume representin
 
 ### **D.8.2 Intermediate Calculations for RT_SCHD_24_ALC**
 
-RT_ASSET_IMB <u>Hourly Real-Time Asset Imbalance (MWh); the difference between an</u> asset's Real-Time volume and its Day-Ahead volume. RT_BLL_MTR -  DA_SCHD +  DRR_ADJ_MTR  + RT_DRRII_INJ_VOL - DA_DRRII_SCHD_VOL NET_RT_PHYS_BUY <u>Hourly Administration Volume resulting from PBT Buying (MWh); Real-</u> Time volume greater than Day-Ahead and Selling Real-Time volume less than Day-Ahead at a Commercial Pricing Node. = MAX {   0, [   ΣRT_PHYSBuyer   -   ΣDA_PHYSBuyer   ]   }   + MAX {   0 ,   [   ΣDA_PHYSSeller     -   ΣRT_PHYSSeller    ]   }
+RT_ASSET_IMB <u>Hourly Real-Time Asset Imbalance (MWh); the difference between an</u> asset's Real-Time volume and its Day-Ahead volume. RT_BLL_MTR -  DA_SCHD +  DRR_ADJ_MTR  + RT_DRRII_INJ_VOL - DA_DRRII_SCHD_VOL
+
+NET_RT_PHYS_BUY
+
+<u>Hourly Administration Volume resulting from PBT Buying (MWh); Real-</u> Time volume greater than Day-Ahead and Selling Real-Time volume less than Day-Ahead at a Commercial Pricing Node.
+
+= MAX {   0, [   ΣRT_PHYSBuyer   -   ΣDA_PHYSBuyer   ]   }   + MAX {   0 ,   [   ΣDA_PHYSSeller     -   ΣRT_PHYSSeller    ]   }
 
 NET_RT_PHYS_SELL <u>Hourly Administration Volume resulting from PBT Selling (MWh); Real-</u> Time volume greater than Day-Ahead and Buying Real-Time volume less than Day-Ahead at a Commercial Pricing Node.
 
@@ -3966,9 +3972,13 @@ RT_NET_SELL_S24_ADMIN_INT <u>Hourly Schedule 24 Administration Volume for an AO 
 
 = MAX [   Σ ( RT_FINSeller ) ,   NET_RT_PHYS_SELL   ]
 
-RT_PSEUDO_VOL <u>Hourly Pseudo Real-Time FBT Volume (MWh); for an AO at a</u> Commercial Pricing Node.
+RT_PSEUDO_VOL
 
-= Σ (RT_FINPseudo-Buyer )   +   Σ (RT_FINPseudo-Seller) *RT_S24_ADMIN_VOL <u>Real-Time Schedule 24 Administration Volume (MWh); for an AO at a</u> Commercial Pricing Node.
+<u>Hourly Pseudo Real-Time FBT Volume (MWh); for an AO at a</u> Commercial Pricing Node.
+
+= Σ (RT_FINPseudo-Buyer )   +   Σ (RT_FINPseudo-Seller)
+
+*RT_S24_ADMIN_VOL <u>Real-Time Schedule 24 Administration Volume (MWh); for an AO at a</u> Commercial Pricing Node.
 
 =  RT_NET_SELL_S24_ADMIN  +  RT_NET_SELL_S24_ADMIN_INT +   RT_NET_BUY_S24_ADMIN   + RT_NET_BUY_S24_ADMIN_INT   +   RT_PSEUDO_VOL
 
@@ -4096,9 +4106,11 @@ METHOD_C
 
 <u>Individual Real-Time Miscellaneous Transaction Record</u> ($); the charge or credit resulting from a miscellaneous transaction for an AO. The result is rounded to the nearest cent and displayed in dollars.
 
-- = METHOD_A  +  METHOD_B  +  METHOD_C
+   - = METHOD_A  +  METHOD_B  +  METHOD_C
 
-*RT_MISC <u>Daily Real-Time Miscellaneous Transaction Record</u> ($); the total charge or credit resulting from all miscellaneous transactions for an AO.
+- *RT_MISC
+
+<u>Daily Real-Time Miscellaneous Transaction Record</u> ($); the total charge or credit resulting from all miscellaneous transactions for an AO.
 
 = Σ ( RT_MISC_RECORD )
 
@@ -4208,7 +4220,9 @@ RT_GFACO_VOLBuyer
 
 <u>Total Hourly Real-Time Carved-Out GFA Transaction supply obligation volume for an AO at a single Non-Interface Commercial Pricing Node</u> (MWh); the AO is buying Real-Time Carved-Out GFA Transactions and as such the supply acts as an injection at the Commercial Pricing Node. = ΣTransactions (   ( -1 )   *   RT_GFACOBuyer   )
 
-RT_GFACO_VOLSeller <u>Total Hourly Real-Time Carved-Out GFA Transaction load obligation volume for an AO at a single Non-Interface Commercial Pricing Node</u> (MWh); the AO is selling Real-Time Carved-Out GFA Transactions and as such the supply acts as a withdrawal at the Commercial Pricing Node. = ΣTransactions ( RT_GFACOSeller )
+RT_GFACO_VOLSeller
+
+<u>Total Hourly Real-Time Carved-Out GFA Transaction load obligation volume for an AO at a single Non-Interface Commercial Pricing Node</u> (MWh); the AO is selling Real-Time Carved-Out GFA Transactions and as such the supply acts as a withdrawal at the Commercial Pricing Node. = ΣTransactions ( RT_GFACOSeller )
 
 RT_GFACO_VOLNet <u>Net Total Hourly Real-Time Carved-Out GFA Transaction obligation volume at a Non-Interface Commercial Pricing Node (MWh).</u> = RT_GFACO_VOLBuyer   +   RT_GFACO_VOLSeller
 
@@ -4397,23 +4411,31 @@ DA_JOA_FG
 
 <u>Single Hour Day-Ahead Flowgate Charge or Credit for MISO ($); the</u> charge or credit resulting from a Day-Ahead JOA coordination event. A positive value indicates a charge to MISO; a negative value represents a credit to MISO. The shadow price of the party that is reducing their FFE is always used to determine the cost of the response. = IF (   DA_MW_RESPONSE   <   0 ,   THEN  MISO_DA_SP ,  ELSE CP_DA_SP   )   *   DA_MW_RESPONSE
 
-MISO_DA_JOA <u>Hourly MISO Day-Ahead JOA ($); the total MISO Day-Ahead cost for all</u> JOA flowgates for a single Hour. A positive amount represents a net payable for MISO while a negative value represents a net receivable for MISO. = ΣJOA-FG DA_JOA_FG
+MISO_DA_JOA
+
+<u>Hourly MISO Day-Ahead JOA ($); the total MISO Day-Ahead cost for all</u> JOA flowgates for a single Hour. A positive amount represents a net payable for MISO while a negative value represents a net receivable for MISO. = ΣJOA-FG DA_JOA_FG
 
 ### **D.13.2.3 Calculation Inputs for the Real-Time Portion of MISO JOA Uplift**
 
-MISO_RT_SP <u>Hourly MISO Real-Time Shadow Price for a single Flowgate ($/MWh);</u> the Real-Time Energy and Operating Reserve Market clearing price for a Flowgate is equivalent to the cost of congestion across the defined flowgate per MWh. There are many flowgates between MISO and Counter Party ISOs. Each Flowgate will have a unique Shadow Price per Hour.
+MISO_RT_SP
+
+<u>Hourly MISO Real-Time Shadow Price for a single Flowgate ($/MWh);</u> the Real-Time Energy and Operating Reserve Market clearing price for a Flowgate is equivalent to the cost of congestion across the defined flowgate per MWh. There are many flowgates between MISO and Counter Party ISOs. Each Flowgate will have a unique Shadow Price per Hour.
 
 CP_RT_SP
 
 <u>Hourly Counter Party ISO Real-Time Shadow Price for a single Flowgate</u> ($/MWh); the Real-Time Energy and Operating Reserve Market clearing price for a Flowgate is equivalent to the cost of congestion across the defined flowgate per MWh. There are many flowgates between MISO and Counter Party ISOs. Each Flowgate will have a unique Shadow Price per Hour.
 
-DA_MW_RESPONSE <u>Hourly MWh Adjustment to a Day-Ahead MISO FFE Flowgate (MWh); a</u> positive value indicates that MISO requested additional FFEs and a negative value indicates that the Counter Party ISO requested additional FFEs. Please refer to the previously defined calculation definition of this component.
+DA_MW_RESPONSE
+
+<u>Hourly MWh Adjustment to a Day-Ahead MISO FFE Flowgate (MWh); a</u> positive value indicates that MISO requested additional FFEs and a negative value indicates that the Counter Party ISO requested additional FFEs. Please refer to the previously defined calculation definition of this component.
 
 MISO_RT_MF
 
 <u>Hourly MISO Real-Time Energy and Operating Reserve Market Flow for a Flowgate (MWh); this value is the actual megawatt flow that occurred</u> across the flowgate for an Hour.
 
-CP_RT_MF <u>Hourly Counter Party ISO Real-Time Energy and Operating Reserve Market Flow for a Flowgate (MWh); this value is the actual megawatt</u> flow that occurred across the flowgate for an Hour. CP_FFE <u>ISO Counter Party FFE for a Flowgate (MWh); the allowable flowgate</u> capacity for the ISO. MISO_FFE <u>MISO FFE for a Flowgate (MWH); the allowable flowgate capacity for</u> MISO.
+CP_RT_MF <u>Hourly Counter Party ISO Real-Time Energy and Operating Reserve Market Flow for a Flowgate (MWh); this value is the actual megawatt</u> flow that occurred across the flowgate for an Hour. CP_FFE <u>ISO Counter Party FFE for a Flowgate (MWh); the allowable flowgate</u> capacity for the ISO.
+
+MISO_FFE <u>MISO FFE for a Flowgate (MWH); the allowable flowgate capacity for</u> MISO.
 
 RTO_MON
 
@@ -4509,7 +4531,7 @@ MISO_RT_GFACO_RBT_CG <u>Hourly MISO Real-Time Carved-Out GFA Congestion Rebates 
 
 ^*MISO_RT_GFACO_DIST <u>Hourly Total Carved-Out GFA Congestion Rebate Distribution Amount</u> ($); the total amount needed to fund the Day-Ahead and Real-Time Carved-Out GFA Transaction congestion rebates that did not get funded from MISO held Carved-Out FTRs. This amount is limited so that excess congestion is not distributed through this charge type.
 
-= MAX {   0 ,   [   ( -1 )   *   (   MISO_DA_GFACO_RBT_CG   + MISO_RT_GFACO_RBT_CG   )   ]   -
+- = MAX {   0 ,   [   ( -1 )   *   (   MISO_DA_GFACO_RBT_CG   + MISO_RT_GFACO_RBT_CG   )   ]   -
 
 [   ( -1 )   *   FTR_HR_ALC_FCT   *   MISO_CO_FTR_TARG_CR ]   }
 
@@ -4537,7 +4559,9 @@ represents the sum of all RSG First Pass Distribution Amounts charged to all AOs
 
 *MISO_RT_RSG_MWP <u>Hourly MISO Real-Time RSG MWPs Total Amount ($); represents the</u> sum of all Real-Time RSG Make-Whole Payments, excluding commitment cancellations. =∑ MISO (  IF CANCEL_FL = ‘Y’ THEN 0,  ELSE RT_RSG_ASSET_CR_HR   )
 
-*MISO_RT_RSG_MWP_CNCL <u>Hourly Real-Time RSG MWP Amount ($); for an AO. The result is</u> rounded to the nearest cent. This amount represents the total amount for the Operating Hour paid to units whose commitments were subsequently cancelled. = ∑MISO ( IF CANCEL_FL = ‘Y’ THEN RT_RSG_ASSET_CR_HR , ELSE 0  ) *^MISO_RT_RSG_DIST2 <u>Hourly MISO Real-Time RSG Second Pass Distribution Uplift Amount</u> ($); the hourly amount is only calculated when total Make Whole Payments exceed the amount which can be distributed via the first pass charge type (RT_RSG_DIST1). =  [ MISO_RT_RSG_MWP *  ( -1 ) ]  -  MISO_RT_RSG_DIST1   + [ MISO_RT_RSG_MWP_CNCL *  ( -1 ) ]
+*MISO_RT_RSG_MWP_CNCL <u>Hourly Real-Time RSG MWP Amount ($); for an AO. The result is</u> rounded to the nearest cent. This amount represents the total amount for the Operating Hour paid to units whose commitments were subsequently cancelled. = ∑MISO ( IF CANCEL_FL = ‘Y’ THEN RT_RSG_ASSET_CR_HR , ELSE 0  ) *^MISO_RT_RSG_DIST2 <u>Hourly MISO Real-Time RSG Second Pass Distribution Uplift Amount</u> ($); the hourly amount is only calculated when total Make Whole Payments exceed the amount which can be distributed via the first pass charge type (RT_RSG_DIST1).
+
+- =  [ MISO_RT_RSG_MWP *  ( -1 ) ]  -  MISO_RT_RSG_DIST1   + [ MISO_RT_RSG_MWP_CNCL *  ( -1 ) ]
 
 ### **D.13.6 Real Time Contingency Reserve Deployment Failure Charge Uplift Amount**
 
@@ -4689,9 +4713,7 @@ There are no intermediate calculations.
 
 <u>Hourly MISO Real-Time RSG Second Pass Distribution Uplift Amount</u> ($); the hourly amount is only calculated when MISO Real-Time committed volume exceeds the total MISO Real-Time RSG Distribution Volume. Please refer to the previously defined calculation definition of this component.
 
-*^MISO_RC_DIST <u>Hourly MISO Ramp Capability Distribution Uplift ($); the hourly amount is</u> the sum of the Hourly Day-Ahead Ramp Capability Amounts and Hourly Real-Time Ramp Capability Amount. MISO_RT_RNU <u>MISO Hourly Revenue Neutrality Adjustment Credit or Charge Amount</u> ($); the total hourly Revenue Neutrality Amount to be dispersed to AOs. =   RI_UPLIFT   +   JOA_MISO_UPLIFT   +   MISO_RT_RSG_DIST2   + MISO_RT_GFAOB_DIST   +   MISO_RT_GFACO_DIST   + MISO_CRDFC_UPLIFT   +   MISO_PV_MWP_UPLIFT   + MISO_DRR_COMP_UPL + MISO_TOT_MIL_UPL + MISO_RC_DIST + MISO_STRDFC_UPLIFT N_GFA_ARC <u>Hourly Real-Time Billable Schedule less Grandfathered Agreement Transaction Volume and Real-Time ARC Adjustment (MWh); please</u> refer to the previously defined calculation definition of this component. RT_PHYS_EXP <u>Hourly Total Real-Time Physical Export Volume for an AO (MWh); the</u> daily sum of PBT export volumes originating inside of MISO, excluding EAR Export Schedules and CTS transactions. Each transaction is evaluated on its own and then summed per AO. Note that the following equation nets out physical schedule imports and wheel through transactions. This total results in the exclusion of wheel through transactions and imports. = ΣAO -  Transactions (   MAX {   [IF RT_PHYS_TYPE = ‘CTS’ THEN 0 ELSE RT_PHYSBuyer]   +   [   RT_PHYSSeller   *   ( -1 )   ] ,   0   }   ) AO_LRS_VOL <u>Hourly AO Total LRS Volume (MWh); represents the total load volume</u> including physical exports (Wheel-Out transactions) out of MISO for an AO. Physical exports do not include pseudo tie schedules or Carved-Out Grandfather Agreement Transactions. = ΣAO [   IF (   N_GFA_ARC   >   0 ,   THEN   N_GFA_ARC ,   ELSE   0   ) ]   +   RT_PHYS_EXP
-
-*^MISO_LRS_FCTAO <u>AO to MISO LRS Factor (factor); the ratio of an AO’s total positive meter</u> volumes (Load) divided by MISO total. The result is an hourly factor per AO that is rounded to eight decimal places. = AO_LRS_VOL   /   MISO ( AO_LRS_VOL )
+*^MISO_RC_DIST <u>Hourly MISO Ramp Capability Distribution Uplift ($); the hourly amount is</u> the sum of the Hourly Day-Ahead Ramp Capability Amounts and Hourly Real-Time Ramp Capability Amount. MISO_RT_RNU <u>MISO Hourly Revenue Neutrality Adjustment Credit or Charge Amount</u> ($); the total hourly Revenue Neutrality Amount to be dispersed to AOs. =   RI_UPLIFT   +   JOA_MISO_UPLIFT   +   MISO_RT_RSG_DIST2   + MISO_RT_GFAOB_DIST   +   MISO_RT_GFACO_DIST   + MISO_CRDFC_UPLIFT   +   MISO_PV_MWP_UPLIFT   + MISO_DRR_COMP_UPL + MISO_TOT_MIL_UPL + MISO_RC_DIST + MISO_STRDFC_UPLIFT N_GFA_ARC <u>Hourly Real-Time Billable Schedule less Grandfathered Agreement Transaction Volume and Real-Time ARC Adjustment (MWh); please</u> refer to the previously defined calculation definition of this component. RT_PHYS_EXP <u>Hourly Total Real-Time Physical Export Volume for an AO (MWh); the</u> daily sum of PBT export volumes originating inside of MISO, excluding EAR Export Schedules and CTS transactions. Each transaction is evaluated on its own and then summed per AO. Note that the following equation nets out physical schedule imports and wheel through transactions. This total results in the exclusion of wheel through transactions and imports. = ΣAO -  Transactions (   MAX {   [IF RT_PHYS_TYPE = ‘CTS’ THEN 0 ELSE RT_PHYSBuyer]   +   [   RT_PHYSSeller   *   ( -1 )   ] ,   0   }   ) AO_LRS_VOL <u>Hourly AO Total LRS Volume (MWh); represents the total load volume</u> including physical exports (Wheel-Out transactions) out of MISO for an AO. Physical exports do not include pseudo tie schedules or Carved-Out Grandfather Agreement Transactions. = ΣAO [   IF (   N_GFA_ARC   >   0 ,   THEN   N_GFA_ARC ,   ELSE   0   ) ]   +   RT_PHYS_EXP *^MISO_LRS_FCTAO <u>AO to MISO LRS Factor (factor); the ratio of an AO’s total positive meter</u> volumes (Load) divided by MISO total. The result is an hourly factor per AO that is rounded to eight decimal places. = AO_LRS_VOL   /   MISO ( AO_LRS_VOL )
 
 ### **D.13.12.2 Charge Type Calculation for RT_RNU**
 
@@ -4805,7 +4827,11 @@ The CMC_DIST amount funds Real-Time RSG MWP Amount credits paid to units committ
 
 ### **D.14.2.1 Intermediate Calculations for CMC_DIST**
 
-AEI <u>Hourly Real-Time Actual Energy Injection Volume for RAC resources called on for constraint management purposes (MWh); represents the</u> Real-Time Billable Meter injection volume for resources (other than DRR II Resources), plus the calculated injection volume for DRR IIs, both types committed by the Transmission Provider in the RAC processes. = MIN ( RT_BLL_MTRGEN + RT_DRRII_INJ_VOL, 0 ) AEW <u>Hourly Actual Energy Withdrawal (MWh); this value represents the</u> billable meter volume for load assets and DRR IIs, which is actual meter volume, or, if unavailable, Metered Alternate Volume, less LBA residual load volume (RT_ADJ_MTR). Please refer to the previously defined calculation definition of this component. GEN_PERF <u>Hourly Generation Performance Volume (MWh); for a single Generation</u> Resource. A positive value represents the actual performance of a Generation Resource. The Hourly Real-Time Billable Volume is used less any Residual Load volume when the Generation Resource is acting as the assigned Residual Load asset. = MIN ( RT_BLL_MTRGEN + RT_DRRII_INJ_VOL - RT_ADJ_MTR, 0 ) * - 1 RT_CO_GEN_PCT <u>Hourly Real-Time Generation Carved-Out Grandfathered Agreement Transaction Ratio (%); The ratio of tagged Carved-Out transaction MW</u> sourcing at the asset to the Maximum of the Day-Ahead Cleared Injection MW or the Real-Time Generation Performance.
+|AEI|Hourly Real-Time Actual Energy Injection Volume for RAC resources<br>called on for constraint management purposes (MWh); represents the<br>Real-Time Billable Meter injection volume for resources (other than DRR<br>II Resources), plus the calculated injection volume for DRR IIs, both<br>types committed by the Transmission Provider in the RAC processes.<br>= MIN ( RT_BLL_MTRGEN+ RT_DRRII_INJ_VOL, 0 )|
+|---|---|
+|AEW|Hourly Actual Energy Withdrawal(MWh); this value represents the<br>billable meter volume for load assets and DRR IIs, which is actual meter<br>volume, or, if unavailable, Metered Alternate Volume, less LBA residual<br>load volume (RT_ADJ_MTR). Please refer to the previously defined<br>calculation definition of this component.|
+|GEN_PERF|Hourly Generation Performance Volume(MWh); for a single Generation<br>Resource. A positive value represents the actual performance of a<br>Generation Resource. The Hourly Real-Time Billable Volume is used<br>less any Residual Load volume when the Generation Resource is acting<br>as the assigned Residual Load asset.<br>= MIN ( RT_BLL_MTRGEN+ RT_DRRII_INJ_VOL - RT_ADJ_MTR, 0 ) * -<br>1|
+|RT_CO_GEN_PCT|Hourly Real-Time Generation Carved-Out Grandfathered Agreement<br>Transaction Ratio(%); The ratio of tagged Carved-Out transaction MW<br>sourcing at the asset to the Maximum of the Day-Ahead Cleared<br>Injection MW or the Real-Time Generation Performance.|
 
 = IF ( MAX ( -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL), GEN_PERF ) )= 0 , THEN 0, ELSE MIN { [ΣTransactions ( RT_GFACOSeller ) / MAX ( -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ), GEN_PERF) ] , 1 } )
 
@@ -4839,9 +4865,7 @@ CMC_NDL_VIRT_VOL <u>Hourly Constraint Management Charge Notification Deadline Vi
 
 - = (  DA_VSCHDSeller  +    DA_VSCHDBuyer  ) * CCF
 
-CMC_NDL_PHYS_IMP_VOL
-
-<u>Hourly Constraint Management Charge Notification Deadline Physical Import Imbalance Volume (MWh); represents any deviation between the</u> Real-Time Import schedule at the Notification Deadline and the Day-
+CMC_NDL_PHYS_IMP_VOL <u>Hourly Constraint Management Charge Notification Deadline Physical Import Imbalance Volume (MWh); represents any deviation between the</u> Real-Time Import schedule at the Notification Deadline and the Day-
 
 Ahead import schedule.  CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ’Y’ THEN 0 ELSEIF RT_PHYS_TYPE = ’CTS’ THEN 0 ELSE ( NDL_PHYSSeller - DA_PHYSSeller ) * CCF CMC_NDL_PHYS_EXP_VOL <u>Hourly Constraint Management Charge Notification Deadline Physical Export Imbalance Volume (MWh); represents any deviation between the</u> Day-Ahead Export schedule and the Real-Time export schedule at the Notification Deadline. CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ‘Y’ THEN 0 ELSEIF RT_PHYS_ TYPE = ‘CTS’ THEN 0 ELSE ( DA_PHYSBuyer – NDL_PHYSBuyer ) * CCF CMC_NDL_FIN_VOL <u>Hourly Constraint Management Charge Notification Deadline Financial Schedule Volume (MWh); represents the negative of the Financial</u> Schedule volume if the AO is the Seller at the Source or the Financial Schedule volume if the AO is the Buyer at the Sink. The Constraint Contribution Factor is determined at the Delivery Point. Any Real-Time Financial Schedule for Deviations must be confirmed before the Notification Deadline. =  [ ( -1  * NDL_FINSeller  ) +  NDL_FINBuyer  ] * CCFDP CMC_NDL_DRR1_VOL <u>Hourly Constraint Management Charge Notification Deadline DRR I Volume (MWh); represents any deviation between the Real-Time</u> targeted demand reduction amount at the Notification Deadline and the Day-Ahead schedule. = IF RSG_XMPT = ‘Y’ THEN 0 ELSE [ NDL_ECON_MIN - ( -1 * DA_SCHD ) ] * ( 1 - RT_CO_GEN_PCT )  * CCF CMC_NDL_NDSP_VOL <u>Hourly Constraint Management Charge Notification Deadline NonDispatchable Volume (MWh): represents any deviations between the</u> Non-Dispatchable Forecast at the Notification Deadline and the DayAhead Schedule. = IF RSG_XMPT = ‘Y’ THEN 0 ELSE [ NDL_NDSP_FCST – ( -1 * DA_SCHD ) ]  * ( 1 - RT_CO_GEN_PCT ) * CCF
 
@@ -4849,9 +4873,7 @@ CMC_NDL_MR_ESR_VOL <u>Hourly Constraint Management Charge Notification Deadline 
 
 = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT  = ‘Y’ THEN 0 ELSE IF DA_CMT_ST =  (Discharge OR Continuous OR Available) THEN MIN [ ( IF NDL_CMT_ST= (Discharge OR Continuous OR Available) THEN NDL_ECON_MAX ELSE 0) – ( ( -1 * DA_SCHD) + DA_REG_VOL + DA_SPIN_VOL + DA_SUPP_VOL), 0] * CCF ELSE IF DA_CMT_ST =  Charge THEN MAX [ (-1 * DA_SCHD + DA_REG_VOL) – ( IF NDL_CMT_ST = Charge THEN NDL_ECON_MIN ELSE 0), 0] * CCF
 
-#### **The following calculations are for deviations from the Notification Deadline to Real-Time:** CMC_RT_MR_VOL <u>Hourly Constraint Management Charge Real-Time Must Run Volume</u>
-
-(MWh); represents increased resource capacity between the Notification Deadline and Real-Time.
+**The following calculations are for deviations from the Notification Deadline to Real-Time:** CMC_RT_MR_VOL <u>Hourly Constraint Management Charge Real-Time Must Run Volume</u> (MWh); represents increased resource capacity between the Notification Deadline and Real-Time.
 
 = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT = ‘Y’ THEN 0 ELSE
 
@@ -4865,7 +4887,9 @@ CMC_RT_DR_ESR_VOL <u>Hourly Constraint Management Charge Real-Time De-Rate ESR V
 
 *ATC_CMC_RATE <u>Hourly Active Transmission Constraint Management Charge Rate</u> ($/MWh); represents the credit paid to RAC committed units to manage the Active Transmission Constraint divided by the summed volumes deemed to have contributed to those units being called on. = ATC_CMC_MWP   /   MAX   (  ATC_CMC_DEV_VOL + ATC_CMC_TA_TDR_VOL,  ATC_CMC_MAX_DSP_VOL   )
 
-ATC_CMC_MWP <u>Hourly Active Transmission Constraint Management Charge MWP ($);</u> represents the total credit to AO’s for units called on by RAC to manage a given ATC. =  ∑ATC ( IF CANCEL_FL = ‘Y’ THEN 0 ELSE ( RT_RSG_ASSET_CR_HR   *   ( -1 )  * CMC_ALC_FCT) ATC_CMC_DEV_VOL <u>Hourly Active Transmission Constraint Management Charge Deviation Volume (MWh); represents the sum of all AOs’ deviation volumes for the</u> given constraint. = ∑ ATC ( CMC_DEV_VOL )
+ATC_CMC_MWP <u>Hourly Active Transmission Constraint Management Charge MWP ($);</u> represents the total credit to AO’s for units called on by RAC to manage a given ATC. =  ∑ATC ( IF CANCEL_FL = ‘Y’ THEN 0 ELSE ( RT_RSG_ASSET_CR_HR   *   ( -1 )  * CMC_ALC_FCT)
+
+ATC_CMC_DEV_VOL <u>Hourly Active Transmission Constraint Management Charge Deviation Volume (MWh); represents the sum of all AOs’ deviation volumes for the</u> given constraint. = ∑ ATC ( CMC_DEV_VOL )
 
 *CMC_DEV_VOL <u>Hourly Active Transmission Constraint Management Charge Deviation Volume (MWh); represents the net positive sum of all Notification</u> Deadline deviations plus the sum of all Real-Time deviations. = MAX ( CMC_NDL_MR_VOL + CMC_NDL_DR_VOL + CMC_NDL_LOAD_VOL + CMC_NDL_VIRT_VOL + CMC_NDL_PHYS_IMP_VOL + CMC_NDL_PHYS_EXP_VOL + CMC_NDL_FIN_VOL + CMC_NDL_DRR1_VOL + CMC_NDL_NDSP_VOL+ CMC_NDL_MR_ESR_VOL +
 
@@ -4921,21 +4945,23 @@ GEN_PERF
 
 = MIN ( RT_BLL_MTRGEN + RT_DRRII_INJ_VOL - RT_ADJ_MTR, 0 ) * - 1
 
-*HEADROOM <u>Hourly Headroom Volume (MWh); represents the difference between the</u> Real-Time Maximum Dispatch volume and the Actual Energy Injection for all RAC committed resources. = ∑RAC  MAX( RT_MAX_DSP – [ RT_DSP_TARG_EN + (RTN_REG_VOL + DA_REG_VOL) + (RTN_SUPP_VOL + DA_SUPP_VOL) + (RTN_SPIN_VOL + DA_SPIN_VOL) + (RTN_STR_VOL + DA_STR_VOL)  ] ,0 ) RT_CO_GEN_PCT <u>Hourly Real-Time Generation Carved-Out Grandfathered Agreement Transaction Ratio (%); The ratio of tagged Carved-Out transaction MW</u> sourcing at the asset to the Maximum of the Day-Ahead Cleared Injection MW or the Real-Time Generation Performance. = IF (MAX ( -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ), GEN_PERF)= 0 , THEN 0, ELSE MIN { [ΣTransactions ( RT_GFACOSeller ) / MAX ( -1 * ( DA_SCHDGen + DA_DRRII_SCHD_VOL), GEN_PERF) ] , 1 } )
-
-RT_CO_LOAD_PCT <u>Hourly Real-Time Load Carved-Out Grandfathered Agreement Transaction Ratio (%); The ratio of tagged Carved-Out transaction MW</u> sinking at the asset to the Real-Time Withdrawal MW. = IF (RT_BLL_MTR <= 0 , THEN 0,  ELSE MIN { [ΣTransactions ( RT_GFACOBuyer ) / RT_BLL_MTR ] , 1 } )
+*HEADROOM <u>Hourly Headroom Volume (MWh); represents the difference between the</u> Real-Time Maximum Dispatch volume and the Actual Energy Injection for all RAC committed resources. = ∑RAC  MAX( RT_MAX_DSP – [ RT_DSP_TARG_EN + (RTN_REG_VOL + DA_REG_VOL) + (RTN_SUPP_VOL + DA_SUPP_VOL) + (RTN_SPIN_VOL + DA_SPIN_VOL) + (RTN_STR_VOL + DA_STR_VOL)  ] ,0 ) RT_CO_GEN_PCT <u>Hourly Real-Time Generation Carved-Out Grandfathered Agreement Transaction Ratio (%); The ratio of tagged Carved-Out transaction MW</u> sourcing at the asset to the Maximum of the Day-Ahead Cleared Injection MW or the Real-Time Generation Performance. = IF (MAX ( -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ), GEN_PERF)= 0 , THEN 0, ELSE MIN { [ΣTransactions ( RT_GFACOSeller ) / MAX ( -1 * ( DA_SCHDGen + DA_DRRII_SCHD_VOL), GEN_PERF) ] , 1 } ) RT_CO_LOAD_PCT <u>Hourly Real-Time Load Carved-Out Grandfathered Agreement Transaction Ratio (%); The ratio of tagged Carved-Out transaction MW</u> sinking at the asset to the Real-Time Withdrawal MW. = IF (RT_BLL_MTR <= 0 , THEN 0,  ELSE MIN { [ΣTransactions ( RT_GFACOBuyer ) / RT_BLL_MTR ] , 1 } )
 
 HEADROOM_NEED <u>Headroom Need (MWh): represents the maximum of Unloaded Capacity</u> Requirement and sixty percent of hourly Load change. = MAX {UNL_CAP_REQ, 60% * MAX[Next_Hour MAX(-RT_BLL_MTRGEN + RT_DRRII_INJ_VOL - NAI, 0) - Current_Hour MAX(-RT_BLL_MTRGEN + RT_DRRII_INJ_VOL - NAI, 0), 0 ] }
 
 #### **The following calculations are for deviations occurring from Day-Ahead to the Notification Deadline:**
 
-DDC_NDL_CAP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Capacity Volume (MWh); represents the change in resource</u> capacity between the Day-Ahead clearing and the Notification Deadline. = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT = ‘Y’ THEN 0 ELSE ( [ { -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ) } + DA_REG_VOL + DA_SPIN_VOL + ( IF { -1 * ( DA_SCHDGEN +
+DDC_NDL_CAP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Capacity Volume (MWh); represents the change in resource</u> capacity between the Day-Ahead clearing and the Notification Deadline. = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT = ‘Y’ THEN 0 ELSE ( MAX [ { -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ) } + DA_REG_VOL + DA_SPIN_VOL + ( IF { -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ) } > 0 THEN DA_SUPP_VOL ELSE 0 ), ( -1 * (
 
-DA_DRRII_SCHD_VOL ) } > 0 THEN DA_SUPP_VOL + DA_STR_VOL ELSE 0 ) ] + - NDL_ECON_MAX  ) * (  1 - RT_CO_GEN_PCT  ) DDC_NDL_LOAD_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Load Imbalance Volume (MWh); represents load imbalance</u> between the Day-Ahead clearing and the notification deadline. If the Real-Time Demand Forecast is not available, the Real-Time Demand Forecast will equal the Day-Ahead Schedule. = IF DEV_EXEMPT = ’Y’ THEN 0 ELSE ( NDL_DMD_FCST –  DA_SCHD  ) * (  1 - RT_CO_LOAD_PCT  ) DDC_NDL_PHYS_IMP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Physical Import Imbalance Volume (MWh); represents any</u> deviations between the Day-Ahead Import schedule and the Real-Time Import schedule at the Notification Deadline. CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ’Y’ THEN 0 ELSEIF RT_PHYS_TYPE = ’CTS’ THEN 0 ELSE ( DA_PHYSSeller – NDL_PHYSSeller ) DDC_NDL_PHYS_EXP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Physical Export Imbalance Volume (MWh); represents any</u> deviations between the Real-Time Export schedule at the Notification Deadline and the Day-Ahead Export schedule. CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ‘Y’ THEN 0 ELSEIF RT_PHYS_TYPE = ’CTS’ THEN 0 ELSE (  NDL_PHYSBuyer  - DA_PHYSBuyer  ) DDC_NDL_VIRT_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Virtual Volume (MWh); represents the negative of the sum of</u> cleared Day-Ahead Virtual Supply Offer volume and the cleared DayAhead Virtual Bid volume. =  ( DA_VSCHDSeller  +  DA_VSCHDBuyer ) * -1 DDC_NDL_FIN_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Financial Schedule Volume (MWh); represents the negative of</u> the total volume of FBT schedules for Deviation for the Buyer at the Sink plus the total volume of FBT schedules for Deviation for Sellers at the source. = ( {-1} * NDL_FINBuyer  ) +  NDL_FINSeller
+DA_SCHDGEN + DA_DRRII_SCHD_VOL ) + ( IF { -1 * ( DA_SCHDGEN + DA_DRRII_SCHD_VOL ) } > 0 THEN DA_STR_VOL ELSE 0 )  ] - NDL_ECON_MAX  ) * (  1 - RT_CO_GEN_PCT  ) DDC_NDL_LOAD_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Load Imbalance Volume (MWh); represents load imbalance</u> between the Day-Ahead clearing and the notification deadline. If the Real-Time Demand Forecast is not available, the Real-Time Demand Forecast will equal the Day-Ahead Schedule. = IF DEV_EXEMPT = ’Y’ THEN 0 ELSE ( NDL_DMD_FCST –  DA_SCHD  ) * (  1 - RT_CO_LOAD_PCT  ) DDC_NDL_PHYS_IMP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Physical Import Imbalance Volume (MWh); represents any</u> deviations between the Day-Ahead Import schedule and the Real-Time Import schedule at the Notification Deadline. CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ’Y’ THEN 0 ELSEIF RT_PHYS_TYPE = ’CTS’ THEN 0 ELSE ( DA_PHYSSeller – NDL_PHYSSeller ) DDC_NDL_PHYS_EXP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Physical Export Imbalance Volume (MWh); represents any</u> deviations between the Real-Time Export schedule at the Notification Deadline and the Day-Ahead Export schedule. CTS transactions are excluded from this calculation. = IF DEV_EXEMPT_PHYS = ‘Y’ THEN 0 ELSEIF RT_PHYS_TYPE = ’CTS’ THEN 0 ELSE (  NDL_PHYSBuyer  - DA_PHYSBuyer  ) DDC_NDL_VIRT_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Virtual Volume (MWh); represents the negative of the sum of</u> cleared Day-Ahead Virtual Supply Offer volume and the cleared DayAhead Virtual Bid volume. =  ( DA_VSCHDSeller  +  DA_VSCHDBuyer ) * -1 DDC_NDL_FIN_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Financial Schedule Volume (MWh); represents the negative of</u> the total volume of FBT schedules for Deviation for the Buyer at the Sink plus the total volume of FBT schedules for Deviation for Sellers at the source.
+
+= ( {-1} * NDL_FINBuyer  ) +  NDL_FINSeller
 
 DDC_NDL_DRR1_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline DRR I Volume (MWh); represents any deviation between the Day-Ahead Schedule</u> and Targeted Demand Reduction Level in effect at the Notification Deadline. = IF RT_RSG_ELIGIBILITY = ’Y’ OR RSG_XMPT = ’Y’ THEN 0 ELSE ( {-1 * DA_SCHD} – NDL_ECON_MIN) * ( 1 - RT_CO_GEN_PCT )
 
-DDC_NDL_NDSP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Non-Dispatchable Volume (MWh): represents any deviation</u> between the Day-Ahead Schedule and the Non-Dispatchable Forecast in effect at the Notification Deadline. = IF RSG_XMPT = ‘Y’ THEN 0 ELSE ( { -1 * DA_SCHD  }  – NDL_NDSP_FCST ) * (  1 - RT_CO_GEN_PCT  ) DDC_NDL_CAP_ESR_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline ESR Capacity Volume (MWh): represents the change in an</u> ESR capacity between the Day-Ahead clearing and the Notification Deadline. = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT  = ‘Y’ THEN 0 ELSE IF ( DA_CMT_ST = (Discharge OR Available OR Continuous) AND (DA_SCHD < 0), THEN (DA_SCHD * -1) + DA_REG_VOL + DA_SPIN_VOL + DA+SUPP_VOL + DA_STR_VOL – ( IF NDL_CMT_ST = (Discharge OR Available OR Continuous) THEN NDL_ECON_MAX ELSE 0) ELSE 0
+DDC_NDL_NDSP_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline Non-Dispatchable Volume (MWh): represents any deviation</u> between the Day-Ahead Schedule and the Non-Dispatchable Forecast in effect at the Notification Deadline. = IF RSG_XMPT = ‘Y’ THEN 0 ELSE ( { -1 * DA_SCHD  }  – NDL_NDSP_FCST ) * (  1 - RT_CO_GEN_PCT  )
+
+DDC_NDL_CAP_ESR_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge Notification Deadline ESR Capacity Volume (MWh): represents the change in an</u> ESR capacity between the Day-Ahead clearing and the Notification Deadline. = IF RT_RSG_ELIGIBILITY = ‘Y’ OR RSG_XMPT  = ‘Y’ THEN 0 ELSE IF ( DA_CMT_ST = (Discharge OR Available OR Continuous) AND (DA_SCHD < 0), THEN MAX ( (DA_SCHD * -1) + DA_REG_VOL + DA_SPIN_VOL + DA_SUPP_VOL, (DA_SCHD * -1) + DA_STR_VOL ) – ( IF NDL_CMT_ST = (Discharge OR Available OR Continuous) THEN NDL_ECON_MAX ELSE 0) ELSE 0
 
 **The following calculations are for deviations from the Notification Deadline to Real-Time:** DDC_RAC_DR_VOL <u>Hourly Day-Ahead Deviation and Headroom Charge RAC De-Rate Volume (MWh); represents the total by Asset Owner of any positive</u> difference between the Economic Maximum as submitted by the Transmission Provider and the Economic Maximum Dispatch for RACcommitted resources. = IF RT_RSG_ELIGIBILITY = ‘N’ OR RSG_XMPT = ‘Y’ THEN 0 ELSE MAX ( AC_ECON_MAX – RT_MAX_DSP, 0 )  * ( 1 - RT_CO_GEN_PCT )
 
@@ -5023,9 +5049,7 @@ The Real-Time RSG MWP Amount, including determinants, is displayed on the RealTi
 
 <u>Real-Time RSG Production Cost (Offer) Amount ($); hourly production</u> Offer calculated by DART that includes Start-Up (Shut-Down), No-Load (Hourly Curtailment), Energy Offer, Regulation Mileage Offer, and any applicable Operational Reserve availability cost. DART averages awarded production Offers across the entire hourly commitment period. Commitment periods spanning midnight averages all Start-Up (ShutDown) cost across the start of the commitment period in the prior Operating Day. DART determines each Resource’s eligibility for full or partial Start-Up (Shut-Down) reimbursement based upon any previous status including whether it is a hot, intermediate or cold start condition. The total hourly eligible production Offer value is calculated by DART for each Generator and provided to Market Settlements. Production Offers are shown as positive values. The Real-Time production Offers only display on statements when values have been provided by the DART. In the absence of any displayed values, the participant assumes they are zero for every hour.
 
-*RT_RSG_MIT_PC
-
-<u>Real-Time Mitigated RSG Production Cost Amount ($); hourly mitigated</u> Start-Up, No-Load, Energy Offer, Regulation Mileage Offer, and any applicable Operational Reserve availability cost amounts for a Generation Resource, provided by the IMM. Mitigated production Offers are shown as positive values. Real-Time IMM production Offers only display on statements when values have been provided by the DART or
+*RT_RSG_MIT_PC <u>Real-Time Mitigated RSG Production Cost Amount ($); hourly mitigated</u> Start-Up, No-Load, Energy Offer, Regulation Mileage Offer, and any applicable Operational Reserve availability cost amounts for a Generation Resource, provided by the IMM. Mitigated production Offers are shown as positive values. Real-Time IMM production Offers only display on statements when values have been provided by the DART or
 
 ||the IMM System. In the absence of any displayed values, the participant<br>assumes they are zero for every hour.|
 |---|---|
@@ -5241,13 +5265,7 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 
 ### **D.18.1 Calculation Inputs for RT_ASM_REG**
 
-- *DA_MIL_POT_MWP <u>Day Ahead Mileage Potential Make-Whole Payment ($): at a Commercial</u> Pricing Node. The potential Make-Whole Payment to a Resource with undeployed Regulating Mileage
-
-- *DA_UNUSED_MARGIN <u>Day Ahead Unused Net Positive Margin ($): at a Commercial Pricing</u> Node. The amount of unused margin based on the costs and revenues associated with Energy, Regulating Reserve, Spinning Reserve, Supplemental Reserve, and applicable Startup Cost and No Load Cost in the Day-Ahead Energy and Operating Reserve Market.
-
-- *RT_MIL_POT_MWP <u>Real-Time Mileage Potential Make-Whole Payment ($): at a Commercial</u> Pricing Node. The potential Make-Whole Payment to a Resource with undeployed Regulating Mileage
-
-- *RT_UNUSED_MARGIN <u>Real-Time Unused Net Positive Margin ($): at a Commercial Pricing</u> Node. The amount of unused margin based on the costs and revenues associated with the net Energy, Regulating Reserve, Spinning Reserve,
+*DA_MIL_POT_MWP <u>Day Ahead Mileage Potential Make-Whole Payment ($): at a Commercial</u> Pricing Node. The potential Make-Whole Payment to a Resource with undeployed Regulating Mileage *DA_UNUSED_MARGIN <u>Day Ahead Unused Net Positive Margin ($): at a Commercial Pricing</u> Node. The amount of unused margin based on the costs and revenues associated with Energy, Regulating Reserve, Spinning Reserve, Supplemental Reserve, and applicable Startup Cost and No Load Cost in the Day-Ahead Energy and Operating Reserve Market. *RT_MIL_POT_MWP <u>Real-Time Mileage Potential Make-Whole Payment ($): at a Commercial</u> Pricing Node. The potential Make-Whole Payment to a Resource with undeployed Regulating Mileage *RT_UNUSED_MARGIN <u>Real-Time Unused Net Positive Margin ($): at a Commercial Pricing</u> Node. The amount of unused margin based on the costs and revenues associated with the net Energy, Regulating Reserve, Spinning Reserve,
 
 Supplemental Reserve, and applicable Startup Cost and No Load Cost in the Real-Time Energy and Operating Reserve Market. * REG_MIL_UNDP_AMT <u>Regulation Mileage Undeployed Amount ($): at a Commercial Pricing</u> Node. The charge to the Regulating Resource for its Regulation Mileage below the Hourly Real-Time Cleared Regulating Reserve based on the Real-Time Regulation Mileage MCP. *ADD_REG_MIL_VOL <u>Additional Regulation Mileage Volume (MWh); at a Commercial Pricing</u> Node. The amount of Target Regulation Mileage above the Hourly RealTime Cleared Regulating Reserve. *DA_SET_REG_VOL <u>Hourly Day-Ahead Regulation Operation Volume (MWh); the amount of</u> Regulating Reserve in the Day-Ahead Energy and Operating Reserve Market for a qualified Resource. **RT_SET_REG_MW <u>Real Time Regulation Operation Volume (MWh); at a Commercial</u> Pricing Node. The amount of Regulating Reserve in the Real-Time Energy and Operating Reserve Market for a qualified Resource. **RT_REG_MIL_MCP <u>Real Time Regulation Mileage Market Clearing Price ($/MW); at a</u> Commercial Pricing Node. **RT_REG_MCP <u>Real Time Regulating Reserve Market Clearing Price ($/MWh); at a</u> Commercial Pricing Node. **D.18.2 Intermediate Calculations for RT_ASM_REG** *RT_MIL_TOT_MWP Hourly Real Time Mileage Total Make-Whole Payment ($);for a CP Node.  The amount necessary to keep a Resource whole to its offered costs for any Undeployed Regulation Mileage. =∑CN (MAX(DA_MIL_POT_MWPCN - DA_UNUSED_MARGINCN,0) + MAX(RT_MIL_POT_MWPCN - RT_UNUSED_MARGINCN,0)) RT_REG_AMT <u>Hourly Real-Time Regulation Amount ($);  for a CP Node.</u> = ∑interval  ( ( ( RT_SET_REG_MW – DA_SET_REG_VOL ) * RT_REG_MCP ) / 12 ) RT_ADD_REG_MIL_AMT <u>Hourly Real-Time Additional Regulation Mileage Amount ($); for a CP</u> Node. = ∑interval  ( ADD_REG_MIL_VOL * RT_REG_MIL_MCP )
 
@@ -5317,9 +5335,7 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 
 *DA_SET_SUPP_VOL <u>Hourly Day-Ahead Supplemental Reserve Operation Volume (MWh); the</u> amount of Supplemental Reserve after product substitution in the DayAhead Energy and Operating Reserve Market by a Supplemental Reserve Qualified Resource.
 
-**RT_SET_SUPP_MW <u>Real Time Supplemental Reserve Operation Volume (MWh); at a</u> Commercial Pricing Node. The amount of Supplemental Reserve after product substitution in the Real-Time Energy and Operating Reserve Market.
-
-**RT_SUPP_MCP <u>Real Time Supplemental Reserve Market Clearing Price ($/MWh); at a</u> Commercial Pricing Node.
+**RT_SET_SUPP_MW <u>Real Time Supplemental Reserve Operation Volume (MWh); at a</u> Commercial Pricing Node. The amount of Supplemental Reserve after product substitution in the Real-Time Energy and Operating Reserve Market. **RT_SUPP_MCP <u>Real Time Supplemental Reserve Market Clearing Price ($/MWh); at a</u> Commercial Pricing Node.
 
 ### **D.20.2 Intermediate Calculations for RT_ASM_SUPP**
 
@@ -5364,9 +5380,7 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 |RT_REG_AMT|Hourly Real-Time Regulation Amount($);  for a CP Node.  Refer to<br>definition in RT_ASM_REG section.|
 |*ASM_REG_DIST_EXEMPT|ASM Regulation Exemption Flag;this flag indicates the CPNode is<br>exempt from all ASM regulation charges. This status is entered at the<br>time of registration.|
 
-REG_MIL_UNDP_AMT <u>Hourly Real Time Undeployed Regulation Mileage Charge Uplift Amount</u> ($); please refer to the previously defined calculation definition of this component. *MISO_ASM_REG_DIST_VOL <u>Hourly Regulation Cost Distribution-Liable Energy Withdrawal Volume</u> (MWh); for MISO footprint, excluding Export Schedules. *MISO_RT_ASM_REG_GFA_SELLER_DIST_VOL <u>Hourly Regulation Reserve GFA Distribution Volume (MWh); for MISO footprint.</u>
-
-### **D.21.2 Intermediate Calculations for RT_ASM_REG_DIST**
+REG_MIL_UNDP_AMT <u>Hourly Real Time Undeployed Regulation Mileage Charge Uplift Amount</u> ($); please refer to the previously defined calculation definition of this component. *MISO_ASM_REG_DIST_VOL <u>Hourly Regulation Cost Distribution-Liable Energy Withdrawal Volume</u> (MWh); for MISO footprint, excluding Export Schedules. *MISO_RT_ASM_REG_GFA_SELLER_DIST_VOL <u>Hourly Regulation Reserve GFA Distribution Volume (MWh); for MISO footprint.</u> **D.21.2 Intermediate Calculations for RT_ASM_REG_DIST**
 
 RT_ASM_REG_GFA_SELLER_DIST_VOLCN <u>Hourly Regulation Reserve GFA Distribution Volume</u> (MWh); for a CPNode. Hourly ASM Regulation Reserve cost distributionliable GFACO energy withdrawal volume at the Sink CPNode. =   IF ASM_REG_DIST_EXEMPT = ‘N’ THEN {   ∑Transactions   (   RT_GFACOSELLER   *   PRE_888_REG   )   } ELSE 0
 
@@ -5650,7 +5664,9 @@ The Real-Time Excessive Energy Amount, including billing determinants, is displa
 
 ### **D.26.3 Charge Type Calculation for RT_ASM_EXE**
 
-*^ RT_ASM_EXE_HR <u>Hourly Real-Time Excessive Energy Amount ($); for an AO. This</u> calculation is performed at Commercial Pricing Nodes where the AO owns the Resource to which the excessive energy output corresponds. = ΣCN  ( RT_EXE_CPN )
+*^ RT_ASM_EXE_HR <u>Hourly Real-Time Excessive Energy Amount ($); for an AO. This</u> calculation is performed at Commercial Pricing Nodes where the AO owns the Resource to which the excessive energy output corresponds.
+
+= ΣCN  ( RT_EXE_CPN )
 
 - *RT_ASM_EXE
 
@@ -5735,7 +5751,7 @@ A caret (^) symbol represents the result is rounded based on MISO Market Settlem
 
 - *RT_PHYSBuyer <u>Hourly Real-Time PBT Volume (MWh); at a Commercial Pricing Node</u> where the AO is the Buyer (i.e., the AO is buying energy from MISO)
 
-- *RT_PHYSSeller <u>Hourly Real-Time PBT Volume (MWh); at a Commercial Pricing Node</u> where the AO is the Seller (i.e., the AO is selling energy to MISO)
+*RT_PHYSSeller <u>Hourly Real-Time PBT Volume (MWh); at a Commercial Pricing Node</u> where the AO is the Seller (i.e., the AO is selling energy to MISO)
 
 SCHD_OFFSET_VOL <u>Hourly Schedule Volume (MWh); for a CP Node. Please refer to the</u> previously defined calculation definition of this component.
 
@@ -5761,9 +5777,7 @@ RT_EN_PUR_VOL_CPN <u>Hourly Real-Time Energy Purchases Volume (MWh); for a CP No
 
 MAX (RT_PHYSBUYER – DA_PHYSBUYER , 0 )  +  MAX (DA_PHYSSELLER – RT_PHYSSELLER , 0 ) ]
 
-*RT_EN_PUR_VOL <u>Hourly Real-Time Energy Purchases (MWh); for each AO in a Reserve</u> Zone. This calculation represents the volume of Real-Time Energy Purchases for an Asset Owner for each Reserve Zone. = ∑AO-ZN  ( RT_EN_PUR_VOL_CPN *  PCT_CPN_IN_ZN ) *ZN_RT_EN_PUR_VOL <u>Hourly Real-Time Energy Purchases (MWh); for each Reserve Zone.</u> = ∑ZN  ( RT_EN_PUR_VOL ) *DRR_UPL_COMP <u>Hourly Demand Response Allocation Uplift Charge ($); for a Reserve</u> Zone. The cost of Demand Response Resources determined to be beneficial to the market as assessed by the Net Benefits Price Threshold and is allocated to the Reserve Zones in which the DRR Actual Injection occurred. In the event the DRR Actual Energy Injection exceeds the total Real-Time Energy Purchases in the Reserve Zone, the DRR compensation recovered by the Reserve Zone will be adjusted by quotient of Real-Time Energy Purchases and all DRR Actual Energy Injections within the Reserve Zone. = IF DRR_INJ_ZN ≤ ZN_RT_EN_PUR_VOL THEN DRR_COMP_ZN ELSE DRR_COMP_ZN * (  ZN_RT_EN_PUR_VOL / DRR_INJ_ZN) END IF
-
-### **D.29.3 Charge Type Calculation for RT_DRR_UPL**
+*RT_EN_PUR_VOL <u>Hourly Real-Time Energy Purchases (MWh); for each AO in a Reserve</u> Zone. This calculation represents the volume of Real-Time Energy Purchases for an Asset Owner for each Reserve Zone. = ∑AO-ZN  ( RT_EN_PUR_VOL_CPN *  PCT_CPN_IN_ZN ) *ZN_RT_EN_PUR_VOL <u>Hourly Real-Time Energy Purchases (MWh); for each Reserve Zone.</u> = ∑ZN  ( RT_EN_PUR_VOL ) *DRR_UPL_COMP <u>Hourly Demand Response Allocation Uplift Charge ($); for a Reserve</u> Zone. The cost of Demand Response Resources determined to be beneficial to the market as assessed by the Net Benefits Price Threshold and is allocated to the Reserve Zones in which the DRR Actual Injection occurred. In the event the DRR Actual Energy Injection exceeds the total Real-Time Energy Purchases in the Reserve Zone, the DRR compensation recovered by the Reserve Zone will be adjusted by quotient of Real-Time Energy Purchases and all DRR Actual Energy Injections within the Reserve Zone. = IF DRR_INJ_ZN ≤ ZN_RT_EN_PUR_VOL THEN DRR_COMP_ZN ELSE DRR_COMP_ZN * (  ZN_RT_EN_PUR_VOL / DRR_INJ_ZN) END IF **D.29.3 Charge Type Calculation for RT_DRR_UPL**
 
 *^ RT_DRR_UPL_HR <u>Hourly Demand Response Allocation Uplift Charge ($); for an AO in a</u> Reserve Zone. The cost of Demand Response Resources is allocated to Asset Owners via the share of the Real-Time Energy Purchase Volume to the zonal Real-Time Energy Purchase Volume. = ∑AO [ DRR_UPL_COMP * ( RT_EN_PUR_VOL / ZN_RT_EN_PUR_VOL ) ] *RT_DRR_UPL <u>Daily Demand Response Allocation Uplift Charge ($); for an AO in a</u> Reserve Zone. = ΣH   (   RT_DRR_UPL_HR   )
 
@@ -5835,7 +5849,9 @@ MVP_ARR_FEAS_ACTPK_TYP / REG <u>Actual Amount of MVP Feasible ARRs for a given p
 
 = FEAS_TARG PK_TYP / REG * MISO_FEAS_DISC_FCT PK_TYP
 
-*AO_MNAEWREG <u>MNAEW for an Asset Owner and a Region (MW); MVP Monthly</u> Net Actual Energy Withdrawal volume for an Asset Owner and a region in the calendar month. = Σ AO REG { MNAEW } *MISO_MNAEWREG <u>MNAEW for all Asset Owners and a Region (MW); MVP Monthly</u> Net Actual Energy Withdrawal volume for all Asset Owners and a region in the calendar month. = Σ MISO REG { MNAEW } AO_MNAEW_LRSREG <u>MVP ARR Distribution Ratio for Asset Owner and Region (ratio);</u> Ratio share used to distribute the FTR_ARR_ARR_TXN charge type amount held by MISO and representing all in-service MVP Projects. A given Asset Owner’s MNAEW for the month is divided by the MISO-wide MNAEW for the month. = AO_MNAEWREG  /  MISO_MNAEWREG *MISO_RT_MVP_DISTREG <u>Total MVP ARR Transaction Amount for Projects for a MISO Region ($); This is the total of ARR transaction amounts</u> representing MVP Projects which will be distributed to a given region’s MVP rate payers. = Σ { MVP_ARR_FEAS_ACTPK TYP / REG}
+*AO_MNAEWREG <u>MNAEW for an Asset Owner and a Region (MW); MVP Monthly</u> Net Actual Energy Withdrawal volume for an Asset Owner and a region in the calendar month. = Σ AO REG { MNAEW } *MISO_MNAEWREG <u>MNAEW for all Asset Owners and a Region (MW); MVP Monthly</u> Net Actual Energy Withdrawal volume for all Asset Owners and a region in the calendar month. = Σ MISO REG { MNAEW }
+
+AO_MNAEW_LRSREG <u>MVP ARR Distribution Ratio for Asset Owner and Region (ratio);</u> Ratio share used to distribute the FTR_ARR_ARR_TXN charge type amount held by MISO and representing all in-service MVP Projects. A given Asset Owner’s MNAEW for the month is divided by the MISO-wide MNAEW for the month. = AO_MNAEWREG  /  MISO_MNAEWREG *MISO_RT_MVP_DISTREG <u>Total MVP ARR Transaction Amount for Projects for a MISO Region ($); This is the total of ARR transaction amounts</u> representing MVP Projects which will be distributed to a given region’s MVP rate payers. = Σ { MVP_ARR_FEAS_ACTPK TYP / REG}
 
 ### **D.31.3 Charge Type Calculation for RT_MVP_DIST**
 
@@ -5917,33 +5933,21 @@ AO LOAD_VOL_SO <u>AO Monthly Load Volume (MWH); for the South Region.  Monthly s
 
 AO_EXPORT_VOL_MDW_YR <u>Annual AO Export Volume (MWH); for the Midwest Region.  Annual sum</u> of an AO’s real-time wheel out export schedule volume in the Midwest Region.  The region is determined by the sink Interface CPNode on the export schedule. =∑YEAR  ( AO_EXPORT_VOL_MDW ) AO_EXPORT_VOL_SO <u>AO Monthly Export Volume (MWH); for the South Region.  Monthly sum</u> of an AO’s real-time wheel out export schedule volume for the South Region.  The region is determined by the sink Interface CPNode on the export schedule. =∑SOREG  ( RT_PHYSBUYER * PCT_INT_IN_SO ) AO_EXPORT_VOL_SO_YR <u>Annual AO Export Volume (MWH); for the South Region.  Annual sum of</u> an AO’s real-time wheel out export schedule volume in the South Region. The region is determined by the sink Interface CPNode on the export schedule. =∑YEAR  ( AO_EXPORT_VOL_SO )
 
-AO_EXPORT_VOL_YR <u>Annual AO Export Volume (MWH); for the MISO Market.  Annual sum of</u> an AO’s real-time wheel out export schedule volume market wide.  The region is determined by the sink Interface CPNode on the export schedule. =∑ ( AO_EXPORT_VOL_MDW_YR + AO_EXPORT_VOL_SO_YR ) AO_PSEUDO_VOL_MDW <u>AO Monthly Pseudo-tie Volume (MWH); for the Midwest Region. Monthly</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑MDWREG  ( RT_FINPseudo-Seller * PCT_INT_IN_MDW ) AO_PSEUDO_VOL_MDW_YR <u>Annual AO Pseudo-tie Volume (MWH); for the Midwest Region. Annual</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_MDW ) AO_PSEUDO_VOL_SO <u>AO Monthly Pseudo-tie Volume</u> (MWH); for the South Region. Monthly sum of an AO’s pseudo-tie volume for the South Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑SOREG  ( RT_FINPseudo-Seller * PCT_INT_IN_SO ) AO_PSEUDO_VOL_SO_YR <u>AO Monthly Pseudo-tie Volume</u> (MWH); for the South Region. Monthly sum of an AO’s pseudo-tie volume for the South Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_SO ) AO_PSEUDO_VOL_YR Annual <u>AO Pseudo-tie Volume (MWH); for the Midwest Region. Annual</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_MDW_YR + AO_PSEUDO_VOL_SO_YR  )
-
-AO_TOTAL_VOL_MDW <u>AO Monthly Total Volume</u> (MWh); for the Midwest Region.  Sum of the load, export, and pseudo-tie volume for an AO for the Midwest Region. =∑ ( AO_LOAD_VOL_MDW + AO_EXPORT_VOL_MDW + AO_PSEUDO_VOL _MDW )
-
-AO_TOTAL_VOL_MDW_YR <u>Annual AO Total Volume (MWh); for the Midwest Region.  Sum of the load,</u> export, and pseudo-tie volume for an AO for the Midwest Region. =∑Year ( AO_TOTAL_VOL_MDW )
+AO_EXPORT_VOL_YR <u>Annual AO Export Volume (MWH); for the MISO Market.  Annual sum of</u> an AO’s real-time wheel out export schedule volume market wide.  The region is determined by the sink Interface CPNode on the export schedule. =∑ ( AO_EXPORT_VOL_MDW_YR + AO_EXPORT_VOL_SO_YR ) AO_PSEUDO_VOL_MDW <u>AO Monthly Pseudo-tie Volume (MWH); for the Midwest Region. Monthly</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑MDWREG  ( RT_FINPseudo-Seller * PCT_INT_IN_MDW ) AO_PSEUDO_VOL_MDW_YR <u>Annual AO Pseudo-tie Volume (MWH); for the Midwest Region. Annual</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_MDW ) AO_PSEUDO_VOL_SO <u>AO Monthly Pseudo-tie Volume</u> (MWH); for the South Region. Monthly sum of an AO’s pseudo-tie volume for the South Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑SOREG  ( RT_FINPseudo-Seller * PCT_INT_IN_SO ) AO_PSEUDO_VOL_SO_YR <u>AO Monthly Pseudo-tie Volume</u> (MWH); for the South Region. Monthly sum of an AO’s pseudo-tie volume for the South Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_SO ) AO_PSEUDO_VOL_YR Annual <u>AO Pseudo-tie Volume (MWH); for the Midwest Region. Annual</u> sum of an AO’s pseudo-tie volume for the Midwest Region.  The region is determined by the sink Interface CPNode on the financial schedule. =∑Year  ( AO_PSEUDO_VOL_MDW_YR + AO_PSEUDO_VOL_SO_YR  ) AO_TOTAL_VOL_MDW <u>AO Monthly Total Volume</u> (MWh); for the Midwest Region.  Sum of the load, export, and pseudo-tie volume for an AO for the Midwest Region. =∑ ( AO_LOAD_VOL_MDW + AO_EXPORT_VOL_MDW + AO_PSEUDO_VOL _MDW ) AO_TOTAL_VOL_MDW_YR <u>Annual AO Total Volume (MWh); for the Midwest Region.  Sum of the load,</u> export, and pseudo-tie volume for an AO for the Midwest Region. =∑Year ( AO_TOTAL_VOL_MDW )
 
 AO_TOTAL_VOL_SO <u>AO Monthly Total Volume (MWh); for the South Region.  Sum of the load,</u> export, and pseudo-tie volume for an AO for the South Region. =∑ ( AO_LOAD_VOL_SO + AO_EXPORT_VOL_SO + AO_PSEUDO_VOL_SO ) AO_TOTAL_VOL_SO_YR <u>Annual AO Total Volume (MWh); for the South Region.  Sum of the load,</u> export, and pseudo-tie volume for an AO for the South Region. =∑Year ( AO_TOTAL_VOL_SO ) AO_TOTAL_VOL_YR <u>Annual AO Total Volume (MWh); for the MISO Market.  Sum of the load,</u> export, and pseudo-tie volume for an AO market wide. =∑Year ( AO_TOTAL_VOL_MDW_YR + AO_TOTAL_VOL_SO ) MDW_TOTAL_VOL <u>Monthly Total Volume (MWh); for the Midwest Region. Sum of all AO’s</u> total volumes in the Midwest Region. =∑ ( AO_TOTAL_VOL_MDW ) SO_TOTAL_VOL <u>Monthly Total Volume (MWh); for the South Region.  Sum of all AO’s</u> total volumes in the South Region. =∑ ( AO_TOTAL_VOL_SO )* AO_MLRS_MDW <u>AO Modified Load Ratio Share (factor); in the Midwest</u> Region.  An AO’s monthly ratio share of the total volume in the Midwest Region. = ( AO_TOTAL_VOL_MDW / MDW_TOTAL_VOL ) *AO_MDW_AMT <u>AO Modified Load Ratio Share Amount ($); in the Midwest Region.  An</u> AO’s dollar amount of the Monthly Cost Amount after applying the NonBinding Import Percent, Midwest Import Percent and distributed by their Midwest Market Load Ration Share. = ( AO_MLRS_MDW * MIDWEST_IMP_PCT * NB_IMPORT_AMT ) *AO_MDW_AMT_YR <u>Asset Owner’s Annual Amount ($); for Midwest Region.  An Asset Owner’s</u> amount of the maximum of the Annual Cost Amount - RDT Excess Congestion Amount or $0, times the annual Non-Binding Import Percent and the AO’s annual Midwest Modified Market Load Ratio Share. = ((max (ANNUAL_COST_AMT – RDT_EXCESS_CONG, 0) * MDW_NB_IMP_PCT_YR * AO_MDW_MKT_MLRS_YR ) * AO_MDW_MKT_MLRS_YR <u>Annual AO Modified Load Ratio Share (factor); in the Midwest Region.  An</u> AO’s annual ratio share of the total volume in the Midwest Region. =∑Year ( AO_TOTAL_VOL_MDW / MDW_TOTAL_VOL )
 
 * AO_MLRS_SO <u>AO Modified Load Ratio Share (factor); in the South Region.  An AO’s</u> monthly ratio share of the total volume in the South Region. = ( AO_TOTAL_VOL_SO / SO_TOTAL_VOL ) *AO_SO_AMT <u>AO Modified Load Ratio Share Amount ($); in the South Region.  An</u> AO’s dollar amount of the Monthly Cost Amount after applying the NonBinding Import Percent, South Import Percent and distributed by their South Market Load Ration Share. = ( AO_MLRS_SO * SOUTH_IMP_PCT * NB_IMPORT_AMT )
 
-*AO_SO_AMT_YR <u>Asset Owner’s Annual Amount ($); for South Region.  An Asset Owner’s</u> amount of the maximum of the Annual Cost Amount - RDT Excess Congestion Amount or $0, times the annual Non-Binding Import Percent and the AO’s annual South Modified Market Load Ratio Share. = ((max (ANNUAL_COST_AMT – RDT_EXCESS_CONG, 0) * SO_NB_IMP_PCT_YR * AO_SO_MKT_MLRS_YR ) * AO_SO_MKT_MLRS_YR <u>Annual AO Modified Load Ratio Share (factor); in the South Region.  An</u> AO’s annual ratio share of the total volume in the South Region. =∑Year ( AO_TOTAL_VOL_SO / SO_TOTAL_VOL )
+*AO_SO_AMT_YR <u>Asset Owner’s Annual Amount ($); for South Region.  An Asset Owner’s</u> amount of the maximum of the Annual Cost Amount - RDT Excess Congestion Amount or $0, times the annual Non-Binding Import Percent and the AO’s annual South Modified Market Load Ratio Share. = ((max (ANNUAL_COST_AMT – RDT_EXCESS_CONG, 0) * SO_NB_IMP_PCT_YR * AO_SO_MKT_MLRS_YR ) * AO_SO_MKT_MLRS_YR <u>Annual AO Modified Load Ratio Share (factor); in the South Region.  An</u> AO’s annual ratio share of the total volume in the South Region. =∑Year ( AO_TOTAL_VOL_SO / SO_TOTAL_VOL ) AO_MKT_TOTAL_VOL <u>AO Market-wide Monthly Total Volume (MWh); for an AO.  Monthly sum</u> of an AO’s total volume market wide. =  ( AO_TOTAL_VOL_MDW + AO_TOTAL_VOL_SO )
 
-AO_MKT_TOTAL_VOL <u>AO Market-wide Monthly Total Volume (MWh); for an AO.  Monthly sum</u> of an AO’s total volume market wide. =  ( AO_TOTAL_VOL_MDW + AO_TOTAL_VOL_SO )
+AO_MKT_TOTAL_VOL_YR <u>Annual AO Market-wide Total Volume (MWh); for an AO.  Annual sum of</u> an AO’s total volume market wide. =∑ Year  ( AO_TOTAL_VOL_MDW + AO_TOTAL_VOL_SO ) MISO_MKT_TOTAL_VOL <u>MISO Market-wide Monthly Total Volume (MWh); for MISO.  Monthly</u> Market-wide sum of total volumes. =∑ ( MDW_TOTAL_VOL + SO_TOTAL_VOL )
 
-AO_MKT_TOTAL_VOL_YR <u>Annual AO Market-wide Total Volume (MWh); for an AO.  Annual sum of</u> an AO’s total volume market wide. =∑ Year  ( AO_TOTAL_VOL_MDW + AO_TOTAL_VOL_SO )
+MISO_MKT_TOTAL_VOL_YR <u>MISO Market-wide Annual Total Volume (MWh); for MISO.  Annual</u> Market-wide sum of total volumes. =∑ Year ( MISO_MKT_TOTAL_VOL ) *AO_MKT_MLRS <u>AO Market-wide Modified Load Ratio Share (factor); by AO.  An AO’s</u> ratio share of the total volume in the market. =  ( AO_MKT_TOTAL_VOL / MISO_MKT_TOTAL_VOL )
 
-MISO_MKT_TOTAL_VOL <u>MISO Market-wide Monthly Total Volume (MWh); for MISO.  Monthly</u> Market-wide sum of total volumes. =∑ ( MDW_TOTAL_VOL + SO_TOTAL_VOL )
+*AO_MKT_MLRS_YR <u>Annual AO Market-wide Modified Load Ratio Share (factor); by AO.  An</u> AO’s ratio share of the total volume in the market. =∑ YEAR   ( AO_MKT_TOTAL_VOL / MISO_MKT_TOTAL_VOL ) *MECSF_AMT <u>Monthly Excess Congestion Settlement (Factor) Amount ($); The portion</u> of the Monthly Cost Amount utilized in monthly settlements to be distributed to Asset Owners via their Modified Market Load Ration Share. = ( MONTHLY_COST_AMT * MECSF_PCT ) *AO_MECSF_AMT <u>An AO’s Monthly Share of the Monthly Excess Congestion Settlement Amount ($); An AO’s share of the Monthly Excess Congestion</u> Settlement Amount based on their Modified Market Load Ratio Share. = ( MONTHLY_COST_AMT * MECSF_PCT * AO_MKT_MLRS ) *AO_MKT_MDW_PCT <u>AO Market Midwest Percent (factor); An AO’s percent of their Total</u> Volume in the Midwest Region. =  IF ( AO_MKT_TOTAL_VOL = 0 ) THEN 0 ELSE ( AO_TOTAL_VOL_MDW / AO_MKT_TOTAL_VOL ) *AO_MKT_SO_PCT <u>AO Market South Percent (factor); An AO’s percent of their Total Volume</u> in the South Region. = IF ( AO_MKT_TOTAL_VOL = 0 ) THEN 0 ELSE ( AO_TOTAL_VOL_SO / AO_MKT_TOTAL_VOL ) *AO_MECSF_MDW_AMT <u>AO MECSF Midwest Amount ($); An AO’s Midwest amount of their</u> MECSF based on the ratio of their Total Volume in the Midwest Region. = ( AO_MKT_MDW_PCT * AO_MECSF_AMT )
 
-MISO_MKT_TOTAL_VOL_YR <u>MISO Market-wide Annual Total Volume (MWh); for MISO.  Annual</u> Market-wide sum of total volumes. =∑ Year ( MISO_MKT_TOTAL_VOL )
-
-*AO_MKT_MLRS <u>AO Market-wide Modified Load Ratio Share (factor); by AO.  An AO’s</u> ratio share of the total volume in the market.
-
-=  ( AO_MKT_TOTAL_VOL / MISO_MKT_TOTAL_VOL )
-
-*AO_MKT_MLRS_YR <u>Annual AO Market-wide Modified Load Ratio Share (factor); by AO.  An</u> AO’s ratio share of the total volume in the market. =∑ YEAR   ( AO_MKT_TOTAL_VOL / MISO_MKT_TOTAL_VOL ) *MECSF_AMT <u>Monthly Excess Congestion Settlement (Factor) Amount ($); The portion</u> of the Monthly Cost Amount utilized in monthly settlements to be distributed to Asset Owners via their Modified Market Load Ration Share. = ( MONTHLY_COST_AMT * MECSF_PCT ) *AO_MECSF_AMT <u>An AO’s Monthly Share of the Monthly Excess Congestion Settlement Amount ($); An AO’s share of the Monthly Excess Congestion</u> Settlement Amount based on their Modified Market Load Ratio Share. = ( MONTHLY_COST_AMT * MECSF_PCT * AO_MKT_MLRS ) *AO_MKT_MDW_PCT <u>AO Market Midwest Percent (factor); An AO’s percent of their Total</u> Volume in the Midwest Region. =  IF ( AO_MKT_TOTAL_VOL = 0 ) THEN 0 ELSE ( AO_TOTAL_VOL_MDW / AO_MKT_TOTAL_VOL ) *AO_MKT_SO_PCT <u>AO Market South Percent (factor); An AO’s percent of their Total Volume</u> in the South Region. = IF ( AO_MKT_TOTAL_VOL = 0 ) THEN 0 ELSE ( AO_TOTAL_VOL_SO / AO_MKT_TOTAL_VOL ) *AO_MECSF_MDW_AMT <u>AO MECSF Midwest Amount ($); An AO’s Midwest amount of their</u> MECSF based on the ratio of their Total Volume in the Midwest Region. = ( AO_MKT_MDW_PCT * AO_MECSF_AMT ) *AO_MECSF_SO_AMT <u>AO MECSF South Amount ($); An AO’s South amount of their MECSF</u> based on the ratio of their Total Volume in the South Region. = ( AO_MKT_SO_PCT * AO_MECSF_AMT )
-
-*AO_MKT_WIDE_AMT_YR <u>An AO’s Annual Share of the Annual Excess Congestion Settlement Amount or the Annual Cost Amount ($); An AO’s annual share of the</u> lesser of the Monthly Excess Congestion Settlement Amount or the Annual Cost Amount based on their annual Modified Market Load Ratio Share. = ( min ( RDT_EXCESS_CONG, ANNUAL_COST_AMT ) * (AO_MKT_MLRS_YR) *AO_MKT_MDW_PCT_YR <u>Annual AO Market Midwest Percent (factor); An AO’s annual percent of</u> their Total Volume in the Midwest Region.
+*AO_MECSF_SO_AMT <u>AO MECSF South Amount ($); An AO’s South amount of their MECSF</u> based on the ratio of their Total Volume in the South Region. = ( AO_MKT_SO_PCT * AO_MECSF_AMT ) *AO_MKT_WIDE_AMT_YR <u>An AO’s Annual Share of the Annual Excess Congestion Settlement Amount or the Annual Cost Amount ($); An AO’s annual share of the</u> lesser of the Monthly Excess Congestion Settlement Amount or the Annual Cost Amount based on their annual Modified Market Load Ratio Share. = ( min ( RDT_EXCESS_CONG, ANNUAL_COST_AMT ) * (AO_MKT_MLRS_YR) *AO_MKT_MDW_PCT_YR <u>Annual AO Market Midwest Percent (factor); An AO’s annual percent of</u> their Total Volume in the Midwest Region.
 
 - =∑Year ( AO_TOTAL_VOL_MDW / AO_MKT_TOTAL_VOL )
 
@@ -5961,11 +5965,13 @@ MISO_MKT_TOTAL_VOL_YR <u>MISO Market-wide Annual Total Volume (MWh); for MISO.  
 
 *RT_SCHD_49_DIST_SO <u>Real-Time Schedule 49 Cost Distribution Amount for a South Asset Owner ($); A South Asset Owner share of the Monthly Cost Amount</u> based on their load ratio share of the market plus their share of the regional non-binding import amount based on the South Import Percentage and their regional load ratio share.
 
-   - = ( AO_MECSF_SO_AMT +  AO_SO_AMT)
+= ( AO_MECSF_SO_AMT +  AO_SO_AMT)
 
 - *RT_SCHD_49_DIST_SO_YR <u>Annual Real-Time Schedule 49 Cost Distribution Amount for a South</u>
 
-<u>Asset Owner ($); A South Asset Owner’s sum of Real Time Schedule 49</u> Distribution Charges for the year. =∑ YEAR ( RT_SCHD_49_DIST_SO )
+   - <u>Asset Owner ($); A South Asset Owner’s sum of Real Time Schedule 49</u> Distribution Charges for the year.
+
+=∑ YEAR ( RT_SCHD_49_DIST_SO )
 
 - *RT_SCHD_49_DIST_MDW_RS Annual Real-Time Schedule 49 Distribution Resettlement ($); for a Midwest Asset Owner.  A Midwest Asset Owner’s annual resettlement amount based on actual annual excess congestion on the RDT Constraint minus their monthly Real-Time Schedule 49 Distribution Charges for the year.
 
@@ -5979,7 +5985,7 @@ MISO_MKT_TOTAL_VOL_YR <u>MISO Market-wide Annual Total Volume (MWh); for MISO.  
 
 <u>Real-Time Schedule 49 Cost Distribution Amount</u> ($); for an AO. The formula result is for a particular month and will also include the Annual Cost Resettlement Amount on the S55 for the last day of the year.  The amount is rounded to the nearest cent. The formula result is displayed in dollars.
 
-- = *RT_SCHD_49_DIST_MDW + *RT_SCHD_49_DIST_SO +
+= *RT_SCHD_49_DIST_MDW + *RT_SCHD_49_DIST_SO +
 
 *RT_SCHD_49_DIST_ MDW_RS + *RT_SCHD_49_DIST_SO_RS
 
@@ -6047,7 +6053,9 @@ THEN [ MAX ( RT_BLL_MTRCN , 0 )  -  ∑Transactions  ( RT_GFACOBUYER ) + ∑Tran
 
 *ASM_STR_GFA_DIST_RATEZN <u>Hourly Short-Term Reserve GFA Distribution Rate ($/MWh); for</u> a Reserve Zone. Hourly ASM Short-Term Reserve procurement cost distribution rate in a Reserve Zone for GFACO energy withdrawal volume.
 
-=∑ CN  [ { ( DA_STR_VOLCN * DA_STR_MCPCN * PCT_CPN_IN_ZN) + ( RT_ASM_STR_CPN * -1  *  PCT_CPN_IN_ZN)  }  / { (RT_ASM_STR_GFA_SELLER_DIST_VOLCN *  PCT_CPN_IN_ZN )  + (ASM_STR_DIST_VOLCN *   PCT_CPN_IN_ZN ) } ]
+=∑ CN  [ { ( DA_STR_VOLCN * DA_STR_MCPCN * PCT_CPN_IN_ZN) + ( RT_ASM_STR_CPN * -1  *  PCT_CPN_IN_ZN)  }  /
+
+{ (RT_ASM_STR_GFA_SELLER_DIST_VOLCN *  PCT_CPN_IN_ZN )  + (ASM_STR_DIST_VOLCN *   PCT_CPN_IN_ZN ) } ]
 
 *ASM_STR_DIST_RATEZN <u>Hourly Short-Term Reserve Distribution Rate ($/MWh); for a Reserve</u> Zone. Hourly ASM Short-Term Reserve procurement cost distribution rate in a particular Reserve Zone for non-GFACO energy withdrawal volume.
 
@@ -6133,14 +6141,15 @@ This dcument is prepared for informational purposes only, to support the applica
 
 |**Doc Number**|**Description**|**Revised by:**|**Effective Date**|
 |---|---|---|---|
+|MS-OP-029-r61|Updates to Section  D.14.6.1  as per Docket No.<br>ER26-3755-000|J. Cruz|NOV-11-2026|
 |MS-OP-029-r60|Updated DDC_NDL_CAP_ESR_VOL calculation<br>in section D.14.6.1 to include DA_STR_VOL|J. Cruz|SEP-23-2026|
 |MS-OP-029-r59|Removed<br>multiple<br>redundant<br>definitions<br>of<br>mathematical functions AVG, ABS, IF, MIN and<br>MAX.   Removed multiple redundant lines<br>regarding the asterisk, double asterisk and caret<br>symbols.|M. Cook|JUL-01-2026|
 |MS-OP-029-r58|Updates to Sections D.13.1.4 and D.24 per<br>Docket No. ER26-1521|M. Dawson|JUN-01-2026|
 |MS-OP-029-r57|Annual Review Completed|E. Fjellman|JAN-29-2026|
-|MS-OP-029-r56|Update<br>made<br>to<br>AO_MKT_SO_PCT<br>and<br>AO_MKT_MDW_PCT to handle zero divisor.<br>RemovedRA_EDC_PRMR|<br>M. Cook|SEP-09-2025|
 
-|MS-OP-029-r55|Update made in Section D.29.2 formula to only<br>account for DRR compensation for when the NXE<br>exceeds their DA Schedule for Injection as per<br>Docket No. ER25-1729-000|J. Cruz|JUL-19-2025|
+|MS-OP-029-r56|Update<br>made<br>to<br>AO_MKT_SO_PCT<br>and<br>AO_MKT_MDW_PCT to handle zero divisor.<br>Removed RA_EDC_PRMR|M. Cook|SEP-09-2025|
 |---|---|---|---|
+|MS-OP-029-r55|Update made in Section D.29.2 formula to only<br>account for DRR compensation for when the NXE<br>exceeds their DA Schedule for Injection as per<br>Docket No. ER25-1729-000|J. Cruz|JUL-19-2025|
 |MS-OP-029-r54|Updates were made in Sections B.1.2, B.1.3,<br>B.1.4, D.1.2, D.7.1, D.7.2, D.13.8, D.14.6, D.25,<br>D.25.1, D.25.2, D.25.3, D.26, D.29, D.29.1,<br>D.29.2 and D.29.3 as per Docket No. ER25-1729-<br>000|J. Cruz|JUL-19-2025|
 |MS-OP-029-r53|Updated the definitions and calculation related to<br>DAMAP and RTORSGP Eligibility Removal Flags<br>under  Sections D.16.1 and D.16.3 respectively.<br>Updated definitions and calculations related to<br>RBDC Opt Out for RT_RAA under sections D.30.1<br>and D.30.2.|J. Cruz<br>N. Buckner|APR-30-2025|
 |MS-OP-029-r52|Annual Review Completed|E. Fjellman|JAN-10-2025|
@@ -6152,28 +6161,29 @@ This dcument is prepared for informational purposes only, to support the applica
 ||Annual Review Completed|E. Fjellman|JUN-01-2023|
 |MS-OP-029-r47|Updated Section D.30 to include the new<br>RA_MISC_ADJ bill determinant|D. Moenter|SEP-15-2022|
 |MS-OP-029-r46|Updated to include Electric Storage Resources<br>with changes to:  A.4.1, A.5, B.1.1, B.1.4, B.11,<br>B.12, B.12.1, D.10, D.13, D.14, D.14.1, D.14.2.1,<br>D.14.6.1, D.14.6.2, D.15, D.21, D.22, D,23, D.25,<br>D.25.1,  D.25.2, D.26, D.26.1, D.26.2, D.31, and<br>D.31.1 .|M. Dawson|JUN-06-2022|
+
+### MS-OP-029-r61
+
 ||Updated to include Storage As Transmission<br>Only Asset (SATOA) with changes to:<br>D.1, D.1.2, and D.25.  New section D.37 added.|||
-
-### MS-OP-029-r60
-
-|MS-OP-029-r45|Update Section D.14.6 DDC_NDL_CAP_VOL<br>calculation for DA_STR_VOL – this change is<br>effective starting on DEC-07-2021|M. Dawson|FEB-01-2022|
 |---|---|---|---|
-|MS-OP-029-r44<br>|Added / Updated Intermediate Calculations for<br>RT_SCHD_49_DIST in Section D.33.2.  Also<br>updated Exhibit A.4-1.<br>|M. Barber|FEB-01-2022<br>|
+|MS-OP-029-r45|Update Section D.14.6 DDC_NDL_CAP_VOL<br>calculation for DA_STR_VOL – this change is<br>effective starting on DEC-07-2021|M. Dawson|FEB-01-2022|
+|MS-OP-029-r44|Added / Updated Intermediate Calculations for<br>RT_SCHD_49_DIST in Section D.33.2.  Also<br>updated Exhibit A.4-1.|M. Barber|FEB-01-2022|
 |MS-OP-029-r43|Updated RT_SCHD_49_DIST inputs and<br>calculations based on tariff language /<br>methodology change.  Sections D.33.1–D.33.3.|M. Barber|FEB-01-2022|
 |MS-OP-029-r42|Update in section D.24.2 to correct sign<br>convention of RT STR determinant|C. Delk|DEC-07-2021|
 |MS-OP-029-r41|Updates were made for the new STR product in<br>the following sections:<br>A.3.1, A.3.3, A.4.1, B.12, B.12.2, B.18, B.18.1,<br>B.18.2, B.18.3, D.13, D.13.1.5, D.13.11,<br>D.13.11.1, D.13.11.2, D.14.1, D.14.6.1, D.15,<br>D.15.1, D.15.2, D.16.1, D.16.3, D.24, D.24.1,<br>D.24.2.<br>The following sections were added:<br>Section D.34 Real-Time Short-Term Reserve<br>Amount (RT_ASM_STR)<br>D.35 Short-Term Reserve Cost Distribution<br>Amount (RT_ASM_STR_DIST)<br>D.36 Short-Term Reserve Deployment Failure<br>Charge Amount (RT_ASM_STRDFC)|B. Selear<br>A. DeRose|DEC-07-2021|
 |MS-OP-029-r40|Annual Review completed.|E. Fjellman|JAN-29-2021|
 |MS-OP-029-r39|Updates to the following charge types for the<br>nomination and allocation process change to<br>infeasible ARRs:<br>FTR_ARR_ARR_TXN<br>FTR_ARR_INF_UPL<br>FTR_ARR_STG2_DIST|B. Selear|JUN-01-2020|
 |MS-OP-029-r38|Add new section D.33 RT Schedule 49 Cost<br>Distribution Amount.  Code effective November<br>1, 2019|C. Delk|Feb-14-2020|
-|MS-OP-029-r37|Annual Review completed.<br>Updated C.8 Financial Transmission Rights<br>Guarantee Uplift Payment (FTR_GUL) language<br>in 2) since monthly and yearly calculations are<br>performed at the same time.<br>Updated MISO_RT_EC calculation to include all<br>ASM components in D.13.1.4.<br>Updated MISO_RT_CC calculation in D.13.1.4.<br>Corrected general misspellings and<br>capitalizations.|E. Fjellman|FEB-01-2020|
+|MS-OP-029-r37|Annual Review completed.<br>Updated C.8 Financial Transmission Rights<br>Guarantee Uplift Payment (FTR_GUL) language<br>in 2) since monthly and yearly calculations are<br>performed at the same time.<br>Updated MISO_RT_EC calculation to include all<br>ASM components in D.13.1.4.<br>Updated MISO_RT_CC calculation in D.13.1.4.|E. Fjellman|FEB-01-2020|
 
-|MS-OP-029-r36|Updated D.16 RT_PV_MWP for Uninstructed<br>Deviation to include Performance Factor and<br>Ramp Rate Factor Calculation Inputs<br>Updated D.30 RT_RAA to add Historical Unit<br>Consideration (HUC) effective June 1, 2019<br>Updated D.7 RT_ADMIN to change calculation of<br>pseudo-tie volume per FERC Order ER19-34-<br>002 effective March 1, 2019|E. Fjellman<br>C. Delk|MAY-01-2019|
+||Corrected general misspellings and<br>capitalizations.|||
 |---|---|---|---|
+|MS-OP-029-r36|<br>Updated D.16 RT_PV_MWP for Uninstructed<br>Deviation to include Performance Factor and<br>Ramp Rate Factor Calculation Inputs<br>Updated D.30 RT_RAA to add Historical Unit<br>Consideration (HUC) effective June 1, 2019<br>Updated D.7 RT_ADMIN to change calculation of<br>pseudo-tie volume per FERC Order ER19-34-<br>002 effective March 1, 2019|E. Fjellman<br>C. Delk|MAY-01-2019|
 |MS-OP-029-r35|Annual Review completed.<br>Updated D.12 RT_NASSET_EN for partial hour<br>settlements. (effective Feb 1, 2019)<br>Updated C.1, C.3 and C.5.  Change timing of<br>FTR yearly allocation to occur on each<br>settlement instance. (effective Dec 31, 2019)<br>Updated D.15 for Enhanced Make Whole<br>Payments and Offline Supplemental Reserves.<br>(effective Dec 1, 2018)|E. Fjellman<br>C. Delk<br>C.Delk<br>T. Seybert<br>B. Lipinksi|FEB-01-2019|
-|MS-OP-029-r34|<br>Updated for 5 minute settlements|J. Howard<br>R. Terry|JUL-01-2018|
-|MS-OP-029-r33|Annual review completed.<br>Updated B.4 DA_ADMIN to remove<br>ADMIN_TXN_CNT and ADMIN_TXN_RATE.<br>Updated B.11.2 DA_RSG_DIST to remove<br>D1_NI_PBK from calculation of AEW.<br>Updated C.1 FTR _HR_ALC to remove<br>CFTR_FL and GEN_OUTAGE. Updated<br>definition of AO_FTR_ADJ_PRF.<br>Updated C.3 FTR_MN_ALC to add<br>MISO_RT_GFACO_RBT_CG to calculation of<br>MISO_CO_CG_EXCESS. Added<br>MISO_FTR_MO_TXN to funding portion of<br>FTR_MN_ALC_FCT.<br>Updated D.1 RT_ASSET_EN to remove<br>D1_NI_PBK. . Updated definition of<br>RT_BLL_MTR.<br>Updated D.14 to remove D1_NI_PBK.<br>Updated definition of AEW and GEN_PERF in<br>D.14.2.1|<br>C. Delk|APR-16-2018|
+|MS-OP-029-r34|Updated for 5 minute settlements|J. Howard<br>R. Terry|JUL-01-2018|
+|MS-OP-029-r33|Annual review completed.<br>Updated B.4 DA_ADMIN to remove<br>ADMIN_TXN_CNT and ADMIN_TXN_RATE.<br>Updated B.11.2 DA_RSG_DIST to remove<br>D1_NI_PBK from calculation of AEW.<br>Updated C.1 FTR _HR_ALC to remove<br>CFTR_FL and GEN_OUTAGE. Updated<br>definition of AO_FTR_ADJ_PRF.<br>Updated C.3 FTR_MN_ALC to add<br>MISO_RT_GFACO_RBT_CG to calculation of<br>MISO_CO_CG_EXCESS. Added<br>MISO_FTR_MO_TXN to funding portion of<br>FTR_MN_ALC_FCT.<br>Updated D.1 RT_ASSET_EN to remove<br>D1_NI_PBK. . Updated definition of<br>RT_BLL_MTR.<br>Updated D.14 to remove D1_NI_PBK.|C. Delk|APR-16-2018|
 
-||Updated definition of AEW in D.14.4.<br>Updated definition of AEW and GEN_PERF in<br>D.14.6.1.<br>Updated D.30 RT_RAA to remove<br>RA_EDC_PEAK, MISO_PEAK_HR, and<br>PRMRao-edc. .|||
+||Updated definition of AEW and GEN_PERF in<br>D.14.2.1<br>Updated definition of AEW in D.14.4.<br>Updated definition of AEW and GEN_PERF in<br>D.14.6.1.<br>Updated D.30 RT_RAA to remove<br>RA_EDC_PEAK, MISO_PEAK_HR, and<br>PRMRao-edc. .|||
 |---|---|---|---|
 |MS-OP-029-r32|Updated sections D.13 RT_RNU, D.14<br>RT_RSG_DIST1, D.22 RT_ASM_SPIN_DIST<br>and D.23 RT_ASM_SUPP_DIST to exempt<br>Coordinated Transaction Schedules (CTS) per<br>FREC Order in Docket No. ER16-533-000.<br>Effective Date is October 3, 2017.<br>Modifications to the definition and calculation for<br>MISO_EDEDC_REG_UPLIFT in Section D.21<br>RT_ASM_REG_DIST.|C. Delk<br>B. Lipinski|OCT-03-2017|
 |MS-OP-029-r31|Updated Section B.11 (DA_RSG_DIST) and<br>D.14 (RT_RSG_DIST1) to account for internally<br>commercially pseudo-tied EP Nodes per FERC<br>Order in Docket No. ER12-678-008. Effective<br>Date is per order,  SEP-1-2012|M. Dawson<br>E. Fjellman|MAR-15-2017|
@@ -6181,33 +6191,34 @@ This dcument is prepared for informational purposes only, to support the applica
 |MS-OP-029-r30|Modifications required to exempt EAR Export<br>Schedules in Sections D.13 (RT_RNU), D.14<br>(RT_RSG_DIST1), D.22 (RT_ASM_SPIN_DIST),<br>D.23 (RT_ASM_SUPP_DIST) and D.29<br>(RT_DRR_UPL) per FERC Order in Docket No.<br>ER16-2580.<br>Modifications to remove GFA Carve Outs from<br>being charged for Schedule 24. Code effective<br>date is October 1, 2016. Updates to sections B.5<br>(DA_SCHD_24_ALC) and D.8<br>(RT_SCHD_24_ALC).|M. Dawson|NOV-12-2016|
 |MS-OP-029-r29|Modifications required per FERC Order in Docket<br>No. ER15-685-002.|M. Dawson|JUN-22-2016|
 |MS-OP-029-r28|Modifications required per Ramp Capability<br>FERC Order in Docket No. ER14-2156-000:<br>- Added new Section B. 17 (DA_RC_AMT)<br>- Added new Section D. 32 (RT_RC_AMT)<br>- Revisions to B.12 (DA_RSG_MWP), D. 13<br>(RT_RNU), D.15 (RT_RSG_MWP), and D.16<br>(RT_PV_MWP).|A. Alewine|MAY-01-2016|
-|MS-OP-029-r27|<br>Annual Review completed. Modifications to<br>section D.14 (RT_RSG_DIST1) per 10/30/2015<br>Section 205 Filing, Docket No. ER16-213-001|M. Dawson|JAN-15-2016|
-|MS-OP-029-r26|Modifications to Section B.12 (DA_RSG_MWP)<br>and Section D.15 (RT_RSG_MWP)|A. Alewine|OCT-01-2015|
+|MS-OP-029-r27|Annual Review completed. Modifications to<br>section D.14 (RT_RSG_DIST1) per 10/30/2015<br>Section 205 Filing, Docket No. ER16-213-001|M. Dawson|JAN-15-2016|
 
-||Updated Real Time JOA formula to include Day<br>Ahead activity in section D.13|D. Croy||
+|MS-OP-029-r26|Modifications to Section B.12 (DA_RSG_MWP)<br>and Section D.15 (RT_RSG_MWP)|A. Alewine|OCT-01-2015|
 |---|---|---|---|
-|MS-OP-029-r25|<br>Modifications to Section B.12 (DA_RSG_MWP)<br>and Section D.15 (RT_RSG_MWP) per<br>04/28/2015 Section 205 Filing, Docket No. ER15-<br>1571-000.|A. Alewine|JUN-30-2015|
+||Updated Real Time JOA formula to include Day<br>Ahead activity in section D.13|D. Croy||
+|MS-OP-029-r25|Modifications to Section B.12 (DA_RSG_MWP)<br>and Section D.15 (RT_RSG_MWP) per<br>04/28/2015 Section 205 Filing, Docket No. ER15-<br>1571-000.|A. Alewine|JUN-30-2015|
 ||Modifications to Section D.12 (RT_NASSET_EN)<br>per FERC Order 764|||
 |MS-OP-029-r24|Modified Interchange Schedules for EAR unit<br>Bidirectional offer enhancement<br>Added ELMP Settlement Changes<br>Replaced “PSS” with “WebTrans”|P. Wang<br>P. Wang|MAR-01-2015|
 ||Revisions for Order 719 (Host Load Zone<br>Removal)|L. Hall||
 ||Annual review completed.|E. Fjellman||
 |MS-OP-029-r23|Updated FTR_ARR_INF_UPL to separate uplift<br>for First and Second Planning Areas<br>Updated RT_RSG_ASSET_CR_HR in<br>RT_RSG_MWP section.<br>Updated RT_RAA calculation for 2014-15<br>planning year.|L. Hall<br>J. Howard|JUN-02-2014|
-|MS-OP-029-r22|Changes added to Section D.14 to reflect FERC<br>filing “2013-08-07 Docket No. ER13-2124-000”.<br>Change to the FTR monthly charge type for the<br>multi period monthly auction seasonal<br>transaction|M. Dawson<br>S. Mansouri|MAR-17-2014|
+|MS-OP-029-r22|Changes added to Section D.14 to reflect FERC<br>filing “2013-08-07 Docket No. ER13-2124-000”.|M. Dawson|MAR-17-2014|
+||Change to the FTR monthly charge type for the<br>multi period monthly auction seasonal<br>transaction|S. Mansouri||
 ||Added LBA ratio share allocation method to<br>RT_MISC charge type.|S. Mansouri||
 |MS-OP-029-r21|Removed the language net DA clearing from<br>RT_RSG_REG_REV, RT_RSG_SPIN_REV, and<br>RT_RSG_SUPP_REV in section D.15<br>(RT_RSG_MWP).<br>Correct DART_ADMIN_RATE to<br>ENERGY_MKT_RATE and update Section B.4<br>(DA_ADMIN) and Section D.7 (RT_ADMIN)|J. Howard<br>R. Terry|DEC-16-2013|
-|MS-OP-029-r20|Modification to Section D.15 (RT_RSG_MWP),<br>per 10/16/2013 Section 205 Filing, Docket No.<br>ER-14-106-000.<br>Added LBA_AEW and AO_LBA_AEW to<br>statements|A. Alewine|OCT-17-2013|
+|MS-OP-029-r20|Modification to Section D.15 (RT_RSG_MWP),<br>per 10/16/2013 Section 205 Filing, Docket No.<br>ER-14-106-000.|A. Alewine|OCT-17-2013|
 
-|MS-OP-029-r19|Updated Section B.11.3 (DA_VLR_RSG_DIST)<br>and Section D.14.3 (VLR_DIST) to exclude<br>charges to Grandfathered Carve-out Load.|M. Dawson|SEP-04-2013|
+||Added LBA_AEW and AO_LBA_AEW to<br>statements|||
 |---|---|---|---|
+|MS-OP-029-r19|Updated Section B.11.3 (DA_VLR_RSG_DIST)<br>and Section D.14.3 (VLR_DIST) to exclude<br>charges to Grandfathered Carve-out Load.|M. Dawson|SEP-04-2013|
 |MS-OP-029-r18|Added Resource Adequacy Auction Amount|J. Howard|JUN-01-2013|
 ||Annual Review Completed|B. Selear||
 |MS-OP-029-r17|Updated formula and definition for<br>CMC_NDL_VIRT_VOL to comply with pending<br>FERC order.|B. Selear|APR-27-2013|
 ||Corrected the following determinants in the<br>determinant name table (exhibit A.4.1):<br>•<br>RT_ASM_EXE_DFE_DEP_MIL_HR<br>•<br>RT_ASM_EXE_DFE_DEP_REG_HR|||
-|MS-OP-029-r16|Comply with FERC order No. 755 and MISO<br>FERC filing “2012-04-30 Docket No. ER12-1664-<br>000” to modify the following Charge Types for<br>Regulation Mileage payment and related<br>changes:<br>RT_ASM_REG: Add components for Real-Time<br>Additional Regulation Mileage payment, Mileage<br>make-Whole Payment, and Regulation Mileage<br>Shortfall charge;<br>RT_RNU: The credit of Additional Regulation<br>Mileage in RT_ASM_REG, and Failure Mileage<br>Performance Test Charge are allocated though<br>this charge type;<br>RT_ASM_REG_DIST: The funds collected due<br>to Regulation Mileage Shortfall in Charge Type<br>RT_ASM_REG and Mileage Make-Whole<br>Payment are distributed though this charge type;<br>RT_ASM_EXE_DFE_DEP: The failure<br>Regulation Mileage performance charge is<br>distributed through this charge type;|P. Wang|DEC-17-2012|
-||Corrected some typos<br>Added asterisk to DRR_ADJ_MTR indicating it<br>will appear on statements<br>Updated Exhibit A.4-1 to reflect VLR<br>determinants appearing on statements<br>Corrected RT_DRR_ADJ_ASSET_VOL to reflect<br>that EXEDRRis a negative value|B. Selear<br>B. Selear<br>R. Terry||
-|MS-OP-029-r15|Added Real-Time Demand Response Allocation<br>Uplift Charge Type<br>Removed section D.29, Marginal Forgone Retail<br>Rate Charge|<br>R. Terry|JUN-01-2012|
+|MS-OP-029-r16|Comply with FERC order No. 755 and MISO<br>FERC filing “2012-04-30 Docket No. ER12-1664-<br>000” to modify the following Charge Types for<br>Regulation Mileage payment and related<br>changes:<br>RT_ASM_REG: Add components for Real-Time<br>Additional Regulation Mileage payment, Mileage<br>make-Whole Payment, and Regulation Mileage<br>Shortfall charge;<br>RT_RNU: The credit of Additional Regulation<br>Mileage in RT_ASM_REG, and Failure Mileage<br>Performance Test Charge are allocated though<br>this charge type;<br>RT_ASM_REG_DIST: The funds collected due<br>to Regulation Mileage Shortfall in Charge Type<br>RT_ASM_REG and Mileage Make-Whole<br>Payment are distributed though this charge type;<br>RT_ASM_EXE_DFE_DEP: The failure<br>Regulation Mileage performance charge is<br>distributed through this charge type;<br>Corrected some typos<br>Added asterisk to DRR_ADJ_MTR indicating it<br>will appear on statements<br>Updated Exhibit A.4-1 to reflect VLR<br>determinants appearing on statements|P. Wang<br>B. Selear<br>B. Selear|DEC-17-2012|
+||Corrected RT_DRR_ADJ_ASSET_VOL to reflect<br>that EXEDRRis a negative value|R. Terry||
 
-||Added Section D.29, Demand Response<br>Allocation Uplift Amount<br>New Determinants, Demand Response<br>Reduction Volume (DRR_ADJ_MTR) and Net<br>Benefit Price Threshold for Demand Response<br>(NBPT)<br>Amended sections D1.2, D1.3, D2.2.2, D7.2,<br>D13.1, D13.8, 13.9, D14.2.1, and D14.6.1, for<br>Demand Response Compensation<br>Amended sections D14.2, 14.4, and 14.6 for<br>consistency.|||
+|MS-OP-029-r15|Added Real-Time Demand Response Allocation<br>Uplift Charge Type<br>Removed section D.29, Marginal Forgone Retail<br>Rate Charge<br>Added Section D.29, Demand Response<br>Allocation Uplift Amount<br>New Determinants, Demand Response<br>Reduction Volume (DRR_ADJ_MTR) and Net<br>Benefit Price Threshold for Demand Response<br>(NBPT)<br>Amended sections D1.2, D1.3, D2.2.2, D7.2,<br>D13.1, D13.8, 13.9, D14.2.1, and D14.6.1, for<br>Demand Response Compensation<br>Amended sections D14.2, 14.4, and 14.6 for<br>consistency.|R. Terry|JUN-01-2012|
 |---|---|---|---|
 |MS-OP-029-r14|Added Mitigated Day-Ahead and Real-Time RSG<br>Make-Whole Payment information and<br>calculation data for Generation Resource Voltage<br>and Local Reliability commitments per<br>12/22/2011 Section 205 Filing ER-12-679-000.<br>These calculation changes will be effective<br>9/1/2012 per the FERC order received on<br>3/30/12 accepting and suspending these<br>revisions for five months.<br>Added Product Substitution flags for both Day-<br>Ahead and Real-Time Markets<br>Corrected MISO_RT_RSG_MWP formula (sign<br>conventions) in sections D.13.5.2 and D.14.6.2|R. Leonard|APR-01-2012|
 |MS-OP-029-r13|Corrected MISO_RT_RSG_DIST2 inputs from<br>RT_ASOF_MWP to RT_RSG_ASSET_CR_HR<br>in sections D.13.5.1 and D.13.5.2<br>Removed asterisk from<br>RT_RSG_ASSET_CR_HR in section D.14.1<br>Corrected MISO_RT_RSG_MWP formula in<br>section D.14.3.2|B. Selear|JUN-01-2011|
@@ -6215,10 +6226,10 @@ This dcument is prepared for informational purposes only, to support the applica
 |MS-OP-029-r11|MISO branding updates<br>Corrected “Transaction Type” to “Schedule Type”<br>for DA_PHYSHVDCand RT_PHYSHVDC<br>determinants|B. Selear|JUN-01-2011|
 |MS-OP-029-r10|Updated Headroom definition per FERC Order<br>and CMC_NDL_VIRT_VOL definition.|M. Dawson|JUN-01-2011|
 |MS-OP-029-r9|Changed CMC_NDL_VIRT_VOL calculation to<br>be compliant with FERC Order.  Removed 2%<br>cut-off value for CCF per FERC Order.  Added<br>CCF to statements.  Correction to<br>CMC_NDL_DR_VOL.|C. Delk|APR-15-2011|
-|MS-OP-029-r8|Updated for RSG Redesign.<br>Added MAX to RT_ASM_CRDFC_HR|L. Hall|APR-01-2011|
 
-|MS-OP-029-r7|Corrected the AO_STG2_MW determinant for<br>the FTR_ARR_STG2_DIST calculation (section<br>C.12.2)to include a missingMAX function|D. Croy|AUG-30-2010|
+|MS-OP-029-r8|Updated for RSG Redesign.<br>Added MAX to RT_ASM_CRDFC_HR|L. Hall|APR-01-2011|
 |---|---|---|---|
+|MS-OP-029-r7<br>|Corrected the AO_STG2_MW determinant for<br>the FTR_ARR_STG2_DIST calculation (section<br>C.12.2)to include a missingMAX function<br>|D. Croy<br>|AUG-30-2010<br>|
 |MS-OP-029-r6|Removal of EEEF and inclusion of RSG_XMPT<br>within RT_RSG_DIST1 due to the FERC Order<br>on RSG Exemptions|M. Dawson|AUG-30-2010|
 |MS-OP-029-r5|Corrected FTR_MN_ALC calculation input in<br>Section C.3.1 from RT_LMP_CG to<br>DA_LMP_CG Corrected Rate calculation in<br>section D.24.2<br>Updated Section D.29.3 to remove reference of<br>Contingency Reserves|B. Selear<br>J. Howard<br>K. Crespo|SEP-01-2010|
 |MS-OP-029-r4|Removed Issue Date column from Revision<br>History per Controlled Documents<br>Updated DA_NASSET_EN and<br>RT_NASSET_EN formulas to include the<br>settlement of HVDC transactions<br>Clarified language for:<br>DA_REG_MCP<br>DA_SPIN_MCP<br>DA_SUPP_MCP<br>RT_REG_MCP<br>RT_SPIN_MCP<br>RT_SUPP_MCP|K. Crespo<br>D. Croy<br>C. Delk|JAN-29-2010|

@@ -3,16 +3,16 @@ title: "BPM-005 MS-OP-031 Post Operating Processor 5 Minute Calculation Guide"
 bpm: "BPM-005"
 bpm_title: "Market Settlements"
 document: "MS-OP-031"
-revision: "r48"
-effective_date: "2026-06-01"
+revision: "r49"
+effective_date: "2026-11-11"
 pages: 168
-source_file: "MS-OP-031-r48_Post_Operating_Processor_5_Minute_Calculation_Guide_CLEAN.pdf"
-source_url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-sha256: "2329d30630258239bd154a25e6dd5183dfccfc678cc8226581eb41f509e02cb1"
-retrieved: "2026-11-19"
+source_file: "MS-OP-031-r49 Post Operating Processor 5 Minute Calculation Guide CLEAN.pdf"
+source_url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200"
+sha256: "8317d5ac26fe21763707683360793519e767ec29b52317ffb7773f7e55e164c0"
+retrieved: "2026-12-02"
 ---
 
-> Automated Markdown conversion of MISO's official PDF (MS-OP-031-r48_Post_Operating_Processor_5_Minute_Calculation_Guide_CLEAN.pdf). Figures and some complex tables may not convert perfectly; the original PDF is in `pdf/BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.pdf` in this repository. MISO's Tariff governs over any BPM.
+> Automated Markdown conversion of MISO's official PDF (MS-OP-031-r49 Post Operating Processor 5 Minute Calculation Guide CLEAN.pdf). Figures and some complex tables may not convert perfectly; the original PDF is in `pdf/BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.pdf` in this repository. MISO's Tariff governs over any BPM.
 
 # **_Post Operating Processor 5 Minute Calculation Guide_**
 
@@ -162,6 +162,8 @@ In addition to the List of BPMs and Definitions BPM, there are several abbreviat
 ||Achievable Megawatt (also|See Attachment D of the Energy and|
 |ACH_MW|known as Initial Energy<br>Output)|Operating Reserves Markets BPM|
 
+Effective Date: NOV-11-2026
+
 |**Acronym**|**Term**|**Definition**|
 |---|---|---|
 |ADD_REG_MIL_VOL**|Additional Regulating<br>Mileage Volume|Any amount of INST_REG_MIL for a<br>Regulating qualified Resource in a Dispatch<br>Interval beyond the amount of<br>RT_REG_MW**.|
@@ -180,7 +182,7 @@ In addition to the List of BPMs and Definitions BPM, there are several abbreviat
 |||See “Real-Time Offer Revenue Sufficiency|
 |BO|Base Output|Guarantee Payment (RTORSGP*)” of this<br>document.|
 
-Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r48 Effective Date: JUN-01-2026
+### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r49 Effective Date: NOV-11-2026
 
 |**Acronym**|**Term**|**Definition**|
 |---|---|---|
@@ -252,6 +254,8 @@ Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r48 Effective Date
 |DA_URC_MCP*|Capability Market Clearing<br>Price||
 |DA_URC_VOL*|Day-Ahead Up Ramp<br>Capability Volume|See Market Settlements Calculation Guide.|
 
+### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r49
+
 |**Acronym**|**Term**|**Definition**|
 |---|---|---|
 |DAMAP_EN_CON*|Day-Ahead Margin<br>Assurance Payment Energy<br>Contribution|See “Day-Ahead Margin Assurance<br>Payment” section in this guide.|
@@ -301,6 +305,8 @@ Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r48 Effective Date
 |FOLLOW_PER**|Follow Percent|The measurement of following the desired<br>mileage when the FMPTF is set to 1 or “Y”|
 |ICCP|Inter-Control Center Protocol|A protocol to manage the inbound and<br>outbound SCADA data.|
 |INST_ENG_MIL**|Instructed Energy Mileage|The movement, in MW, that a Regulating<br>qualified Resource is asked to provide during<br>a Dispatch Interval in response to Energy<br>Dispatch Targets and Contingency Reserve<br>Deployment Instructions using a Resource’s<br>applicable ramp rate.|
+
+### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r49
 
 |**Acronym**|**Term**|**Definition**|
 |---|---|---|
@@ -745,7 +751,7 @@ RAMP_ADJ =
 
 RT_RRi = **IF** DISP = 0 **THEN** 0 **ELSEIF** ( RT_REG_MW > 0 AND REG_SS_MW > 0 ) **THEN** BI_RRi **ELSEIF** ( BP_DIFF > 0 ) **THEN** UP_RRi **ELSEIF** ( BP_DIFF < 0 ) **THEN** DN_RRi **ELSE** ( UP_RRi + DN_RRi) / 2 **END IF**
 
-_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative, the EXE_Ti and/or DFE_Ti will be set equal to zero._
+_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative and EEEF**=0, the EXE_Ti and/or DFE_Ti will be set equal to zero._
 
 **b. For Dispatchable Intermittent Resources (DIRs), the EXE_Ti and DFE_Ti are calculated as follows:**
 
@@ -777,7 +783,7 @@ RT_RRi = **IF** DISP = 0 **THEN**
 
 0 **ELSEIF** ( RT_REG_MW > 0 AND REG_SS_MW > 0 ) **THEN** BI_RRi **ELSEIF** ( BP_DIFF > 0) **THEN** UP_RRi **ELSEIF** ( BP_DIFF < 0) **THEN** DN_RRi **ELSE** ( UP_RRi + DN_RRi) / 2 **END IF**
 
-_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative, the EXE_Ti and/or DFE_Ti will be set equal to zero._
+_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative and EEEF**=0, the EXE_Ti and/or DFE_Ti will be set equal to zero._
 
 **c. For a Demand Response Resource – Type I, the EXE_Ti and DFE_Ti are calculated as follows:**
 
@@ -791,19 +797,21 @@ EXE_Ti = - RES_LP_VOL DFE_Ti = - RES_LP_VOL
 
 ###### **END IF**
 
-_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative, the EXE_Ti and/or DFE_Ti will be set equal to zero._
+_Note: In the event that the Dispatch Interval EXE_Ti or DFE_Ti are negative and EEEF**=0, the EXE_Ti and/or DFE_Ti will be set equal to zero._
 
 **d. For Electric Storage Resources, the EXE_Ti and DFE_Ti are calculated as follows:**
 
-**IF** DISP = 1 **AND** EEEF** = 0 **THEN**
+**IF** DISP = 1 **AND** EEEF** = 0 AND (BP <> 0 OR REG_DEPL <> 0 OR RES_LP_VOL <> 0) **THEN**
 
-EXE_Ti = AVG_SPi + **MIN** ( 30, **MAX** ( **MIN** ( 6, 10% * Hourly Maximum Energy Storage Level ), **MIN** ( 5 × RT_RRi , 12% × AVG_SP ) ) ) ) – **MIN** ( RAMP_ADJ, 0 ) DFE_Ti = AVG_SPi - **MIN** ( 30, **MAX** ( **MIN** ( 6, 10% * Hourly Maximum Energy Storage Level ), **MIN** ( 5 × RT_RRi , 12% × AVG_SP ) ) ) ) – **MAX** ( RAMP_ADJ, 0 )
+EXE_Ti = AVG_SPi + **MIN** ( 30, **MAX** ( **MIN** ( 6, 10% * Hourly Maximum Energy Storage Level ), **MIN** ( 5 × RT_RRi , 12% × AVG_SP ) ) ) ) – **MIN** ( RAMP_ADJ, 0 )
+
+DFE_Ti = AVG_SPi - **MIN** ( 30, **MAX** ( **MIN** ( 6, 10% * Hourly Maximum Energy Storage Level ), **MIN** ( 5 × RT_RRi , 12% × AVG_SP ) ) ) ) – **MAX** ( RAMP_ADJ, 0 )
 
 ###### **ELSE**
 
-EXE_Ti = - RES_LP_VOL
+EXE_Ti = - RES_LP_VOL DFE_Ti = - RES_LP_VOL
 
-DFE_Ti = - RES_LP_VOL **END IF**
+**END IF**
 
 **Where** : **AVG_SPi = AVG_BP + REG_DEPL**
 
@@ -817,15 +825,11 @@ RT_RRi = **IF** DISP = 0 **THEN** 0 **ELSE IF** ( RT_REG_MW > 0 AND REG_SS_MW > 
 
 An intermediate Dispatch Interval calculation of Excessive (EXE_INT**) and Deficient (DFE_INT**) Energy will occur within a given Hour to check for hourly Failure to Follow Dispatch Flag (FFDF_HRLY*) status.  The hourly FFDF_HRLY* is set to true (1 or “Y”) when there is EXE_INT, DFE_INT or any combination thereof in four (4) or more consecutive Dispatch Intervals within the Hour for resources other than DIRs. For DIRs, the hourly FFDF_HRLY* is set to true (1 or “Y”) when EXE_INT or DFE_INT is non-zero in one Dispatch Interval.  The Dispatch Interval EXE_INT and DFE_INT are calculated as follows:
 
-EXE_INT = **MAX** ( **-** RES_LP_VOL – EXE_Ti ,0 )
-
-DFE_INT = **MAX** ( DFE_Ti – MAX ( **-** RES_LP_VOL , 0 ) ,0 )
+EXE_INT = **MAX** ( **-** RES_LP_VOL – EXE_Ti ,0 ) DFE_INT = **MAX** ( DFE_Ti – MAX ( **-** RES_LP_VOL , 0 ) ,0 )
 
 The Dispatch Interval EXEi** and DFEi** are then calculated as follows:
 
-**IF** FFDF_HRLY = 1 **THEN**
-
-EXEi = EXE_INT DFEi = DFE_INT
+**IF** FFDF_HRLY = 1 **THEN** EXEi = EXE_INT DFEi = DFE_INT
 
 ###### **ELSE**
 
@@ -854,15 +858,17 @@ For a Generation Resource, Demand Response Resource – Type II, and External As
 
 **IF** DISP = 1 **AND** EEEF** = 0 **AND** ( RES_LP_VOL < 0 OR BP > 0 OR REG_DEPL <> 0) **AND** FFDF_HRLY = 1 **THEN**
 
-NXEi = MIN ( **-** RES_LP_VOL, EXE_Ti )
-
-**ELSE**
+NXEi = MIN ( **-** RES_LP_VOL, EXE_Ti ) **ELSE**
 
 NXEi = **-** RES_LP_VOL **END IF**
 
 _For a Demand Response Resource – Type I, the NXEi is calculated as follows:_
 
-**IF** EEEF** = 0 **AND** ( RES_LP_VOL < 0 OR BP > 0) **AND** FFDF_HRLY = 1 **THEN** NXEi = MIN ( **-** RES_LP_VOL, EXE_Ti ) **ELSE** NXEi = **-** RES_LP_VOL **END IF**
+**IF** EEEF** = 0 **AND** ( RES_LP_VOL < 0 OR BP > 0) **AND** FFDF_HRLY = 1 **THEN** NXEi = MIN ( **-** RES_LP_VOL, EXE_Ti )
+
+**ELSE**
+
+NXEi = **-** RES_LP_VOL **END IF**
 
 For Electric Storage Resources, the NXEi is calculated as follows:
 
@@ -870,9 +876,7 @@ For Electric Storage Resources, the NXEi is calculated as follows:
 
 ###### **ELSE IF**
 
-DISP = 1 **AND** EEEF** = 0 **AND** AVG_SP <= 0 **AND** FFDF_HRLY = 1 **THEN** NXEi = MIN ( **-** RES_LP_VOL, DFE_Ti )
-
-**ELSE** NXEi = **-** RES_LP_VOL **END IF**
+DISP = 1 **AND** EEEF** = 0 **AND** AVG_SP <= 0 **AND** FFDF_HRLY = 1 **THEN** NXEi = MIN ( **-** RES_LP_VOL, DFE_Ti ) **ELSE** NXEi = **-** RES_LP_VOL **END IF**
 
 ###### **c. Dispatch Interval Excessive and Deficient Energy Withdrawal**
 
@@ -894,7 +898,7 @@ EEWi = 0
 
 DEWi = 0
 
-###### **END IF**
+**END IF**
 
 #### **D.3.3** Excessive Energy Price (EXP**)
 
@@ -972,7 +976,9 @@ Excessive Energy Withdrawal (EEW**) is settled at the Excessive Withdrawal Price
 
 For a Electric Storage Resource, the Dispatch Interval EWPi** is calculated as follows:
 
-**IF** EEWi > 0 **THEN** EWPi = **MAX** ( **MAX** ( Offer@AVG_BP, 0 ), **MAX** ( RT_LMP_EN_INT, 0 ))
+**IF** EEWi > 0 **THEN**
+
+EWPi = **MAX** ( **MAX** ( Offer@AVG_BP, 0 ), **MAX** ( RT_LMP_EN_INT, 0 ))
 
 **ELSE**
 
@@ -1048,7 +1054,7 @@ RT_MIN_DSP = **MAX** ( ADJ_RT_ECON_MIN , 0 )
 
 RT_MAX_DSP = **MAX** ( ADJ_RT_ECON_MAX , 0 )
 
-**END IF**
+###### **END IF**
 
 **IF** RESOURCE TYPE = ESR AND RT_ENERGY_DISP_STATUS = “SS” **THEN** ADJ_RT_ECON_MIN = MAX (RT_ECON_MIN, ENERGY_SS_MW)
 
@@ -1300,8 +1306,7 @@ RT_RSG_SPIN_REV* =
 
 **IF** DA_SET_SPIN_VOL = 0 **THEN**
 
-<!-- Start of picture text -->
-n<br>  ( RT_SET_SPIN_MW × RT_SPIN_MCP x MIN_IN_INT x 1/12 )<br>i = 1<br><!-- End of picture text -->
+_n_  ( RT_SET_SPIN_MW × RT_SPIN_MCP x MIN_IN_INT x 1/12 ) _i_ = _1_
 
 **ELSE** 0
 
@@ -1313,7 +1318,9 @@ RT_RSG_SUPP_REV* =
 
 _n_  ( RT_SET_SUPP_MW × RT_SUPP_MCP x MIN_IN_INT x 1/12 ) _i_ = _1_
 
-**ELSE** 0
+**ELSE**
+
+0
 
 Hourly Real-Time Short-Term Reserve Amount (RT_RSG_STR_REV*):
 
@@ -1343,7 +1350,7 @@ RT_RSG_CRADJ_REV* =
 
 _n_  ( ( RT_SET_SPIN_MW – DA_SET_SPIN_VOL ) × _i_ = _1_
 
-( RT_SPIN_MCP – DA_SPIN_AVOF ) × MIN_IN_INT × 1/12 ) ]
+- ( RT_SPIN_MCP – DA_SPIN_AVOF ) × MIN_IN_INT × 1/12 ) ]
 
 **ELSEIF** DA_SET_CR_VOL > 0 **AND**
 
@@ -1431,7 +1438,7 @@ Hourly Real-Time Supplemental Reserve Availability Cost (*RT_SUPP_AC):
 
 RT_SUPP_AC = 0
 
-**ELSE**
+###### **ELSE**
 
 _n_ RT_SUPP_AC =  ( ( RT_SUPP_MW – DA_SUPP_VOL ) × RT_SUPP_AVOF × MIN_IN_INT _i_ = _1_ x 1/12 )
 
@@ -1492,7 +1499,9 @@ In the event a Resource fails the above Real-Time RSG Full Payment Criteria, the
 <!-- Start of picture text -->
 n<br>  ( MAX ( ( ( NXEi – RT_RSG_ELIG_MWHi ) * RT_LMP_EN_INT ) –<br>i = 1<br>NXE<br>(  RT _ Offer _ Curve ) , 0 ) ) x MIN_IN_INT x 1/12<br><br>RT _ RSG _ ELIG _ MWH<br><!-- End of picture text -->
 
-**ELSE** 0 **END IF**
+**ELSE** 0
+
+**END IF**
 
 ##### **D.7.4.2 Offer Determination**
 
@@ -1733,7 +1742,7 @@ The Hourly Virtual Schedule Offer Revenue (VIRT_OFFER_REV) for an AO at a given 
 
 Calculate the Hourly Virtual Offer ELMP MWP for an AO at a given CP node:
 
-= MAX [ 0, (VIRT_OFFER_COST - VIRT_OFFER_REV)]
+- = MAX [ 0, (VIRT_OFFER_COST - VIRT_OFFER_REV)]
 
 ###### **d. Hourly Virtual Schedule Bid Willingness-To-Pay Amount (VIRT_BID_WTP)**
 
@@ -1952,7 +1961,7 @@ BOi = RT_DISP_MIN
 
 **ELSEIF** DA Committed Resource and Dispatch Status = SS **THEN** BOi = MAX(RT_DISP_MIN, DA_SCHD)
 
-**END IF**
+###### **END IF**
 
 **2. Determine the Pay Output (POi):** For RTMR Resources and DA committed Resources, the POi is equal to the minimum of Dispatch Interval Setpoint (SP) or Non-Excessive Energy amount (NXE).
 
@@ -1976,7 +1985,7 @@ Where: SP = BP + REG_DEPL
 
 _Note: When MRD_FL* = 1, then the calculation for POi will use Manual Re-Dispatch Basepoint (MRD_BP**) in place of Basepoint (BP**) when determining SP._
 
-### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r48 Effective Date: JUN-01-2026
+### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r49 Effective Date: NOV-11-2026
 
 3. **Calculate the Real-Time ORSGP Incremental Energy Cost (RT_ORSGP_IE*)** : For each eligible Dispatch Interval in the Hour, the Incremental Energy Cost is equal to the RT Area Under the Offer Curve (AUC) between the BOi and the POi. The Dispatch Interval costs are then integrated over the Hour to arrive at the RT_ORSGP_IE*.
 
@@ -2023,18 +2032,15 @@ RT_SUPP_REV
 
 7. **Calculate the Real-Time ORSGP Hourly Short-Term Reserve Revenue (RTORSGP_STR_REV*)** : For each applicable Dispatch Interval in the Hour, the RTORSGP_STR_REV* is calculated as the positive imbalance between RT and DA, multiplied by the applicable Dispatch Interval Real-Time Short-Term Reserve Market Clearing Price (RT_STR_MCP*). The Dispatch Interval revenues are then integrated over the Hour to arrive at the RTORSGP_STR_REV*.
 
-<!-- Start of picture text -->
-n<br>RT_STR_REV =   ( MAX ( (RT_STR_MW – DA STR VOL ) , 0 )<br>i = 1<br>   × RT_STR_MCP × MIN_IN_INT x 1/12 )<br><!-- End of picture text -->
+_n_ RT_STR_REV =  ( MAX ( (RT_STR_MW – DA STR VOL ) , 0 ) _i_ = _1_ × RT_STR_MCP × MIN_IN_INT x 1/12 )
 
 RTORSGP_STR_REV = RT_STR_REV
 
 8. **Calculate the Real-Time ORSGP Hourly Ramp Capability Revenue (RTORSGP_RC_REV*)** : For each applicable Dispatch Interval in the Hour, for both Down Ramp Capability, and Up Ramp Capability, the RTORSGP_RC_REV* is calculated as the positive imbalance between RT and DA, multiplied by the applicable Dispatch Interval RealTime Ramp Capability Market Clearing Price (RT_DRC_MCP* or RT_URC_MCP*). The Dispatch Interval revenues are then integrated over the Hour.
 
-<!-- Start of picture text -->
-n<br>RT_DRC_REV =   ( MAX ( ( RT_DRC_MW – DA_DRC_VOL ) , 0 ) ×<br>i = 1<br> RT_DRC_MCP ) × MIN_IN_INT x 1/12<br><!-- End of picture text -->
+_n_ RT_DRC_REV =  ( MAX ( ( RT_DRC_MW – DA_DRC_VOL ) , 0 ) × _i_ = _1_ RT_DRC_MCP ) × MIN_IN_INT x 1/12
 
-<!-- Start of picture text -->
-n<br>RT_URC_REV =   ( MAX ( ( RT_URC_MW – DA_URC_VOL ) , 0 ) ×<br>i = 1<br> RT_URC_MCP ) × MIN_IN_INT x 1/12<br><!-- End of picture text -->
+_n_ RT_URC_REV =  ( MAX ( ( RT_URC_MW – DA_URC_VOL ) , 0 ) × _i_ = _1_ RT_URC_MCP ) × MIN_IN_INT x 1/12
 
 RTORSGP_RC_REV = RT_DRC_REV + RT_URC_REV
 
@@ -2100,7 +2106,7 @@ The following logic details the eligibility criteria listed above regarding prio
 
 **THEN** RT_ORSGP_FL*= 0
 
-**END IF**
+###### **END IF**
 
 **IF** DA_ECON_MAX _CurrentHour_ <
 
@@ -2156,7 +2162,9 @@ DA_AS_VOL =
 
 DA_REG_VOL for Regulation Reserve
 
-DA_REG_SPIN_VOL for Regulation Reserve for Spinning Reserve Substitution DA_SPIN_VOL for Spinning Reserve
+DA_REG_SPIN_VOL for Regulation Reserve for Spinning Reserve Substitution
+
+DA_SPIN_VOL for Spinning Reserve
 
 DA_SUPP_VOL for Supplemental Reserve
 
@@ -2170,29 +2178,29 @@ RT_SUPP_MW for Supplemental Reserve
 
 1. **Calculate the Adjusted Day-Ahead Energy Volume (ADJ_DA_ENi), the Adjusted DayAhead Ancillary Services Volume (ADJ_DA_ASi), the Adjusted Day-Ahead Short-Term Reserve Volume (ADJ_DA_STRi) and the Adjusted Day-Ahead Up Ramp Capability Volume (ADJ_DA_URCi) in the event of a de-rate:**
 
-   - a. **Calculate the Reduction Total (RED_TOTi):** The RED_TOTi is the maximum of (1) the difference between (a) sum of the DA_SCHD*, DA_AS_VOL*, DA_STR_VOL*, and DA_URC_VOL and (b) the RT_DISP_MAX or (2) zero. If the RED_TOTi is zero (no de-rate), then the ADJ_DA_ENi, the ADJ_DA_ASi, and the ADJ_DA_URCi are equal to the DA_SCHD*, the DA_AS_VOL*, and the DA_URC_VOL*, respectively; skip to the “Calculate Dispatch Interval Day-Ahead Margin Assurance Payment Energy Contribution (DAMAP_EN_CONi)” step:
+   - a. **Calculate the Reduction Total (RED_TOTi):** The RED_TOTi is the maximum of (1) the difference between (a) the maximum of (i) the sum of the DA_SCHD*, DA_AS_VOL*, and DA_URC_VOL and (ii) the sum of the DA_SCHD* and DA_STR_VOL* and (b) the RT_DISP_MAX or (2) zero. If the RED_TOTi is zero (no de-rate), then the ADJ_DA_ENi, the ADJ_DA_ASi, and the ADJ_DA_URCi are equal to the DA_SCHD*, the DA_AS_VOL*, and the DA_URC_VOL*, respectively; skip to the “Calculate Dispatch Interval Day-Ahead Margin Assurance Payment Energy
+
+Contribution (DAMAP_EN_CONi)” step:
 
 **IF** MRD_FL = 1 **THEN**
 
-RED_TOTi = MAX ( DA_SCHD + DA_AS_VOL + DA_STR_VOL + DA_URC_VOL – MIN ( DA_SCHD + DA_AS_VOL + DA_STR_VOL + DA_URC_VOL , RT_ECON_MAX ) , 0 )
+RED_TOTi = MAX ( MAX ( DA_SCHD + DA_AS_VOL + DA_URC_VOL , DA_SCHD + DA_STR_VOL ) – MIN ( MAX ( DA_SCHD + DA_AS_VOL + DA_URC_VOL , DA_SCHD + DA_STR_VOL) , RT_ECON_MAX ) , 0 )
 
 ###### **ELSE**
 
-RED_TOTi = MAX ( DA_SCHD + DA_AS_VOL + DA_STR_VOL + DA_URC_VOL - RT_DISP_MAX, 0 ) **END IF**
+RED_TOTi = MAX ( MAX ( DA_SCHD + DA_AS_VOL + DA_URC_VOL , DA_SCHD + DA_STR_VOL ) - RT_DISP_MAX, 0 )
+
+**END IF**
 
 - b. **Calculate the Potential Reduction of Energy (POT_RED_ENi), Potential Reduction of Ancillary Services (POT_RED_ASi), Potential Reduction of ShortTerm Reserve (POT_RED_STRi),_Potential Reduction of Up Ramp Capability (POT_RED_URCi), and Potential Reduction Total (POT_RED_TOTi):** The POT_RED_ENi, POT_RED_ASi for each ancillary product, POT_RED_STRi, and POT_RED_URCi is the maximum of (1) the difference between (a) the DA_SCHD*, DA_AS_VOL*, DA_STR_VOL*, or DA_URC_VOL and (b) the AVG_BP**, RT_AS_MW**, or RT_STR_MW**,  RT_URC_MW** or (2) zero. The POT_RED_TOTi is equal to the sum of the POT_RED_ENi, the POT_RED_ASi, the POT_STR_VOLi, and the POT_RED_URCi. These calculations are defined as follows:
 
-POT_RED_ENi = MAX ( DA_SCHD - AVG_BP , 0 )
-
-POT_RED_REGi = MAX ( DA_SET_REG_VOL - RT_SET_REG_MW, 0 ) POT_RED_REG_SPINi = MAX ( ( DA_REG_VOL – DA_SET_REG_VOL ) –
-
-( RT_REG_MW – RT_SET_REG_MW ), 0 ) POT_RED_SPINi = MAX ( DA_SPIN_VOL - RT_SPIN_MW, 0 ) POT_RED_SUPPi = MAX ( DA_SUPP_VOL - RT_SUPP_MW, 0 ) POT_RED_STRi = MAX ( DA_STR_VOL – RT_STR_MW , 0 ) POT_RED_URCi = MAX ( DA_URC_VOL – RT_URC_MW , 0 ) POT_RED_TOTi = POT_RED_ENi + POT_RED_ASi + POT_RED_STRi + POT_RED_URCi
+POT_RED_ENi = MAX ( DA_SCHD - AVG_BP , 0 ) POT_RED_REGi = MAX ( DA_SET_REG_VOL - RT_SET_REG_MW, 0 ) POT_RED_REG_SPINi = MAX ( ( DA_REG_VOL – DA_SET_REG_VOL ) – ( RT_REG_MW – RT_SET_REG_MW ), 0 ) POT_RED_SPINi = MAX ( DA_SPIN_VOL - RT_SPIN_MW, 0 ) POT_RED_SUPPi = MAX ( DA_SUPP_VOL - RT_SUPP_MW, 0 ) POT_RED_STRi = MAX ( DA_STR_VOL – RT_STR_MW , 0 ) POT_RED_URCi = MAX ( DA_URC_VOL – RT_URC_MW , 0 ) POT_RED_TOTi = POT_RED_ENi + POT_RED_ASi + POT_RED_STRi + POT_RED_URCi
 
 POT_RED_ASi = POT_RED_REGi + POT_RED_REG_SPINi + POT_RED_SPINi + POT_RED_SUPPi
 
-- c. **Calculate the Reduction of Energy (RED_ENi), Reduction of Ancillary Service (RED_ASi), Reduction of Short-Term Reseve (RED_STRi), and Reduction of Up**
+- c. **Calculate the Reduction of Energy (RED_ENi), Reduction of Ancillary Service**
 
-**Ramp Capability (RED_URCi):** If the POT_RED_ENi, POT_RED_ASi for each ancillary product, POT_RED_STRi, or POT_RED_URCi is zero, then the RED_ENi, RED_ASi, RED_STRi, or RED_URCi is zero. Otherwise, the RED_ENi, RED_ASi for each product, RED_STRi, and RED_URCi is the RED_TOTi multiplied by the applicable POT_RED_ENi, POT_RED_ASi, POT_RED_STRi, or POT_RED_URCi value, divided by the POT_RED_TOTi:
+**(RED_ASi), Reduction of Short-Term Reseve (RED_STRi), and Reduction of Up Ramp Capability (RED_URCi):** If the POT_RED_ENi, POT_RED_ASi for each ancillary product, POT_RED_STRi, or POT_RED_URCi is zero, then the RED_ENi, RED_ASi, RED_STRi, or RED_URCi is zero. Otherwise, the RED_ENi, RED_ASi for each product, RED_STRi, and RED_URCi is the RED_TOTi multiplied by the applicable POT_RED_ENi, POT_RED_ASi, POT_RED_STRi, or POT_RED_URCi value, divided by the POT_RED_TOTi:
 
 RED_ENi = **IF** POT_RED_ENi = 0 **THEN** RED_ENi = 0
 
@@ -2210,41 +2218,37 @@ RED_REG_SPINi =
 
 **IF** POT_RED_REG_SPINi = 0 **THEN** RED_REG_SPINi = 0
 
-**ELSE** RED_REG_SPINi = RED_TOTi × (POT_RED_REG_SPINi / POT_RED_TOTi ) **END IF**
+###### **ELSE**
 
-RED_SPINi = **IF** POT_RED_SPINi = 0 **THEN** RED_SPINi = 0
+RED_REG_SPINi = RED_TOTi × (POT_RED_REG_SPINi / POT_RED_TOTi ) **END IF**
+
+RED_SPINi =
+
+**IF** POT_RED_SPINi = 0 **THEN** RED_SPINi = 0
 
 ###### **ELSE**
 
 RED_SPINi = RED_TOTi × (POT_RED_SPINi / POT_RED_TOTi ) **END IF**
 
-RED_SUPPi = **IF** POT_RED_SUPPi = 0 **THEN**
+RED_SUPPi =
 
-RED_SUPPi = 0
+**IF** POT_RED_SUPPi = 0 **THEN** RED_SUPPi = 0
 
 ###### **ELSE**
 
 RED_SUPPi = RED_TOTi × (POT_RED_SUPPi / POT_RED_TOTi )
 
-**END IF**
+###### **END IF**
 
-RED_STRi =
-
-**IF** POT_RED_STRi = 0 **THEN**
-
-RED_STRi = 0
+RED_STRi = **IF** POT_RED_STRi = 0 **THEN** RED_STRi = 0
 
 **ELSE**
 
 RED_STRi = RED_TOTi × (POT_RED_STRi / POT_RED_TOTi ) **END IF**
 
-RED_URCi =
+RED_URCi = **IF** POT_RED_URCi = 0 **THEN** RED_URCi = 0
 
-**IF** POT_RED_URCi = 0 **THEN** RED_URCi = 0
-
-###### **ELSE**
-
-RED_URCi = RED_TOTi × (POT_RED_URCi / POT_RED_TOTi ) **END IF**
+**ELSE** RED_URCi = RED_TOTi × (POT_RED_URCi / POT_RED_TOTi ) **END IF**
 
 RED_ASi = RED_REGi + RED_REG_SPINi + RED_SPINi + RED_SUPPi
 
@@ -2256,11 +2260,7 @@ ADJ_DA_REGi = MAX ( DA_SET_REG_VOL - RED_REGi , 0 )
 
 ADJ_DA_REG_SPINi = MAX ( ( DA_REG_VOL – DA_SET_REG_VOL ) - RED_REG_SPINi , 0 )
 
-ADJ_DA_SPINi = MAX ( DA_SPIN_VOL - RED_SPINi , 0 ) ADJ_DA_SUPPi = MAX ( DA_SUPP_VOL - RED_SUPPi , 0 )
-
-ADJ_DA_STRi = MAX ( DA_STR_VOL - RED_STRi , 0 )
-
-ADJ_DA_URCi = MAX ( DA_URC_VOL - RED_URCi , 0 )
+ADJ_DA_SPINi = MAX ( DA_SPIN_VOL - RED_SPINi , 0 ) ADJ_DA_SUPPi = MAX ( DA_SUPP_VOL - RED_SUPPi , 0 ) ADJ_DA_STRi = MAX ( DA_STR_VOL - RED_STRi , 0 ) ADJ_DA_URCi = MAX ( DA_URC_VOL - RED_URCi , 0 )
 
 ADJ_DA_ASi = ADJ_DA_REGi + ADJ_DA_REG_SPINi + ADJ_DA_SPINi + ADJ_DA_SUPPi
 
@@ -2283,8 +2283,14 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_EN_CONi(a.) is zero._
 
 - **b.** If the BP** and NXEi are greater than or equal to the ADJ_DA_ENi then the DAMAP_EN_CONi(b.) is equal to greater of 1) the difference between a) the charge of settling at the BP** and b) the as-offered deviation charge and 2) zero. The charge of settling at the BP** is equal to the product of 1) the difference between a) the NXEi and b) the ADJ_DA_ENi multiplied by 2) the RT_LMP_EN*. The as-offered deviation charge is equal to the difference between 1) RT AUC from zero to the NXEi and 2) RT AUC from zero to the ADJ_DA_ENi.
 
+DAMAP_EN_CONi(b.) =
+
+**IF** BP >= ADJ_DA_ENi **AND** NXEi >= ADJ_DA_ENi **THEN** DAMAP_EN_CONi(b.) =
+
+MAX { [ ( NXEi – ADJ_DA_ENi ) × RT_LMP_EN_INT ] –
+
 <!-- Start of picture text -->
-DAMAP_EN_CONi(b.) =<br>IF  BP >= ADJ_DA_ENi AND  NXEi >= ADJ_DA_ENi THEN<br>DAMAP_EN_CONi(b.) =<br>MAX { [ ( NXEi – ADJ_DA_ENi ) × RT_LMP_EN_INT ] –<br>NXEi ADJ _ DA _ ENi<br>(  RT _ Offer _ Curve  –   RT _ Offer _ Curve ) , 0 }<br>0 0<br><!-- End of picture text -->
+NXEi ADJ _ DA _ ENi<br>(  RT _ Offer _ Curve  –   RT _ Offer _ Curve ) , 0 }<br>0 0<br><!-- End of picture text -->
 
 ###### **END IF**
 
@@ -2294,13 +2300,13 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_EN_CONi(b.) is zero._
 
 3. **Calculate the Dispatch Interval Day-Ahead Margin Assurance Payment Ancillary Service Contribution (DAMAP_AS_CONi):**
 
-   - a. If the RT Ancillary Service Cleared MW Volume (RT_AS_MW**) for a given AS is less than the ADJ_DA_ASi for that same product, then the DAMAP_AS_CONi(a.) is equal to the difference between 1) the as-offered deviation charge and 2) the charge of settling at the RT_AS_MW**. The as-offered deviation charge is equal to the product of 1) the difference between a) the ADJ_DA_ASi and b) the RT_AS_MW** and 2) the DA Availability Offer or DA Availability Regulating Reserve Capacity Offer for Regulating Reserve substituted for Spinning Reserve (AVOF). The charge of settling at the RT_AS_MW** is equal to the product of 1) the difference between a) the ADJ_DA_ASi and b) the RT_AS_MW** and 2) the Ancillary Service Market Clearing Price (RT_AS_MCP**). Regulating Reserve substituted for Spinning Reserve (REG_SPIN_VOL**) is paid the Spinning Reserve Market Clearing Price (SPIN_MCP**).
+   - a. If the RT Ancillary Service Cleared MW Volume (RT_AS_MW**) for a given AS is less than the ADJ_DA_ASi for that same product, then the DAMAP_AS_CONi(a.) is equal to the difference between 1) the as-offered deviation charge and 2) the charge of settling at the RT_AS_MW**. The as-offered deviation charge is equal to the product of 1) the difference between a) the ADJ_DA_ASi and b) the RT_AS_MW** and 2) the DA Availability Offer or DA Availability Regulating Reserve Capacity Offer for Regulating Reserve substituted for Spinning Reserve (AVOF). The charge of settling at the RT_AS_MW** is equal to the product of 1) the difference between a) the ADJ_DA_ASi and b) the RT_AS_MW** and 2) the Ancillary Service Market Clearing Price (RT_AS_MCP**). Regulating Reserve substituted for Spinning Reserve (REG_SPIN_VOL**) is paid the Spinning Reserve Market Clearing Price
+
+(SPIN_MCP**).
 
 DAMAP_REG_CONi(a.) =
 
-**IF** RT_SET_REG_MW < ADJ_DA_REGi **THEN** DAMAP_REG_CONi(a.) =
-
-MAX [ ( ADJ_DA_REGi – RT_SET_REG_ MW ) × DA_TOTALREG_AVOF, ( ADJ_DA_REGi – RT_SET_REG_ MW ) × RT_TOTALREG_AVOF ] – [ ( ADJ_DA_REGi – RT_SET_REG_ MW ) × RT_REG_MCP ] **END IF**
+**IF** RT_SET_REG_MW < ADJ_DA_REGi **THEN** DAMAP_REG_CONi(a.) = MAX [ ( ADJ_DA_REGi – RT_SET_REG_ MW ) × DA_TOTALREG_AVOF, ( ADJ_DA_REGi – RT_SET_REG_ MW ) × RT_TOTALREG_AVOF ] – [ ( ADJ_DA_REGi – RT_SET_REG_ MW ) × RT_REG_MCP ] **END IF**
 
 DAMAP_SPIN_CONi(a.) =
 
@@ -2308,9 +2314,7 @@ DAMAP_SPIN_CONi(a.) =
 
 DAMAP_REG_SPIN_CONi(a.) =
 
-**IF** ( RT_REG_MW – RT_SET_REG_MW ) < ADJ_DA_REG_SPINi **THEN** DAMAP_REG_CONi(a.) =
-
-MAX [ ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) ) × DA_REG_AVOF, ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) ) × RT_REG_AVOF ] – [ ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) × RT_SPIN_MCP ]
+**IF** ( RT_REG_MW – RT_SET_REG_MW ) < ADJ_DA_REG_SPINi **THEN** DAMAP_REG_CONi(a.) = MAX [ ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) ) × DA_REG_AVOF, ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) ) × RT_REG_AVOF ] – [ ( ADJ_DA_REG_SPINi – ( RT_REG_ MW – RT_SET_REG_MW ) × RT_SPIN_MCP ]
 
 **END IF**
 
@@ -2340,7 +2344,7 @@ DAMAP_SPIN_CONi(b.) =
 
 MAX { [ ( RT_SPIN_ MW  - ADJ_DA_SPINi ) × RT_SPIN_MCP ]  -
 
-- [ ( RT_SPIN_ MW - ADJ_DA_SPINi ) × RT_SPIN_AVOF ], 0 }
+[ ( RT_SPIN_ MW - ADJ_DA_SPINi ) × RT_SPIN_AVOF ], 0 }
 
 ###### **END IF**
 
@@ -2354,11 +2358,13 @@ MAX { [ ( ( RT_REG_ MW – RT_SET_REG_MW ) - ADJ_DA_REG_SPINi ) × RT_SPIN_MCP ]
 
 DAMAP_SUPP_CONi(b.) =
 
-**IF** RT_SUPP_MW >= ADJ_DA_SUPPi **THEN** DAMAP_SUPP_CONi(b.) =
+**IF** RT_SUPP_MW >= ADJ_DA_SUPPi **THEN**
 
-- MAX { [ ( RT_SUPP_ MW  - ADJ_DA_SUPPi ) × RT_SUPP_MCP ]  - [ ( RT_SUPP_ MW - ADJ_DA_SUPPi ) × RT_SUPP_AVOF ], 0 }
+DAMAP_SUPP_CONi(b.) =
 
-- **END IF**
+MAX { [ ( RT_SUPP_ MW  - ADJ_DA_SUPPi ) × RT_SUPP_MCP ]  - [ ( RT_SUPP_ MW - ADJ_DA_SUPPi ) × RT_SUPP_AVOF ], 0 }
+
+###### **END IF**
 
 _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_AS_CONi(b.) is zero._
 
@@ -2382,9 +2388,13 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_STR_CONi(a.) is zero._
 
 DAMAP_STR_CONi(b.) =
 
-- **IF** RT_STR_MW >= ADJ_DA_STRi **THEN** DAMAP_STR_CONi(b.) =
+**IF** RT_STR_MW >= ADJ_DA_STRi **THEN**
 
-MAX [ ( RT_STR_MW - ADJ_DA_STRi ) × RT_STR_MCP, 0 ] **END IF**
+DAMAP_STR_CONi(b.) =
+
+- MAX [ ( RT_STR_MW - ADJ_DA_STRi ) × RT_STR_MCP, 0 ]
+
+- **END IF**
 
 _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_STR_CONi(b.) is zero._
 
@@ -2400,7 +2410,9 @@ DAMAP_URC_CONi(a.) =
 
 DAMAP_URC_CONi(a.) =
 
-( RT_URC_ MWi – ADJ_DA_URCi ) × RT_URC_MCP **END IF**
+- ( RT_URC_ MWi – ADJ_DA_URCi ) × RT_URC_MCP
+
+###### **END IF**
 
 _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_URC_CONi(a.) is zero._
 
@@ -2408,9 +2420,7 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_URC_CONi(a.) is zero._
 
 DAMAP_URC_CONi(b.) =
 
-**IF** RT_URC_MWi >= ADJ_DA_URCi **THEN**
-
-DAMAP_URC_CONi(b.)=
+**IF** RT_URC_MWi >= ADJ_DA_URCi **THEN** DAMAP_URC_CONi(b.)=
 
 MAX [ ( RT_URC_ MWi - ADJ_DA_URCi ) × RT_URC_MCP , 0 ] **END IF**
 
@@ -2418,9 +2428,7 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_URC_CONi(b.) is zero._
 
 6. **Calculate the Dispatch Interval Day-Ahead Margin Assurance Payment Down Ramp Capability Contribution (DAMAP_DRC_CONi):**
 
-   - a. If the RT Down Ramp Capability Cleared MW Volume (RT_DRC_MW**) is less than
-
-the DA_DRC_VOL, then the DAMAP_DRC_CONi(a.) is equal to the product of 1) the difference between a) the DA_DRC_VOL and b) the RT_DRC_MW** and 2) the RT Down Ramp Capability Market Clearing Price (RT_DRC_MCP**).
+- a. If the RT Down Ramp Capability Cleared MW Volume (RT_DRC_MW**) is less than the DA_DRC_VOL, then the DAMAP_DRC_CONi(a.) is equal to the product of 1) the difference between a) the DA_DRC_VOL and b) the RT_DRC_MW** and 2) the RT Down Ramp Capability Market Clearing Price (RT_DRC_MCP**).
 
 DAMAP_DRC_CONi(a.) =
 
@@ -2444,25 +2452,21 @@ _Note: When MRD_FL* = 0 and RES_LP_VOL = 0, DAMAP_DRC_CONi(b.) is zero._
 
    - a. The Hourly Day-Ahead Margin Assurance Payment Energy Contribution (DAMAP_EN_CON_HR*) is equal to the sum of the DAMAP_EN_CONi(a.) and DAMAP_EN_CONi(b.) for each eligible Dispatch Interval in the Hour, divided by 12.
 
-_n_ DAMAP_EN_CON_HR =  [ ( DAMAP_EN_CONi(a.) + DAMAP_EN_CONi(b.) ) ] × 1/12 _i_ = _1_
+_n_
+
+DAMAP_EN_CON_HR =  [ ( DAMAP_EN_CONi(a.) + DAMAP_EN_CONi(b.) ) ] × 1/12 _i_ = _1_
 
 _Note: In the calculation above ‘n’ represents the number of eligible Dispatch Intervals within the Hour._
 
-- b. The Hourly Day-Ahead Margin Assurance Payment Ancillary Service Contribution
+- b. The Hourly Day-Ahead Margin Assurance Payment Ancillary Service Contribution (DAMAP_AS_CON_HR*) is equal to the sum of the DAMAP_AS_CONi(a.) and DAMAP_AS_CONi(.b) for each AS, for each eligible Dispatch Interval in the Hour, divided by 12. The DAMAP_REG_CON_HR also includes the margin from Additional Regulating Mileage. The margin from Additional Regulating Margin is equal to the product of 1) the maximum of a) the difference between i) the RT_REG_MIL_MCPi and ii) MIL_OFh and b) zero and 2) the ADD_REG_MIL_VOLi. The DAMAP_SPIN_CON_HR also includes the contribution from Regulating Reserve substituted for Spinning Reserve.
 
-(DAMAP_AS_CON_HR*) is equal to the sum of the DAMAP_AS_CONi(a.) and DAMAP_AS_CONi(.b) for each AS, for each eligible Dispatch Interval in the Hour, divided by 12. The DAMAP_REG_CON_HR also includes the margin from Additional Regulating Mileage. The margin from Additional Regulating Margin is equal to the product of 1) the maximum of a) the difference between i) the RT_REG_MIL_MCPi and ii) MIL_OFh and b) zero and 2) the ADD_REG_MIL_VOLi. The DAMAP_SPIN_CON_HR also includes the contribution from Regulating Reserve substituted for Spinning Reserve.
-
-<!-- Start of picture text -->
-n<br><!-- End of picture text -->
-
-DAMAP_REG_CON_HR = {  [ DAMAP_REG_CONi(.a) + DAMAP_REG_CONi(b.) ] × _i_ = _1 n_ 1/12 } + {  MAX ( RT_REG_MIL_MCPi – MIL_OFh, 0 ) x ADD_REG_MIL_VOLi } _i_ = _1_
-
-_n_ DAMAP_SPIN_CON_HR = {  [ DAMAP_SPIN_CONi(.a) + DAMAP_SPIN_CONi(b.) ] × _i_ = _1_
+_n_ DAMAP_REG_CON_HR = {  [ DAMAP_REG_CONi(.a) + DAMAP_REG_CONi(b.) ] × _i_ = _1 n_ 1/12 } + {  MAX ( RT_REG_MIL_MCPi – MIL_OFh, 0 ) x ADD_REG_MIL_VOLi } _i_ = _1 n_ DAMAP_SPIN_CON_HR = {  [ DAMAP_SPIN_CONi(.a) + DAMAP_SPIN_CONi(b.) ] × _i_ = _1_
 
 <!-- Start of picture text -->
 n<br>1/12 } + {  [ DAMAP_REG_SPIN_CONi(.a) + DAMAP_REG_SPIN_CONi(b.) ] × 1/12 }<br>i = 1<br><!-- End of picture text -->
 
-_n_ DAMAP_SUPP_CON_HR =  [ DAMAP_SUPP_CONi(.a) + DAMAP_SUPP_CONi(b.) ] × _i_ = _1_
+<!-- Start of picture text -->
+n<br>DAMAP_SUPP_CON_HR =  [ DAMAP_SUPP_CONi(.a) + DAMAP_SUPP_CONi(b.) ] ×<br>i = 1<br><!-- End of picture text -->
 
 ###### 1/12
 
@@ -2490,7 +2494,7 @@ _Note: In the calculations above ‘n’ represents the number of eligible Dispa
 
 - e. DA_MAP* is equal to the minimum of (1) the sum of (a) the DAMAP_EN_CON_HR* and (b) the DAMAP_REG_CON_HR* and (c) the DAMAP_SPIN_CON_HR* and (d) the DAMAP_SUPP_CON_HR* and (e) DAMAP_STR_CON_HR* and (f) the DAMAP_URC_CON_HR* and (g) the DAMAP_DRC_CON_HR*, or (2) zero.
 
-   - DA_MAP = MIN [ ( DAMAP_EN_CON_HR + DAMAP_REG_CON_HR + DAMAP_SPIN_CON_HR + DAMAP_SUPP_CON_HR + DAMAP_STR_CON_HR + DAMAP_URC_CON_HR + DAMAP_DRC_CON_HR ), 0 ]
+DA_MAP = MIN [ ( DAMAP_EN_CON_HR + DAMAP_REG_CON_HR + DAMAP_SPIN_CON_HR + DAMAP_SUPP_CON_HR + DAMAP_STR_CON_HR + DAMAP_URC_CON_HR + DAMAP_DRC_CON_HR ), 0 ]
 
 A negative DA_MAP* indicates the DA margin was eroded and the Market Participant will receive a DA_MAP* credit in that Hour. A positive DA_MAP* indicates the DA margin was not eroded and the Market Participant will not receive a DA_MAP* in that Hour.
 
@@ -2504,17 +2508,19 @@ Resources, except for DRR-I, are only eligible for DA_MAP* in Dispatch Intervals
 
 - The RT Ramp Capability Dispatch Status must be Economic (EC).
 
-   - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
+      - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
 
 - The Resource is Dispatchable (DISP) for the applicable dispatch interval
 
-   - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
+      - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
 
-- The DA Short-Term Reserve Online Dispatch Status must be Economic (EC). ▪ _Note: Not performed for Dispatchable Intermittent Resources._
+- The DA Short-Term Reserve Online Dispatch Status must be Economic (EC).
+
+   - _Note: Not performed for Dispatchable Intermittent Resources._
 
 - The RT Short-Term Reserve Online Dispatch Status must be Economic (EC).
 
-   - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
+      - Eligibility failure occurs if the Resource fails this criterion in 4 or more consecutive Dispatch Intervals in an Hour.
 
    - _Note: Not performed for Dispatchable Intermittent Resources._
 
@@ -2542,7 +2548,9 @@ _Note: The eligibility requirements outlined in Section D.8.2.2 will not apply i
 
 The following logic details the eligibility criteria listed above regarding prior Hour and current Hour comparisons for DA Offers:
 
-- **IF** ( IE_OFFER_PRICE _PriorHour_ – IE_OFFER_PRICE _CurrentHour_ ) > **ABS** ( IE_OFFER_PRICE _PriorHour_ × 10 % )
+**IF** ( IE_OFFER_PRICE _PriorHour_ – IE_OFFER_PRICE _CurrentHour_ ) >
+
+**ABS** ( IE_OFFER_PRICE _PriorHour_ × 10 % )
 
 **THEN** DA_MAP_FL* = 0
 
@@ -2550,7 +2558,9 @@ The following logic details the eligibility criteria listed above regarding prio
 
 **IF** DA_MIN_LIMIT _CurrentHour_ >
 
-[ **MAX** ( DA_MIN_LIMIT _PriorHour_ , DA_SCHD _PriorHour_ ) + ( DA_RR × 5 ) ] **THEN** DA_MAP_FL* = 0
+- [ **MAX** ( DA_MIN_LIMIT _PriorHour_ , DA_SCHD _PriorHour_ ) + ( DA_RR × 5 ) ]
+
+- **THEN** DA_MAP_FL* = 0
 
 **END IF**
 
@@ -2568,15 +2578,13 @@ In addition to DAMAP compensation, a Resource that has been Manually Re-Dispatch
 
 - Resource does not remain online for a subsequent commitment period in which it receives Start-Up cost recovery.
 
-`o` MISO will not grant exemptions for improperly set Control Mode instances.
+   - MISO will not grant exemptions for improperly set Control Mode instances.
 
 - The calculation for determining the appropriate Start-Up Cost will be the same as described in section D.7.2 of this document.
 
 ##### **D.8.3 Performance Factor (PERF_FCT*)**
 
-The Performance Factor (PERF_FCT*) is calculated each hour to determine the eligible percentage of Hourly Real-Time Price-Volatility Make Whole Payment Amount (RT_PV_MWP_HR).  The PERF_FCT is an Energy mileage-based calculation that measures how
-
-closely a Resource follows dispatch instructions across a market hour based on its offered Ramp Rate.
+The Performance Factor (PERF_FCT*) is calculated each hour to determine the eligible percentage of Hourly Real-Time Price-Volatility Make Whole Payment Amount (RT_PV_MWP_HR).  The PERF_FCT is an Energy mileage-based calculation that measures how closely a Resource follows dispatch instructions across a market hour based on its offered Ramp Rate.
 
 For purposes of determining the eligible percentage for DA_MAP and/or RT_ORSGP make-whole payments, the Performance Ratio (PERF_RATIO) is first calculated.  The PERF_RATIO will then determine the applicable PERF_FCT based on the predefined tolerances applied to the PERF_RATIO.  The PERF_FCT can be a value no less than 0 or no greater than 1.  This calculation is not performed for DRR-I. For more information regarding the hourly settlement calculations of RT_PV_MWP, please see Market Settlements Calculation Guide.
 
@@ -2600,14 +2608,15 @@ PERF_RATIO = ( RT_RR - AVG_DEV ) / RT_RR
 
 Where:
 
-<!-- Start of picture text -->
-n<br> RT_RR =   ( RT_RRi x 10 ) / n<br>i = 1<br>n<br> AVG_DEV =   ABS( AVG_SPi – ABS( RES_LP_VOLi ) ) / n<br>i = 1<br><!-- End of picture text -->
+_n_ RT_RR =  ( RT_RRi x 10 ) / n _i_ = _1_
 
-Where: n is the number of committed intervals in the market hour
+_n_ AVG_DEV =  ABS( AVG_SPi – ABS( RES_LP_VOLi ) ) / n _i_ = _1_
 
-RT_RRi =
+Where:
 
-**IF** DISP = 0 **THEN** 0 **ELSEIF** ( RT_REG_MW > 0 AND RT_REG_SS_MW > 0 ) **THEN** BI_RRi **ELSEIF** ( BP_DIFF > 0 ) **THEN** UP_RRi **ELSEIF** ( BP_DIFF < 0 ) **THEN** DN_RRi **ELSE** ( UP_RRi + DN_RRi) / 2 **END IF**
+n is the number of committed intervals in the market hour
+
+RT_RRi = **IF** DISP = 0 **THEN** 0 **ELSEIF** ( RT_REG_MW > 0 AND RT_REG_SS_MW > 0 ) **THEN** BI_RRi **ELSEIF** ( BP_DIFF > 0 ) **THEN** UP_RRi **ELSEIF** ( BP_DIFF < 0 ) **THEN** DN_RRi **ELSE** ( UP_RRi + DN_RRi) / 2 **END IF**
 
 ###### 2. **Determine the Hourly Performance Factor (PERF_FCT*):**
 
@@ -2617,7 +2626,9 @@ The hourly PERF_FCT is a value no less than 0 and no greater than 1 that is dete
 
 ##### **D.8.4 Ramp Rate Factor (RR_FCT*)**
 
-The Ramp Rate Factor (RR_FCT*) is calculated each hour to determine the eligible percentage of Hourly Real-Time Price-Volatility Make Whole Payment Amount (RT_PV_MWP_HR).  The RR_FCT is used to determine the ratio that the time-weighted Real-Time Ramp Rate (RT_TW_RR) deviates from the Day-Ahead Ramp Rate.  The RR_FCT can be a value no less than 0 or no greater than 1.  For more information regarding the hourly settlement calculations of RT_PV_MWP please see Market Settlements Calculation Guide.
+The Ramp Rate Factor (RR_FCT*) is calculated each hour to determine the eligible percentage of Hourly Real-Time Price-Volatility Make Whole Payment Amount (RT_PV_MWP_HR).  The RR_FCT is used to determine the ratio that the time-weighted Real-Time Ramp Rate (RT_TW_RR) deviates from the Day-Ahead Ramp Rate.  The RR_FCT can be a value no less than 0 or no greater than 1.  For more information regarding the hourly settlement calculations of RT_PV_MWP please see Market Settlements
+
+Calculation Guide.
 
 ##### **D.8.4.1 Calculation Overview**
 
@@ -2636,9 +2647,8 @@ The following example using a RT_MIN_DSP_RR of 90 MW and a RT_MAX_DSP_RR of 150 
 
 ###### **Time-Weighted between RT_MIN_DSP and RT_MAX_DSP**
 
-|**Start**|**End**|**Ramp**|**Time**|
+|**Start**<br>**MW**|**End**<br>**MW**|**Ramp**<br>**Rate**|**Time**|
 |---|---|---|---|
-|**MW**|**MW**|**Rate**||
 |90|100|5|2|
 |100|130|3|10|
 |130|150|2|10|
@@ -2647,7 +2657,7 @@ TW_SUM = 22.000
 
 Calculation Notes:
 
-- If the RT_REG_MW > 0 and RT_REG_SS_MW > 0 in any Dispatch Interval within the market hour, then the ramp rate used to determine the time-weighted sum is the average of the Up, Down, and Bidirectional ramp rates.
+   - If the RT_REG_MW > 0 and RT_REG_SS_MW > 0 in any Dispatch Interval within the market hour, then the ramp rate used to determine the time-weighted sum is the average of the Up, Down, and Bidirectional ramp rates.
 
    - If the RT_MIN_DSP_RR is less than the MW of the first segment of the Ramp Rate curve, then the Ramp Rate of the first segment will be used from the RT_MIN_DSP_RR up to the  next segment MW.
 
@@ -2655,13 +2665,9 @@ Calculation Notes:
 
 2. **Determine the Time Weighted Real Time Ramp Rate (RT_TW_RR):** The Time-Weighted Real Time Ramp Rate (RT_TW_RR) is determined by the enabled flag of the submitted Ramp Rate curve. If enabled, RT_TW_RR is calculated as the difference between the RT_MAX_DSP_RR and the hourly RT_MIN_DSP_RR divided by the calculated time to ramp from RT_MIN_DSP_RR and RT_MAX_DSP_RR. If disabled, RT_TW_RR is calculated using the hourly Bi-Directional Ramp Rate, Up Ramp Rate and Down Ramp Rate.
 
-**IF** RT_MIN_DSP_RR = RT_MAX_DSP_RR **THEN**
+**IF** RT_MIN_DSP_RR = RT_MAX_DSP_RR **THEN** 0
 
-0
-
-**ELSEIF** RR_CURVE_EN = 1 AND RR_OVRDE = 0 **THEN**
-
-( RT_MAX_DSP_RR – RT_MIN_DSP_RR ) / TW_SUM
+**ELSEIF** RR_CURVE_EN = 1 AND RR_OVRDE = 0 **THEN** ( RT_MAX_DSP_RR – RT_MIN_DSP_RR ) / TW_SUM
 
 <!-- Start of picture text -->
 ELSEIF  ( RT_REG_MW > 0 and RT_REG_SS_MW > 0 in the market hour )  THEN<br>n n n<br>       ( ( BI_RRi / n ) + ( DN_RRi / n ) + ( UP_RRi / n ) ) / 3<br>i = 1 i = 1 i = 1<br><!-- End of picture text -->
@@ -2671,7 +2677,7 @@ ELSEIF  ( RT_REG_MW > 0 and RT_REG_SS_MW > 0 in the market hour )  THEN<br>n n n
 <!-- Start of picture text -->
 n n<br>        ( DN_RRi / n ) + ( UP_RRi / n ) ) / 2<br>i = 1 i = 1<br><!-- End of picture text -->
 
-###### **END IF**
+**END IF**
 
 ###### Where:
 
@@ -2699,7 +2705,13 @@ When a Resource is Manually Re-Dispatched, the Manual Re-Dispatch Flag (MRD_FL*)
 
 **THEN** MRD_BPi = MRD_BP(i-1) + ( 5 * UP_RRi )
 
-**ELSE IF** BPi < MRD_BP(i-1) - ( 5 * DN_RRi ) **THEN** MRD_BPi = MRD_BP(i-1) - ( 5 * DN_RRi ) **ELSE** MRD_BPi = BPi **END IF END**
+**ELSE IF** BPi < MRD_BP(i-1) - ( 5 * DN_RRi )
+
+**THEN** MRD_BPi = MRD_BP(i-1) - ( 5 * DN_RRi )
+
+**ELSE** MRD_BPi = BPi
+
+**END IF END**
 
 ### **D.9** Regulating Mileage Payment and Measurement
 
@@ -2711,7 +2723,7 @@ The Contingency Reserve Deployment Volume (CRD_DPL_VOL) is the average of the 4-
 
 _n_ CRD_DPL_VOLi =  ( CRD_DPL_VOLj ) × 1 / n _j_ = _1_
 
-###### Where:
+Where:
 
 n = the number of 4-second intervals in a given Dispatch Interval
 
@@ -2774,7 +2786,7 @@ DESIRED_SPj+1 = **MIN** ( DESIRED_SPj + 4 × RT_BI_RRi / 60, STEPPED_SPj+1 )
 
 DESIRED_SPj+1 = **MAX** ( DESIRED_SPj – 4 × RT_BI_RRi / 60, STEPPED_SPj+1 )
 
-###### **END IF END IF**
+**END IF END IF**
 
 Where:
 
@@ -2810,11 +2822,15 @@ The Dispatch Interval Instructed Total Mileage is total amount of up and down mo
 
 _n_ INST_TOT_MILi = **ABS** ( RAMPED_SPj+1 – RAMPED_SPj ) _j_ = _1_
 
-**END IF END IF**
+###### **END IF**
+
+###### **END IF**
 
 ###### Where:
 
-j = the given 4-second interval i = the given Dispatch Interval
+j = the given 4-second interval
+
+i = the given Dispatch Interval
 
 n = the number of available 4-second RAMPED_SP values in the Dispatch Interval If an adjacent 4-scond RAMPED_SPj value is missing, then it is replaced with the corresponding TEL_VOLj.
 
@@ -2830,9 +2846,7 @@ The Dispatch Interval Instructed Energy Mileage is equal to the amount of up and
 
 Where:
 
-E0 = BP + CRD_DPL_VOL for the previous Dispatch Interval E1 = BP + CRD_DPL_VOL for the current Dispatch Interval
-
-S0 = the RAMPED_SP at the end of previous Dispatch Interval or, if missing, TEL_VOL
+E0 = BP + CRD_DPL_VOL for the previous Dispatch Interval E1 = BP + CRD_DPL_VOL for the current Dispatch Interval S0 = the RAMPED_SP at the end of previous Dispatch Interval or, if missing, TEL_VOL
 
 EXP_ENG_MIL = the expected energy mileage for the current Dispatch Interval i = the given Dispatch Interval
 
@@ -2856,13 +2870,15 @@ The ACT_MIL is calculated as:
 
 **IF** _no ICCP data exits for more than ½ of a given Dispatch Interval_ **THEN** ACT_MILi = DESIRED_MILi
 
-**ELSEIF** STEPPED_SPj+1 >= TEL_VOLj+∆ **AND** STEPPED_SPj+1 >= TEL_VOL(j+1)+∆ **THEN** ACT_MILi = ACT_MILi + TEL_VOLj+1+∆ – TEL_VOLj+∆ **ELSEIF** STEPPED_SPj +1 < TEL_VOLj+∆ **AND** STEPPED_SPj +1 < TEL_VOL(j+1)+∆ **THEN** ACT_MILi = ACT_MILi + TEL_VOLj+∆ – TEL_VOL(j+1)+∆
+**ELSEIF** STEPPED_SPj+1 >= TEL_VOLj+∆ **AND** STEPPED_SPj+1 >= TEL_VOL(j+1)+∆ **THEN** ACT_MILi = ACT_MILi + TEL_VOLj+1+∆ – TEL_VOLj+∆
+
+**ELSEIF** STEPPED_SPj +1 < TEL_VOLj+∆ **AND** STEPPED_SPj +1 < TEL_VOL(j+1)+∆ **THEN** ACT_MILi = ACT_MILi + TEL_VOLj+∆ – TEL_VOL(j+1)+∆
 
 **ELSEIF** STEPPED_SPj +1 >= TEL_VOLj+∆ **AND** STEPPED_SPj +1 < TEL_VOL(j+1)+∆ **THEN** ACT_MILi = ACT_MILi+ (STEPPED_SPj +1 – TEL_VOLj+∆) –
 
 (TEL_VOL(j+1)+∆ - STEPPED_SPj +1)
 
-###### **ELSE**
+**ELSE**
 
 ACT_MILi = ACT_MILi+ ( TEL_VOLj+∆ – STEPPED_SPj +1 ) –
 
@@ -2870,15 +2886,13 @@ ACT_MILi = ACT_MILi+ ( TEL_VOLj+∆ – STEPPED_SPj +1 ) –
 
 ###### **END IF**
 
-###### **END IF**
+**END IF**
 
 Where:
 
 i = the given Dispatch Interval
 
-j = the given 4-seoncd interval
-
-j + 1 = the next 4-second interval
+j = the given 4-seoncd interval j + 1 = the next 4-second interval
 
 ∆ = the given ICCP Delay
 
@@ -2896,13 +2910,7 @@ The Dispatch Interval FMPTF is the determination of whether or not a Resource ha
 
 FMPTF = 1
 
-**IF** DESIRED_MIL >= 0.01 **AND** ACT_MIL > 0 **THEN**
-
-FOLLOW_PER = **MAX** { **MIN** ( ACT_MIL / DESIRED_MIL , 1), 0 }
-
-###### **ELSE**
-
-FOLLOW_PER = 0
+**IF** DESIRED_MIL >= 0.01 **AND** ACT_MIL > 0 **THEN** FOLLOW_PER = **MAX** { **MIN** ( ACT_MIL / DESIRED_MIL , 1), 0 } **ELSE** FOLLOW_PER = 0
 
 ###### **END IF**
 
@@ -2910,9 +2918,7 @@ FOLLOW_PER = 0
 
 ###### **ELSE**
 
-FMPTF = 0
-
-FOLLOW_PER = 0
+FMPTF = 0 FOLLOW_PER = 0
 
 ###### **END IF**
 
@@ -2932,9 +2938,7 @@ FMPTF = 0
 
 **END IF**
 
-Where:
-
-RT_SET_REG_MW0 = the RT_SET_REG_MW in the first Dispatch Interval of the Dispatch Intervals in question
+Where: RT_SET_REG_MW0 = the RT_SET_REG_MW in the first Dispatch Interval of the Dispatch Intervals in question
 
 ##### **D.9.10 Dispatch Interval Target Regulating Mileage (TARGET_REG_MIL)**
 
@@ -3516,7 +3520,7 @@ Combined Cycle Resources require special logic associated to the calculations in
 
 The Resource Load Profiled Volume (RES_LP_VOL**) of a Combined Cycle (CC) aggregate Resource is calculated as the sum of the RES_LP_VOL** of the CC child Resources. The RES_LP_VOL** of the CC child Resources is calculated using the difference between the Alternate Total Energy (ATE) and Real-Time Metered Billable Volume (RT_BLL_MTR*) of the CC aggregate Resource. Each CC child Resource Dispatch Interval Telemetry Volume (TEL_VOL**) is adjusted based on a Normalized Weighting Factor (NWF) of the applicable CC child Resource TEL_VOL** compare to the sum of the CC child Resources TEL_VOL** for a given CC aggregate Resource multiplied by the difference between the ATE and RT_BLL_MTR* of the CC aggregate Resource.
 
-### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r48 Effective Date: JUN-01-2026
+### Post Operating Processor 5 Minute Calculation Guide MS-OP-031-r49 Effective Date: NOV-11-2026
 
 ##### **E.7.2 Real-Time Ancillary Service Volumes (RT_AS_VOL*) and Real-Time Ancillary Service Market Clearing Prices (RT_AS_MCP*)**
 
@@ -3964,7 +3968,7 @@ DAMAP_AS_CONi(b.)= MAX { [ ( AS_ MW – ADJ_DA_ASi ) × RT_AS_MCP ] –
 <!-- Start of picture text -->
 AS _ MW<br> <br> { AS _ Pr oduct _ RT _ Offer _ Curve  )<br>  <br> ADJ_DA_ASi <br>], 0 }<br><!-- End of picture text -->
 
-###### **END IF**
+**END IF**
 
 ### **E.19 External Asynchronous Resource (EAR) Import Schedule for Energy Settlement**
 
@@ -4036,6 +4040,7 @@ This document is prepared for informational purposes only, to support the applic
 
 |**Doc Number**|**Description**|**Revised by:**|**Effective Date**|
 |---|---|---|---|
+|MS-OP-031-r49|Clean-up/clarification on the formulas under<br>section D.3.1 and in D.3.1.(d),<br>Updates to section D.8.2.1.1.(a) as per Docket<br>No. ER26-3755-000|J. Cruz|NOV-11-2026|
 |MS-OP-031-r48|Updates to Sections C.1, D.3, D.3.1, D.3.2,<br>D.3.3.1, E.1, and E.3.3 and Section D.3.5 were<br>added as per Docket No. ER26-1521.<br>Update to D.3.2.c to correct DEW and EEW<br>application of Duration of Interval in Hours.|M. Dawson|JUN-01-2026|
 |MS-OP-031-r47|Update Section D.7.2.4 as per Docket No. ER26-<br>510.|M. Dawson|JAN-30-2026|
 |MS-OP-031-r46|Annual review completed|E. Fjellman|JAN-21-2026|

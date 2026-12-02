@@ -1,6 +1,6 @@
 {
   "source": "https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/",
-  "last_checked": "2026-11-19",
+  "last_checked": "2026-12-02",
   "bpms": [
     {
       "bpm_id": "BPM-001",
@@ -45,7 +45,7 @@
     {
       "bpm_id": "BPM-005",
       "title": "Market Settlements",
-      "url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200",
       "page_effective_date": "2026-07-12",
       "description": "BPM 005 covers Market Participant statements, invoicing and Market Disputes. The BPM is also accompanied by a Market Settlement's Calculation Guide, a Post-Operating Processor Calculation Guide and a MISO Guide to FERC Electric Quarterly (EQR) Reporting.",
       "questions": [
@@ -468,13 +468,13 @@
       "bpm": "BPM-005",
       "bpm_title": "Market Settlements",
       "document": "MS-OP-029",
-      "revision": "r60",
-      "effective_date": "2026-09-23",
+      "revision": "r61",
+      "effective_date": "2026-11-11",
       "pages": 401,
-      "source_file": "MS-OP-029-r60 Market Settlements 5 Minute Calculation Guide CLEAN.pdf",
-      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
-      "sha256": "f6b20fc82f60a63bc702f05283f8514f2566db08738e0b67ac5958688a3d0870",
-      "retrieved": "2026-11-19"
+      "source_file": "MS-OP-029-r61 Market Settlements 5 Minute Calculation Guide CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200",
+      "sha256": "5e897f696f336f1510248992f223032a92909641325030ae17e0527a1b716e2e",
+      "retrieved": "2026-12-02"
     },
     "BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1": {
       "stem": "BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1",
@@ -486,7 +486,7 @@
       "effective_date": "2024-09-01",
       "pages": 86,
       "source_file": "MS-OP-030-r15_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_(8080_-1) CLEAN.pdf",
-      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200",
       "sha256": "0a4583f647d3004f47176ae8bddd3827c11a2fd251326e80be874693a860721e",
       "retrieved": "2026-11-19"
     },
@@ -496,13 +496,13 @@
       "bpm": "BPM-005",
       "bpm_title": "Market Settlements",
       "document": "MS-OP-031",
-      "revision": "r48",
-      "effective_date": "2026-06-01",
+      "revision": "r49",
+      "effective_date": "2026-11-11",
       "pages": 168,
-      "source_file": "MS-OP-031-r48_Post_Operating_Processor_5_Minute_Calculation_Guide_CLEAN.pdf",
-      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
-      "sha256": "2329d30630258239bd154a25e6dd5183dfccfc678cc8226581eb41f509e02cb1",
-      "retrieved": "2026-11-19"
+      "source_file": "MS-OP-031-r49 Post Operating Processor 5 Minute Calculation Guide CLEAN.pdf",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200",
+      "sha256": "8317d5ac26fe21763707683360793519e767ec29b52317ffb7773f7e55e164c0",
+      "retrieved": "2026-12-02"
     },
     "BPM-005_Market_Settlements": {
       "stem": "BPM-005_Market_Settlements",
@@ -514,7 +514,7 @@
       "effective_date": "2026-07-12",
       "pages": 165,
       "source_file": "BPM-005-r29_Market_Settlements_BPM_CLEAN.pdf",
-      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip",
+      "source_url": "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip?v=20261119161200",
       "sha256": "e89fa53386e8cce9bec4e1e8a02c4489a5cb9a40e90341ef17663f9b97728338",
       "retrieved": "2026-11-19"
     },

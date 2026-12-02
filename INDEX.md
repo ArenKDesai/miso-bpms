@@ -1,6 +1,6 @@
 # MISO Business Practices Manuals — Index
 
-Newest CLEAN revisions mirrored from [MISO](https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/). Last checked: **2026-11-19**.
+Newest CLEAN revisions mirrored from [MISO](https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/). Last checked: **2026-12-02**.
 
 | BPM | Document | Revision | Effective | Pages | Markdown |
 |---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Newest CLEAN revisions mirrored from [MISO](https://www.misoenergy.org/legal/rul
 | BPM-002 | BPM-002 Attachment D | r26 | 2025-09-30 | 226 | [BPM-002_Attachment_D.md](markdown/BPM-002_Attachment_D.md) |
 | BPM-002 | BPM-002 Energy and Operating Reserve Markets | r26 | 2025-09-30 | 316 | [BPM-002_Energy_and_Operating_Reserve_Markets.md](markdown/BPM-002_Energy_and_Operating_Reserve_Markets.md) |
 | BPM-004 | BPM-004 FTR and ARR | r29 | 2026-07-31 | 220 | [BPM-004_FTR_and_ARR.md](markdown/BPM-004_FTR_and_ARR.md) |
-| BPM-005 | BPM-005 MS-OP-029 Market Settlements 5 Minute Calculation Guide | r60 | 2026-09-23 | 401 | [BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.md](markdown/BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.md) |
+| BPM-005 | BPM-005 MS-OP-029 Market Settlements 5 Minute Calculation Guide | r61 | 2026-11-11 | 401 | [BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.md](markdown/BPM-005_MS-OP-029_Market_Settlements_5_Minute_Calculation_Guide.md) |
 | BPM-005 | BPM-005 MS-OP-030 MISO Guide to FERC Electric Quarterly Reporting 8080 1 | r15 | 2024-09-01 | 86 | [BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1.md](markdown/BPM-005_MS-OP-030_MISO_Guide_to_FERC_Electric_Quarterly_Reporting_8080_1.md) |
-| BPM-005 | BPM-005 MS-OP-031 Post Operating Processor 5 Minute Calculation Guide | r48 | 2026-06-01 | 168 | [BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.md](markdown/BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.md) |
+| BPM-005 | BPM-005 MS-OP-031 Post Operating Processor 5 Minute Calculation Guide | r49 | 2026-11-11 | 168 | [BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.md](markdown/BPM-005_MS-OP-031_Post_Operating_Processor_5_Minute_Calculation_Guide.md) |
 | BPM-005 | BPM-005 Market Settlements | r29 | 2026-07-12 | 165 | [BPM-005_Market_Settlements.md](markdown/BPM-005_Market_Settlements.md) |
 | BPM-007 | BPM-007 Physical Scheduling | r27 | 2026-05-01 | 110 | [BPM-007_Physical_Scheduling.md](markdown/BPM-007_Physical_Scheduling.md) |
 | BPM-008 | BPM-008 Outage Operations | r25 | 2026-07-01 | 83 | [BPM-008_Outage_Operations.md](markdown/BPM-008_Outage_Operations.md) |
